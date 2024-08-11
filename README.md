@@ -32,14 +32,15 @@ JSON
   "id": 0,
   "unicode": "",
   "ascii": "",
+  "emoticon": ":D",
   "emoji": "😃",
   "name": "smiley",
+  "tags": [""],
   "variant": ["😃"]
 }
 ```
 
 - search by emoji, name
-
 - local storage support
 - if default skin tone can be fixed
 - LRU cache to local storage
@@ -55,3 +56,4 @@ JSON
 - :D -> 😃 :smiley: , :rose: -> 🌹 only "emojiDrawerWithInput" has this feature
 - keyboard show again on search input click
 - drag handle
+- onclick emoji
