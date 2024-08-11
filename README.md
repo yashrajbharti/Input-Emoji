@@ -1,4 +1,5 @@
 # Input-Emoji
+
 # input mode emoji
 
 - emoji drawer
@@ -25,13 +26,15 @@
 - local storage not directly (just expose for storage)
 
 JSON
-  
+
 ```json
 {
-    "id": 0,
-    "emoji": "😃",
-    "name": "smiley",
-    "variant": ["😃"],
+  "id": 0,
+  "unicode": "",
+  "ascii": "",
+  "emoji": "😃",
+  "name": "smiley",
+  "variant": ["😃"]
 }
 ```
 
@@ -40,13 +43,15 @@ JSON
 - local storage support
 - if default skin tone can be fixed
 - LRU cache to local storage
-- default tone  
+- default tone
 - drag & drop emoji (phone touch)
 - different size modes
-- frequently used section 🕢  
+- frequently used section 🕢
 - "emojiDrawerWithIcon" | "emojiDrawerWithInput" | "emojiDrawerFunction"
-- "floating" | "fixed" - emoji drawer  
+- "floating" | "fixed" - emoji drawer
 - isShortCut - ctrl + e (by default false)
 - shortcut emoji open in window/mac/linux (Windows logo key + . (period)) , (ctrl + cmd + space)
 - shortcut keys can be decided by end user to open drawer
-- :D -> 😃 :smiley: , :rose: -> 🌹  only "emojiDrawerWithInput" has this feature
+- :D -> 😃 :smiley: , :rose: -> 🌹 only "emojiDrawerWithInput" has this feature
+- keyboard show again on search input click
+- drag handle
