@@ -35,7 +35,7 @@ JSON
   "emoticon": ":D",
   "emoji": "😃",
   "name": "smiley",
-  "tags": [""],
+  "tags": ["face", "smile"],
   "variant": ["😃"]
 }
 ```
