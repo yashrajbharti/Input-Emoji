@@ -1,0 +1,3498 @@
+[
+    {
+        "slug": "grinning_face",
+        "unicode": "U+1F600",
+        "htmlEntity": [
+            "&#128512;",
+            "&#x1F600;"
+        ],
+        "emoticon": ":D",
+        "emoji": "😀",
+        "name": "grinning face",
+        "tags": [
+            "face",
+            "happy",
+            "smile"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grinning_face_with_big_eyes",
+        "unicode": "U+1F603",
+        "htmlEntity": [
+            "&#128515;",
+            "&#x1F603;"
+        ],
+        "emoticon": ":D",
+        "emoji": "😃",
+        "name": "grinning face with big eyes",
+        "tags": [
+            "face",
+            "happy",
+            "smile",
+            "excited"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grinning_face_with_smiling_eyes",
+        "unicode": "U+1F604",
+        "htmlEntity": [
+            "&#128516;",
+            "&#x1F604;"
+        ],
+        "emoticon": ":D",
+        "emoji": "😄",
+        "name": "grinning face with smiling eyes",
+        "tags": [
+            "face",
+            "smile",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "beaming_face_with_smiling_eyes",
+        "unicode": "U+1F601",
+        "htmlEntity": [
+            "&#128513;",
+            "&#x1F601;"
+        ],
+        "emoticon": ":D",
+        "emoji": "😁",
+        "name": "beaming face with smiling eyes",
+        "tags": [
+            "face",
+            "smile",
+            "happy",
+            "joy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grinning_squinting_face",
+        "unicode": "U+1F606",
+        "htmlEntity": [
+            "&#128518;",
+            "&#x1F606;"
+        ],
+        "emoticon": "xD",
+        "emoji": "😆",
+        "name": "grinning squinting face",
+        "tags": [
+            "face",
+            "smile",
+            "happy",
+            "laughing"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grinning_face_with_sweat",
+        "unicode": "U+1F605",
+        "htmlEntity": [
+            "&#128517;",
+            "&#x1F605;"
+        ],
+        "emoticon": ":S",
+        "emoji": "😅",
+        "name": "grinning face with sweat",
+        "tags": [
+            "face",
+            "sweat",
+            "nervous",
+            "smile"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_tears_of_joy",
+        "unicode": "U+1F602",
+        "htmlEntity": [
+            "&#128514;",
+            "&#x1F602;"
+        ],
+        "emoticon": ":'D",
+        "emoji": "😂",
+        "name": "face with tears of joy",
+        "tags": [
+            "face",
+            "crying",
+            "laughing",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "rolling_on_the_floor_laughing",
+        "unicode": "U+1F923",
+        "htmlEntity": [
+            "&#129315;",
+            "&#x1F923;"
+        ],
+        "emoticon": "xD",
+        "emoji": "🤣",
+        "name": "rolling on the floor laughing",
+        "tags": [
+            "face",
+            "laughing",
+            "joy",
+            "funny"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "loudly_crying_face",
+        "unicode": "U+1F62D",
+        "htmlEntity": [
+            "&#128557;",
+            "&#x1F62D;"
+        ],
+        "emoticon": ":’(",
+        "emoji": "😭",
+        "name": "loudly crying face",
+        "tags": [
+            "face",
+            "crying",
+            "sad",
+            "emotional"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "winking_face",
+        "unicode": "U+1F609",
+        "htmlEntity": [
+            "&#128521;",
+            "&#x1F609;"
+        ],
+        "emoticon": ";)",
+        "emoji": "😉",
+        "name": "winking face",
+        "tags": [
+            "face",
+            "wink",
+            "flirt",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "kissing_face",
+        "unicode": "U+1F617",
+        "htmlEntity": [
+            "&#128535;",
+            "&#x1F617;"
+        ],
+        "emoticon": ":*",
+        "emoji": "😗",
+        "name": "kissing face",
+        "tags": [
+            "face",
+            "kiss",
+            "love"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "kissing_face_with_smiling_eyes",
+        "unicode": "U+1F619",
+        "htmlEntity": [
+            "&#128537;",
+            "&#x1F619;"
+        ],
+        "emoticon": ":*",
+        "emoji": "😙",
+        "name": "kissing face with smiling eyes",
+        "tags": [
+            "face",
+            "kiss",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "kissing_face_with_closed_eyes",
+        "unicode": "U+1F61A",
+        "htmlEntity": [
+            "&#128538;",
+            "&#x1F61A;"
+        ],
+        "emoticon": ":*",
+        "emoji": "😚",
+        "name": "kissing face with closed eyes",
+        "tags": [
+            "face",
+            "kiss",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_blowing_a_kiss",
+        "unicode": "U+1F618",
+        "htmlEntity": [
+            "&#128536;",
+            "&#x1F618;"
+        ],
+        "emoticon": ":*",
+        "emoji": "😘",
+        "name": "face blowing a kiss",
+        "tags": [
+            "face",
+            "kiss",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smiling_face_with_hearts",
+        "unicode": "U+1F970",
+        "htmlEntity": [
+            "&#129392;",
+            "&#x1F970;"
+        ],
+        "emoticon": "",
+        "emoji": "🥰",
+        "name": "smiling face with hearts",
+        "tags": [
+            "face",
+            "love",
+            "affection",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_eyes",
+        "unicode": "U+1F60D",
+        "htmlEntity": [
+            "&#128525;",
+            "&#x1F60D;"
+        ],
+        "emoticon": "<3",
+        "emoji": "😍",
+        "name": "heart eyes",
+        "tags": [
+            "face",
+            "love",
+            "affection",
+            "romantic"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "star_struck",
+        "unicode": "U+1F929",
+        "htmlEntity": [
+            "&#129321;",
+            "&#x1F929;"
+        ],
+        "emoticon": "",
+        "emoji": "🤩",
+        "name": "star-struck",
+        "tags": [
+            "face",
+            "excited",
+            "stars",
+            "amazed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "partying_face",
+        "unicode": "U+1F973",
+        "htmlEntity": [
+            "&#129395;",
+            "&#x1F973;"
+        ],
+        "emoticon": "",
+        "emoji": "🥳",
+        "name": "partying face",
+        "tags": [
+            "face",
+            "celebration",
+            "party",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "melting_face",
+        "unicode": "U+1FAA0",
+        "htmlEntity": [
+            "&#128944;",
+            "&#x1FAA0;"
+        ],
+        "emoticon": "",
+        "emoji": "🫠",
+        "name": "melting face",
+        "tags": [
+            "face",
+            "melting",
+            "discomfort",
+            "awkward"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "upside_down_face",
+        "unicode": "U+1F643",
+        "htmlEntity": [
+            "&#128579;",
+            "&#x1F643;"
+        ],
+        "emoticon": "(:",
+        "emoji": "🙃",
+        "name": "upside-down face",
+        "tags": [
+            "face",
+            "confused",
+            "silly",
+            "funny"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "slightly_smiling_face",
+        "unicode": "U+1F642",
+        "htmlEntity": [
+            "&#128578;",
+            "&#x1F642;"
+        ],
+        "emoticon": ":)",
+        "emoji": "🙂",
+        "name": "slightly smiling face",
+        "tags": [
+            "face",
+            "smile",
+            "happy",
+            "content"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pleading_face",
+        "unicode": "U+1F97A",
+        "htmlEntity": [
+            "&#129402;",
+            "&#x1F97A;"
+        ],
+        "emoticon": "",
+        "emoji": "🥲",
+        "name": "pleading face",
+        "tags": [
+            "face",
+            "sad",
+            "plead",
+            "begging"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_tear",
+        "unicode": "U+1F979",
+        "htmlEntity": [
+            "&#129401;",
+            "&#x1F979;"
+        ],
+        "emoticon": "",
+        "emoji": "🥹",
+        "name": "face with tear",
+        "tags": [
+            "face",
+            "sad",
+            "crying",
+            "emotional"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smiling_face_with_smiling_eyes",
+        "unicode": "U+1F60A",
+        "htmlEntity": [
+            "&#128522;",
+            "&#x1F60A;"
+        ],
+        "emoticon": ":)",
+        "emoji": "😊",
+        "name": "smiling face with smiling eyes",
+        "tags": [
+            "face",
+            "smile",
+            "happy",
+            "content"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "relieved_face",
+        "unicode": "U+1F60C",
+        "htmlEntity": [
+            "&#128524;",
+            "&#x1F60C;"
+        ],
+        "emoticon": "",
+        "emoji": "☺️",
+        "name": "relieved face",
+        "tags": [
+            "face",
+            "relief",
+            "content",
+            "happy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "relaxed_face",
+        "unicode": "U+1F60C",
+        "htmlEntity": [
+            "&#128524;",
+            "&#x1F60C;"
+        ],
+        "emoticon": "",
+        "emoji": "😌",
+        "name": "relaxed face",
+        "tags": [
+            "face",
+            "relaxed",
+            "content",
+            "peace"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "vertical_rotating_face",
+        "unicode": "U+1F6B6",
+        "htmlEntity": [
+            "&#128694;",
+            "&#x1F6B6;"
+        ],
+        "emoticon": "",
+        "emoji": "🙂‍↕️",
+        "name": "vertical rotating face",
+        "tags": [
+            "walking",
+            "face",
+            "motion",
+            "exercise"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "horizontal_rotating_face",
+        "unicode": "U+1F937",
+        "htmlEntity": [
+            "&#129335;",
+            "&#x1F937;"
+        ],
+        "emoticon": "",
+        "emoji": "🙂‍↔️",
+        "name": "horizontal rotating face",
+        "tags": [
+            "face",
+            "shrug",
+            "indifference",
+            "confusion"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smirking_face",
+        "unicode": "U+1F60F",
+        "htmlEntity": [
+            "&#128527;",
+            "&#x1F60F;"
+        ],
+        "emoticon": ";)",
+        "emoji": "😏",
+        "name": "smirking face",
+        "tags": [
+            "face",
+            "smirk",
+            "sarcasm",
+            "flirt"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "drooling_face",
+        "unicode": "U+1F924",
+        "htmlEntity": [
+            "&#129324;",
+            "&#x1F924;"
+        ],
+        "emoticon": "",
+        "emoji": "🤤",
+        "name": "drooling face",
+        "tags": [
+            "face",
+            "drooling",
+            "hungry",
+            "desire"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_savoring_food",
+        "unicode": "U+1F60B",
+        "htmlEntity": [
+            "&#128523;",
+            "&#x1F60B;"
+        ],
+        "emoticon": "nom nom",
+        "emoji": "😋",
+        "name": "face savoring food",
+        "tags": [
+            "face",
+            "yum",
+            "food",
+            "savoring"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_stuck_out_tongue",
+        "unicode": "U+1F61B",
+        "htmlEntity": [
+            "&#128347;",
+            "&#x1F61B;"
+        ],
+        "emoticon": ":P",
+        "emoji": "😛",
+        "name": "face with stuck-out tongue",
+        "tags": [
+            "face",
+            "playful",
+            "tongue",
+            "silly"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_stuck_out_tongue_winking_eye",
+        "unicode": "U+1F61C",
+        "htmlEntity": [
+            "&#128348;",
+            "&#x1F61C;"
+        ],
+        "emoticon": ";P",
+        "emoji": "😝",
+        "name": "face with stuck-out tongue and winking eye",
+        "tags": [
+            "face",
+            "winking",
+            "tongue",
+            "silly"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_exploding_head",
+        "unicode": "U+1F92F",
+        "htmlEntity": [
+            "&#129311;",
+            "&#x1F92F;"
+        ],
+        "emoticon": "",
+        "emoji": "🤪",
+        "name": "face with exploding head",
+        "tags": [
+            "face",
+            "crazy",
+            "mindblown",
+            "silly"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "woozy_face",
+        "unicode": "U+1F974",
+        "htmlEntity": [
+            "&#129316;",
+            "&#x1F974;"
+        ],
+        "emoticon": "",
+        "emoji": "🥴",
+        "name": "woozy face",
+        "tags": [
+            "face",
+            "dizzy",
+            "confused",
+            "drunk"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pensive_face",
+        "unicode": "U+1F614",
+        "htmlEntity": [
+            "&#128532;",
+            "&#x1F614;"
+        ],
+        "emoticon": "",
+        "emoji": "😔",
+        "name": "pensive face",
+        "tags": [
+            "face",
+            "thoughtful",
+            "sad",
+            "concerned"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pleading_face",
+        "unicode": "U+1F97A",
+        "htmlEntity": [
+            "&#129402;",
+            "&#x1F97A;"
+        ],
+        "emoticon": "",
+        "emoji": "🥺",
+        "name": "pleading face",
+        "tags": [
+            "face",
+            "sad",
+            "plead",
+            "begging"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grimacing_face",
+        "unicode": "U+1F62C",
+        "htmlEntity": [
+            "&#128332;",
+            "&#x1F62C;"
+        ],
+        "emoticon": ":/",
+        "emoji": "😬",
+        "name": "grimacing face",
+        "tags": [
+            "face",
+            "nervous",
+            "awkward",
+            "grimace"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "expressionless_face",
+        "unicode": "U+1F611",
+        "htmlEntity": [
+            "&#128609;",
+            "&#x1F611;"
+        ],
+        "emoticon": "",
+        "emoji": "😑",
+        "name": "expressionless face",
+        "tags": [
+            "face",
+            "neutral",
+            "bored",
+            "meh"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "neutral_face",
+        "unicode": "U+1F610",
+        "htmlEntity": [
+            "&#128608;",
+            "&#x1F610;"
+        ],
+        "emoticon": "",
+        "emoji": "😐",
+        "name": "neutral face",
+        "tags": [
+            "face",
+            "neutral",
+            "indifferent",
+            "calm"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_without_mouth",
+        "unicode": "U+1F636",
+        "htmlEntity": [
+            "&#128582;",
+            "&#x1F636;"
+        ],
+        "emoticon": "",
+        "emoji": "😶",
+        "name": "face without mouth",
+        "tags": [
+            "face",
+            "speechless",
+            "quiet",
+            "mute"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_in_clouds",
+        "unicode": "U+1F636‍🌫️",
+        "htmlEntity": [
+            "&#128582;&#65039;&#127787;",
+            "&#x1F636&#x200B;&#x1F32B;"
+        ],
+        "emoticon": "",
+        "emoji": "😶‍🌫️",
+        "name": "face in clouds",
+        "tags": [
+            "face",
+            "cloud",
+            "mystical",
+            "foggy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "dotted_line_face",
+        "unicode": "U+1FB9",
+        "htmlEntity": [
+            "&#128607;",
+            "&#x1FB9;"
+        ],
+        "emoticon": "",
+        "emoji": "🫥",
+        "name": "dotted line face",
+        "tags": [
+            "face",
+            "mysterious",
+            "lines"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "zipped_mouth_face",
+        "unicode": "U+1F910",
+        "htmlEntity": [
+            "&#129304;",
+            "&#x1F910;"
+        ],
+        "emoticon": "",
+        "emoji": "🤐",
+        "name": "zipped-mouth face",
+        "tags": [
+            "face",
+            "quiet",
+            "secret",
+            "silence"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "saluting_face",
+        "unicode": "U+1F64B",
+        "htmlEntity": [
+            "&#128587;",
+            "&#x1F64B;"
+        ],
+        "emoticon": "",
+        "emoji": "🫡",
+        "name": "saluting face",
+        "tags": [
+            "face",
+            "salute",
+            "respect"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "thinking_face",
+        "unicode": "U+1F914",
+        "htmlEntity": [
+            "&#129300;",
+            "&#x1F914;"
+        ],
+        "emoticon": "",
+        "emoji": "🤔",
+        "name": "thinking face",
+        "tags": [
+            "face",
+            "thought",
+            "ponder",
+            "question"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "shushing_face",
+        "unicode": "U+1F92B",
+        "htmlEntity": [
+            "&#129307;",
+            "&#x1F92B;"
+        ],
+        "emoticon": "",
+        "emoji": "🤫",
+        "name": "shushing face",
+        "tags": [
+            "face",
+            "shush",
+            "quiet",
+            "silence"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_hand_over_mouth",
+        "unicode": "U+1F92D",
+        "htmlEntity": [
+            "&#129309;",
+            "&#x1F92D;"
+        ],
+        "emoticon": "",
+        "emoji": "🫢",
+        "name": "face with hand over mouth",
+        "tags": [
+            "face",
+            "hand",
+            "mouth",
+            "embarrassment"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "thinking_face_with_hand_on_chin",
+        "unicode": "U+1F92B",
+        "htmlEntity": [
+            "&#129307;",
+            "&#x1F92B;"
+        ],
+        "emoticon": "",
+        "emoji": "🤭",
+        "name": "thinking face with hand on chin",
+        "tags": [
+            "face",
+            "hand",
+            "thinking"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "yawning_face",
+        "unicode": "U+1F971",
+        "htmlEntity": [
+            "&#129313;",
+            "&#x1F971;"
+        ],
+        "emoticon": "",
+        "emoji": "🥱",
+        "name": "yawning face",
+        "tags": [
+            "face",
+            "tired",
+            "sleepy",
+            "yawn"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hugging_face",
+        "unicode": "U+1F917",
+        "htmlEntity": [
+            "&#129303;",
+            "&#x1F917;"
+        ],
+        "emoticon": "",
+        "emoji": "🤗",
+        "name": "hugging face",
+        "tags": [
+            "face",
+            "hug",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_open_mouth",
+        "unicode": "U+1F62E",
+        "htmlEntity": [
+            "&#128558;",
+            "&#x1F62E;"
+        ],
+        "emoticon": "",
+        "emoji": "😱",
+        "name": "face with open mouth",
+        "tags": [
+            "face",
+            "shock",
+            "surprise",
+            "fear"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_raised_eyebrow",
+        "unicode": "U+1F928",
+        "htmlEntity": [
+            "&#129320;",
+            "&#x1F928;"
+        ],
+        "emoticon": "",
+        "emoji": "🤨",
+        "name": "face with raised eyebrow",
+        "tags": [
+            "face",
+            "raised eyebrow",
+            "skeptical",
+            "doubt"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_monocle",
+        "unicode": "U+1F9D0",
+        "htmlEntity": [
+            "&#129472;",
+            "&#x1F9D0;"
+        ],
+        "emoticon": "",
+        "emoji": "🧐",
+        "name": "face with monocle",
+        "tags": [
+            "face",
+            "monocle",
+            "curious",
+            "investigation"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "unamused_face",
+        "unicode": "U+1F612",
+        "htmlEntity": [
+            "&#128530;",
+            "&#x1F612;"
+        ],
+        "emoticon": "",
+        "emoji": "😒",
+        "name": "unamused face",
+        "tags": [
+            "face",
+            "unimpressed",
+            "disappointed",
+            "bored"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_rolling_eyes",
+        "unicode": "U+1F644",
+        "htmlEntity": [
+            "&#128580;",
+            "&#x1F644;"
+        ],
+        "emoticon": "",
+        "emoji": "🙄",
+        "name": "face with rolling eyes",
+        "tags": [
+            "face",
+            "eyeroll",
+            "annoyed",
+            "sassy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_exhaling",
+        "unicode": "U+1F62E‍💨",
+        "htmlEntity": [
+            "&#128558;&#8205;&#128168;",
+            "&#x1F62E&#x200B;&#x1F4A8;"
+        ],
+        "emoticon": "",
+        "emoji": "😮‍💨",
+        "name": "face exhaling",
+        "tags": [
+            "face",
+            "exhale",
+            "tired",
+            "relieved"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_steam_from_nose",
+        "unicode": "U+1F624",
+        "htmlEntity": [
+            "&#128548;",
+            "&#x1F624;"
+        ],
+        "emoticon": "😤",
+        "emoji": "😤",
+        "name": "face with steam from nose",
+        "tags": [
+            "face",
+            "angry",
+            "frustrated",
+            "annoyed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "angry_face",
+        "unicode": "U+1F620",
+        "htmlEntity": [
+            "&#128544;",
+            "&#x1F620;"
+        ],
+        "emoticon": "",
+        "emoji": "😠",
+        "name": "angry face",
+        "tags": [
+            "face",
+            "anger",
+            "mad",
+            "frustration"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pouting_face",
+        "unicode": "U+1F621",
+        "htmlEntity": [
+            "&#128545;",
+            "&#x1F621;"
+        ],
+        "emoticon": "",
+        "emoji": "😡",
+        "name": "pouting face",
+        "tags": [
+            "face",
+            "angry",
+            "mad",
+            "rage"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_symbols_on_mouth",
+        "unicode": "U+1F92C",
+        "htmlEntity": [
+            "&#129308;",
+            "&#x1F92C;"
+        ],
+        "emoticon": "",
+        "emoji": "🤬",
+        "name": "face with symbols on mouth",
+        "tags": [
+            "face",
+            "swearing",
+            "angry",
+            "cursing"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "disappointed_face",
+        "unicode": "U+1F61E",
+        "htmlEntity": [
+            "&#128530;",
+            "&#x1F61E;"
+        ],
+        "emoticon": "",
+        "emoji": "😞",
+        "name": "disappointed face",
+        "tags": [
+            "face",
+            "sad",
+            "disappointment",
+            "unhappy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "downcast_face_with_sweat",
+        "unicode": "U+1F613",
+        "htmlEntity": [
+            "&#128531;",
+            "&#x1F613;"
+        ],
+        "emoticon": "",
+        "emoji": "😓",
+        "name": "downcast face with sweat",
+        "tags": [
+            "face",
+            "tired",
+            "sweat",
+            "worried"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "worried_face",
+        "unicode": "U+1F61F",
+        "htmlEntity": [
+            "&#128531;",
+            "&#x1F61F;"
+        ],
+        "emoticon": "",
+        "emoji": "😟",
+        "name": "worried face",
+        "tags": [
+            "face",
+            "anxious",
+            "worried",
+            "concerned"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "disappointed_but_relieved_face",
+        "unicode": "U+1F625",
+        "htmlEntity": [
+            "&#128549;",
+            "&#x1F625;"
+        ],
+        "emoticon": "",
+        "emoji": "😥",
+        "name": "disappointed but relieved face",
+        "tags": [
+            "face",
+            "relieved",
+            "disappointed",
+            "sad"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "crying_face",
+        "unicode": "U+1F622",
+        "htmlEntity": [
+            "&#128546;",
+            "&#x1F622;"
+        ],
+        "emoticon": ":(",
+        "emoji": "😢",
+        "name": "crying face",
+        "tags": [
+            "face",
+            "sad",
+            "cry",
+            "tears"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "frowning_face",
+        "unicode": "U+2639",
+        "htmlEntity": [
+            "&#9785;",
+            "&#x2639;"
+        ],
+        "emoticon": "",
+        "emoji": "☹️",
+        "name": "frowning face",
+        "tags": [
+            "face",
+            "frown",
+            "unhappy",
+            "sad"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "slightly_frowning_face",
+        "unicode": "U+1F641",
+        "htmlEntity": [
+            "&#128577;",
+            "&#x1F641;"
+        ],
+        "emoticon": "",
+        "emoji": "🙁",
+        "name": "slightly frowning face",
+        "tags": [
+            "face",
+            "frown",
+            "slightly sad",
+            "unhappy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_steamed_nose",
+        "unicode": "U+1FAC4",
+        "htmlEntity": [
+            "&#130604;",
+            "&#x1FAC4;"
+        ],
+        "emoticon": "",
+        "emoji": "🫤",
+        "name": "face with steamed nose",
+        "tags": [
+            "face",
+            "angry",
+            "frustrated",
+            "exasperated"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "confused_face",
+        "unicode": "U+1F615",
+        "htmlEntity": [
+            "&#128533;",
+            "&#x1F615;"
+        ],
+        "emoticon": "",
+        "emoji": "😕",
+        "name": "confused face",
+        "tags": [
+            "face",
+            "confused",
+            "perplexed",
+            "uncertain"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "anxious_face_with_sweat",
+        "unicode": "U+1F630",
+        "htmlEntity": [
+            "&#128560;",
+            "&#x1F630;"
+        ],
+        "emoticon": "",
+        "emoji": "😰",
+        "name": "anxious face with sweat",
+        "tags": [
+            "face",
+            "anxious",
+            "nervous",
+            "sweat"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "fearful_face",
+        "unicode": "U+1F628",
+        "htmlEntity": [
+            "&#128552;",
+            "&#x1F628;"
+        ],
+        "emoticon": "",
+        "emoji": "😨",
+        "name": "fearful face",
+        "tags": [
+            "face",
+            "fear",
+            "scared",
+            "nervous"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hushed_face",
+        "unicode": "U+1F62F",
+        "htmlEntity": [
+            "&#128559;",
+            "&#x1F62F;"
+        ],
+        "emoticon": "",
+        "emoji": "😧",
+        "name": "hushed face",
+        "tags": [
+            "face",
+            "surprised",
+            "shocked",
+            "fear"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sad_but_relieved_face",
+        "unicode": "U+1F62C",
+        "htmlEntity": [
+            "&#128332;",
+            "&#x1F62C;"
+        ],
+        "emoticon": "",
+        "emoji": "😦",
+        "name": "sad but relieved face",
+        "tags": [
+            "face",
+            "sad",
+            "relieved",
+            "disappointed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "surprised_face",
+        "unicode": "U+1F62E",
+        "htmlEntity": [
+            "&#128558;",
+            "&#x1F62E;"
+        ],
+        "emoticon": "",
+        "emoji": "😮",
+        "name": "surprised face",
+        "tags": [
+            "face",
+            "surprise",
+            "shock",
+            "wide-eyed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "astonished_face",
+        "unicode": "U+1F62F",
+        "htmlEntity": [
+            "&#128559;",
+            "&#x1F62F;"
+        ],
+        "emoticon": "",
+        "emoji": "😯",
+        "name": "astonished face",
+        "tags": [
+            "face",
+            "astonished",
+            "surprised",
+            "amazed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "amazed_face",
+        "unicode": "U+1F632",
+        "htmlEntity": [
+            "&#128562;",
+            "&#x1F632;"
+        ],
+        "emoticon": "",
+        "emoji": "😲",
+        "name": "amazed face",
+        "tags": [
+            "face",
+            "amazed",
+            "surprised",
+            "astonished"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "flushed_face",
+        "unicode": "U+1F633",
+        "htmlEntity": [
+            "&#128563;",
+            "&#x1F633;"
+        ],
+        "emoticon": "",
+        "emoji": "😳",
+        "name": "flushed face",
+        "tags": [
+            "face",
+            "embarrassed",
+            "blushing",
+            "shy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "exploding_head",
+        "unicode": "U+1F92F",
+        "htmlEntity": [
+            "&#129311;",
+            "&#x1F92F;"
+        ],
+        "emoticon": "",
+        "emoji": "🤯",
+        "name": "exploding head",
+        "tags": [
+            "face",
+            "shock",
+            "mind blown",
+            "amazed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "confounded_face",
+        "unicode": "U+1F616",
+        "htmlEntity": [
+            "&#128534;",
+            "&#x1F616;"
+        ],
+        "emoticon": "",
+        "emoji": "😖",
+        "name": "confounded face",
+        "tags": [
+            "face",
+            "confused",
+            "disappointed",
+            "frustrated"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "persevering_face",
+        "unicode": "U+1F623",
+        "htmlEntity": [
+            "&#128547;",
+            "&#x1F623;"
+        ],
+        "emoticon": "",
+        "emoji": "😣",
+        "name": "persevering face",
+        "tags": [
+            "face",
+            "determined",
+            "struggling",
+            "enduring"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "weary_face",
+        "unicode": "U+1F629",
+        "htmlEntity": [
+            "&#128553;",
+            "&#x1F629;"
+        ],
+        "emoticon": "",
+        "emoji": "😩",
+        "name": "weary face",
+        "tags": [
+            "face",
+            "tired",
+            "exhausted",
+            "drained"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "tired_face",
+        "unicode": "U+1F62B",
+        "htmlEntity": [
+            "&#128555;",
+            "&#x1F62B;"
+        ],
+        "emoticon": "",
+        "emoji": "😫",
+        "name": "tired face",
+        "tags": [
+            "face",
+            "exhausted",
+            "sleepy",
+            "drained"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "dizzy_face",
+        "unicode": "U+1F635",
+        "htmlEntity": [
+            "&#128553;",
+            "&#x1F635;"
+        ],
+        "emoticon": "",
+        "emoji": "😵",
+        "name": "dizzy face",
+        "tags": [
+            "face",
+            "dizzy",
+            "lightheaded",
+            "spinning"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_spiral_eyes",
+        "unicode": "U+1F634",
+        "htmlEntity": [
+            "&#128564;",
+            "&#x1F634;"
+        ],
+        "emoticon": "",
+        "emoji": "😵‍💫",
+        "name": "face with spiral eyes",
+        "tags": [
+            "face",
+            "dizzy",
+            "confused",
+            "mind blown"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "shivering_face",
+        "unicode": "U+1F976",
+        "htmlEntity": [
+            "&#129314;",
+            "&#x1F976;"
+        ],
+        "emoticon": "",
+        "emoji": "🥶",
+        "name": "shivering face",
+        "tags": [
+            "face",
+            "cold",
+            "chilly",
+            "frozen"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hot_face",
+        "unicode": "U+1F975",
+        "htmlEntity": [
+            "&#129313;",
+            "&#x1F975;"
+        ],
+        "emoticon": "",
+        "emoji": "🥵",
+        "name": "hot face",
+        "tags": [
+            "face",
+            "hot",
+            "sweating",
+            "overheated"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "nauseated_face",
+        "unicode": "U+1F922",
+        "htmlEntity": [
+            "&#129322;",
+            "&#x1F922;"
+        ],
+        "emoticon": "",
+        "emoji": "🤢",
+        "name": "nauseated face",
+        "tags": [
+            "face",
+            "sick",
+            "disgust",
+            "nausea"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_vomiting",
+        "unicode": "U+1F92E",
+        "htmlEntity": [
+            "&#129318;",
+            "&#x1F92E;"
+        ],
+        "emoticon": "",
+        "emoji": "🤮",
+        "name": "face vomiting",
+        "tags": [
+            "face",
+            "sick",
+            "vomit",
+            "nausea"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sleeping_face",
+        "unicode": "U+1F634",
+        "htmlEntity": [
+            "&#128564;",
+            "&#x1F634;"
+        ],
+        "emoticon": "",
+        "emoji": "😴",
+        "name": "sleeping face",
+        "tags": [
+            "face",
+            "sleepy",
+            "sleep",
+            "tired"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sleepy_face",
+        "unicode": "U+1F62A",
+        "htmlEntity": [
+            "&#128554;",
+            "&#x1F62A;"
+        ],
+        "emoticon": "",
+        "emoji": "😪",
+        "name": "sleepy face",
+        "tags": [
+            "face",
+            "sleepy",
+            "tired",
+            "exhausted"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sneezing_face",
+        "unicode": "U+1F927",
+        "htmlEntity": [
+            "&#129319;",
+            "&#x1F927;"
+        ],
+        "emoticon": "",
+        "emoji": "🤧",
+        "name": "sneezing face",
+        "tags": [
+            "face",
+            "sneeze",
+            "sick",
+            "allergy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_thermometer",
+        "unicode": "U+1F912",
+        "htmlEntity": [
+            "&#129312;",
+            "&#x1F912;"
+        ],
+        "emoticon": "",
+        "emoji": "🤒",
+        "name": "face with thermometer",
+        "tags": [
+            "face",
+            "sick",
+            "fever",
+            "thermometer"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "face_with_head-bandage",
+        "unicode": "U+1F915",
+        "htmlEntity": [
+            "&#129301;",
+            "&#x1F915;"
+        ],
+        "emoticon": "",
+        "emoji": "🤕",
+        "name": "face with head-bandage",
+        "tags": [
+            "face",
+            "injury",
+            "bandage",
+            "hurt"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "medical_mask",
+        "unicode": "U+1F637",
+        "htmlEntity": [
+            "&#128567;",
+            "&#x1F637;"
+        ],
+        "emoticon": "",
+        "emoji": "😷",
+        "name": "medical mask",
+        "tags": [
+            "face",
+            "mask",
+            "sick",
+            "safety"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "lying_face",
+        "unicode": "U+1F925",
+        "htmlEntity": [
+            "&#129317;",
+            "&#x1F925;"
+        ],
+        "emoticon": "",
+        "emoji": "🤥",
+        "name": "lying face",
+        "tags": [
+            "face",
+            "lie",
+            "dishonesty",
+            "deception"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smiling_face_with_halO",
+        "unicode": "U+1F607",
+        "htmlEntity": [
+            "&#128519;",
+            "&#x1F607;"
+        ],
+        "emoticon": "",
+        "emoji": "😇",
+        "name": "smiling face with halo",
+        "tags": [
+            "face",
+            "angel",
+            "good",
+            "halo"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "cowboy_hat_face",
+        "unicode": "U+1F920",
+        "htmlEntity": [
+            "&#129312;",
+            "&#x1F920;"
+        ],
+        "emoticon": "",
+        "emoji": "🤠",
+        "name": "cowboy hat face",
+        "tags": [
+            "face",
+            "cowboy",
+            "western",
+            "hat"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "money_mouth_face",
+        "unicode": "U+1F911",
+        "htmlEntity": [
+            "&#129305;",
+            "&#x1F911;"
+        ],
+        "emoticon": "",
+        "emoji": "🤑",
+        "name": "money-mouth face",
+        "tags": [
+            "face",
+            "money",
+            "greedy",
+            "rich"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "nerd_face",
+        "unicode": "U+1F913",
+        "htmlEntity": [
+            "&#129313;",
+            "&#x1F913;"
+        ],
+        "emoticon": "",
+        "emoji": "🤓",
+        "name": "nerd face",
+        "tags": [
+            "face",
+            "nerd",
+            "glasses",
+            "smart"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sunglasses_face",
+        "unicode": "U+1F60E",
+        "htmlEntity": [
+            "&#128526;",
+            "&#x1F60E;"
+        ],
+        "emoticon": "",
+        "emoji": "😎",
+        "name": "sunglasses face",
+        "tags": [
+            "face",
+            "cool",
+            "sunglasses",
+            "chill"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "disguised_face",
+        "unicode": "U+1F978",
+        "htmlEntity": [
+            "&#129320;",
+            "&#x1F978;"
+        ],
+        "emoticon": "",
+        "emoji": "🥸",
+        "name": "disguised face",
+        "tags": [
+            "face",
+            "disguise",
+            "mask",
+            "secretive"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "clown_face",
+        "unicode": "U+1F921",
+        "htmlEntity": [
+            "&#129297;",
+            "&#x1F921;"
+        ],
+        "emoticon": "",
+        "emoji": "🤡",
+        "name": "clown face",
+        "tags": [
+            "face",
+            "clown",
+            "circus",
+            "funny"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smiling_imp",
+        "unicode": "U+1F608",
+        "htmlEntity": [
+            "&#128520;",
+            "&#x1F608;"
+        ],
+        "emoticon": "",
+        "emoji": "😈",
+        "name": "smiling face with horns",
+        "tags": [
+            "face",
+            "devil",
+            "evil",
+            "horns"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "imp",
+        "unicode": "U+1F47F",
+        "htmlEntity": [
+            "&#128127;",
+            "&#x1F47F;"
+        ],
+        "emoticon": "",
+        "emoji": "👿",
+        "name": "imp",
+        "tags": [
+            "face",
+            "devil",
+            "impish",
+            "evil"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "ghost",
+        "unicode": "U+1F47B",
+        "htmlEntity": [
+            "&#128123;",
+            "&#x1F47B;"
+        ],
+        "emoticon": "",
+        "emoji": "👻",
+        "name": "ghost",
+        "tags": [
+            "face",
+            "ghost",
+            "spooky",
+            "halloween"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "skull",
+        "unicode": "U+1F480",
+        "htmlEntity": [
+            "&#128128;",
+            "&#x1F480;"
+        ],
+        "emoticon": "",
+        "emoji": "💀",
+        "name": "skull",
+        "tags": [
+            "face",
+            "skull",
+            "death",
+            "halloween"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "skull_and_crossbones",
+        "unicode": "U+2620",
+        "htmlEntity": [
+            "&#9760;",
+            "&#x2620;"
+        ],
+        "emoticon": "",
+        "emoji": "☠️",
+        "name": "skull and crossbones",
+        "tags": [
+            "skull",
+            "bones",
+            "danger",
+            "poison"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "ogre",
+        "unicode": "U+1F479",
+        "htmlEntity": [
+            "&#128121;",
+            "&#x1F479;"
+        ],
+        "emoticon": "",
+        "emoji": "👹",
+        "name": "ogre",
+        "tags": [
+            "face",
+            "ogre",
+            "monster",
+            "scary"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "goblin",
+        "unicode": "U+1F47A",
+        "htmlEntity": [
+            "&#128122;",
+            "&#x1F47A;"
+        ],
+        "emoticon": "",
+        "emoji": "👺",
+        "name": "goblin",
+        "tags": [
+            "face",
+            "goblin",
+            "monster",
+            "evil"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "jack_o_lantern",
+        "unicode": "U+1F383",
+        "htmlEntity": [
+            "&#127875;",
+            "&#x1F383;"
+        ],
+        "emoticon": "",
+        "emoji": "🎃",
+        "name": "jack-o-lantern",
+        "tags": [
+            "halloween",
+            "pumpkin",
+            "spooky",
+            "face"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "poop",
+        "unicode": "U+1F4A9",
+        "htmlEntity": [
+            "&#128169;",
+            "&#x1F4A9;"
+        ],
+        "emoticon": "",
+        "emoji": "💩",
+        "name": "pile of poo",
+        "tags": [
+            "poop",
+            "mess",
+            "gross",
+            "funny"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "robot",
+        "unicode": "U+1F916",
+        "htmlEntity": [
+            "&#129304;",
+            "&#x1F916;"
+        ],
+        "emoticon": "",
+        "emoji": "🤖",
+        "name": "robot face",
+        "tags": [
+            "robot",
+            "machine",
+            "tech",
+            "face"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "extraterrestrial_alien",
+        "unicode": "U+1F47D",
+        "htmlEntity": [
+            "&#128125;",
+            "&#x1F47D;"
+        ],
+        "emoticon": "",
+        "emoji": "👽",
+        "name": "extraterrestrial alien",
+        "tags": [
+            "alien",
+            "extraterrestrial",
+            "space",
+            "green"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "alien_monster",
+        "unicode": "U+1F47E",
+        "htmlEntity": [
+            "&#128126;",
+            "&#x1F47E;"
+        ],
+        "emoticon": "",
+        "emoji": "👾",
+        "name": "alien monster",
+        "tags": [
+            "alien",
+            "monster",
+            "space",
+            "game"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "new_moon_face",
+        "unicode": "U+1F31A",
+        "htmlEntity": [
+            "&#127758;",
+            "&#x1F31A;"
+        ],
+        "emoticon": "",
+        "emoji": "🌚",
+        "name": "new moon face",
+        "tags": [
+            "moon",
+            "dark",
+            "face",
+            "night"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "full_moon_face",
+        "unicode": "U+1F31D",
+        "htmlEntity": [
+            "&#127761;",
+            "&#x1F31D;"
+        ],
+        "emoticon": "",
+        "emoji": "🌝",
+        "name": "full moon face",
+        "tags": [
+            "moon",
+            "full moon",
+            "night",
+            "face"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sun_with_face",
+        "unicode": "U+1F31E",
+        "htmlEntity": [
+            "&#127762;",
+            "&#x1F31E;"
+        ],
+        "emoticon": "",
+        "emoji": "🌞",
+        "name": "sun with face",
+        "tags": [
+            "sun",
+            "day",
+            "face",
+            "summer"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "waning_gibbous_moon_face",
+        "unicode": "U+1F31B",
+        "htmlEntity": [
+            "&#127759;",
+            "&#x1F31B;"
+        ],
+        "emoticon": "",
+        "emoji": "🌛",
+        "name": "waning gibbous moon face",
+        "tags": [
+            "moon",
+            "gibbous",
+            "night",
+            "face"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "last_quarter_moon_face",
+        "unicode": "U+1F318",
+        "htmlEntity": [
+            "&#127744;",
+            "&#x1F318;"
+        ],
+        "emoticon": "",
+        "emoji": "🌜",
+        "name": "last quarter moon face",
+        "tags": [
+            "moon",
+            "night",
+            "quarter",
+            "face"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "see_no_evil_monkey",
+        "unicode": "U+1F648",
+        "htmlEntity": [
+            "&#128584;",
+            "&#x1F648;"
+        ],
+        "emoticon": "",
+        "emoji": "🙈",
+        "name": "see-no-evil monkey",
+        "tags": [
+            "monkey",
+            "see no evil",
+            "animal",
+            "shy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hear_no_evil_monkey",
+        "unicode": "U+1F649",
+        "htmlEntity": [
+            "&#128585;",
+            "&#x1F649;"
+        ],
+        "emoticon": "",
+        "emoji": "🙉",
+        "name": "hear-no-evil monkey",
+        "tags": [
+            "monkey",
+            "hear no evil",
+            "animal",
+            "shy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "speak_no_evil_monkey",
+        "unicode": "U+1F64A",
+        "htmlEntity": [
+            "&#128586;",
+            "&#x1F64A;"
+        ],
+        "emoticon": "",
+        "emoji": "🙊",
+        "name": "speak-no-evil monkey",
+        "tags": [
+            "monkey",
+            "speak no evil",
+            "animal",
+            "shy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "smiling_cat_with_heart-eyes",
+        "unicode": "U+1F63A",
+        "htmlEntity": [
+            "&#128570;",
+            "&#x1F63A;"
+        ],
+        "emoticon": "",
+        "emoji": "😺",
+        "name": "smiling cat with heart-eyes",
+        "tags": [
+            "cat",
+            "heart eyes",
+            "smiling",
+            "love"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "grinning_cat",
+        "unicode": "U+1F638",
+        "htmlEntity": [
+            "&#128552;",
+            "&#x1F638;"
+        ],
+        "emoticon": "",
+        "emoji": "😸",
+        "name": "grinning cat",
+        "tags": [
+            "cat",
+            "grinning",
+            "happy",
+            "smiling"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "tears_of_joy_cat",
+        "unicode": "U+1F639",
+        "htmlEntity": [
+            "&#128553;",
+            "&#x1F639;"
+        ],
+        "emoticon": "",
+        "emoji": "😹",
+        "name": "tears of joy cat",
+        "tags": [
+            "cat",
+            "laugh",
+            "tears of joy",
+            "funny"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_eyes_cat",
+        "unicode": "U+1F63B",
+        "htmlEntity": [
+            "&#128587;",
+            "&#x1F63B;"
+        ],
+        "emoticon": "",
+        "emoji": "😻",
+        "name": "heart-eyes cat",
+        "tags": [
+            "cat",
+            "love",
+            "heart eyes",
+            "adorable"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "cat_with_wry_smile",
+        "unicode": "U+1F63C",
+        "htmlEntity": [
+            "&#128588;",
+            "&#x1F63C;"
+        ],
+        "emoticon": "",
+        "emoji": "😼",
+        "name": "cat with wry smile",
+        "tags": [
+            "cat",
+            "smile",
+            "wry smile",
+            "sly"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "cat_with_pouting_face",
+        "unicode": "U+1F63D",
+        "htmlEntity": [
+            "&#128589;",
+            "&#x1F63D;"
+        ],
+        "emoticon": "",
+        "emoji": "😽",
+        "name": "cat with pouting face",
+        "tags": [
+            "cat",
+            "pouting",
+            "sad",
+            "cute"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "weary_cat_face",
+        "unicode": "U+1F640",
+        "htmlEntity": [
+            "&#128576;",
+            "&#x1F640;"
+        ],
+        "emoticon": "",
+        "emoji": "🙀",
+        "name": "weary cat face",
+        "tags": [
+            "cat",
+            "weary",
+            "tired",
+            "sad"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "crying_cat_face",
+        "unicode": "U+1F63F",
+        "htmlEntity": [
+            "&#128591;",
+            "&#x1F63F;"
+        ],
+        "emoticon": "",
+        "emoji": "😿",
+        "name": "crying cat face",
+        "tags": [
+            "cat",
+            "cry",
+            "sad",
+            "tears"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pouting_cat_face",
+        "unicode": "U+1F63E",
+        "htmlEntity": [
+            "&#128590;",
+            "&#x1F63E;"
+        ],
+        "emoticon": "",
+        "emoji": "😾",
+        "name": "pouting cat face",
+        "tags": [
+            "cat",
+            "pouting",
+            "angry",
+            "sad"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "dizzy",
+        "unicode": "U+1F4AB",
+        "htmlEntity": [
+            "&#128171;",
+            "&#x1F4AB;"
+        ],
+        "emoticon": "",
+        "emoji": "💫",
+        "name": "dizzy",
+        "tags": [
+            "sparkles",
+            "dizzy",
+            "motion",
+            "energy"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "star",
+        "unicode": "U+2B50",
+        "htmlEntity": [
+            "&#11088;",
+            "&#x2B50;"
+        ],
+        "emoticon": "",
+        "emoji": "⭐",
+        "name": "star",
+        "tags": [
+            "star",
+            "shine",
+            "bright",
+            "night"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "glowing_star",
+        "unicode": "U+1F31F",
+        "htmlEntity": [
+            "&#127767;",
+            "&#x1F31F;"
+        ],
+        "emoticon": "",
+        "emoji": "🌟",
+        "name": "glowing star",
+        "tags": [
+            "star",
+            "shine",
+            "glowing",
+            "night"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sparkles",
+        "unicode": "U+2728",
+        "htmlEntity": [
+            "&#10024;",
+            "&#x2728;"
+        ],
+        "emoticon": "",
+        "emoji": "✨",
+        "name": "sparkles",
+        "tags": [
+            "sparkles",
+            "shine",
+            "magic",
+            "twinkle"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "explosion",
+        "unicode": "U+1F4A5",
+        "htmlEntity": [
+            "&#128165;",
+            "&#x1F4A5;"
+        ],
+        "emoticon": "",
+        "emoji": "💥",
+        "name": "collision",
+        "tags": [
+            "explosion",
+            "burst",
+            "boom",
+            "shock"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "dash",
+        "unicode": "U+1F4A8",
+        "htmlEntity": [
+            "&#128168;",
+            "&#x1F4A8;"
+        ],
+        "emoticon": "",
+        "emoji": "💨",
+        "name": "dash symbol",
+        "tags": [
+            "motion",
+            "wind",
+            "dash",
+            "speed"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "sweat_drops",
+        "unicode": "U+1F4A6",
+        "htmlEntity": [
+            "&#128166;",
+            "&#x1F4A6;"
+        ],
+        "emoticon": "",
+        "emoji": "💦",
+        "name": "sweat droplets",
+        "tags": [
+            "water",
+            "sweat",
+            "humidity",
+            "exercise"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "zzz",
+        "unicode": "U+1F4A4",
+        "htmlEntity": [
+            "&#128164;",
+            "&#x1F4A4;"
+        ],
+        "emoticon": "",
+        "emoji": "💤",
+        "name": "sleeping symbol",
+        "tags": [
+            "sleep",
+            "tired",
+            "zzz",
+            "rest"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hole",
+        "unicode": "U+1F573",
+        "htmlEntity": [
+            "&#128371;",
+            "&#x1F573;"
+        ],
+        "emoticon": "",
+        "emoji": "🕳️",
+        "name": "hole",
+        "tags": [
+            "hole",
+            "dark",
+            "empty",
+            "ground"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "fire",
+        "unicode": "U+1F525",
+        "htmlEntity": [
+            "&#128293;",
+            "&#x1F525;"
+        ],
+        "emoticon": "",
+        "emoji": "🔥",
+        "name": "fire",
+        "tags": [
+            "fire",
+            "flame",
+            "heat",
+            "burn"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "hundred_points",
+        "unicode": "U+1F4AF",
+        "htmlEntity": [
+            "&#128175;",
+            "&#x1F4AF;"
+        ],
+        "emoticon": "",
+        "emoji": "💯",
+        "name": "hundred points",
+        "tags": [
+            "hundred",
+            "points",
+            "score",
+            "achievement"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "tada",
+        "unicode": "U+1F389",
+        "htmlEntity": [
+            "&#127881;",
+            "&#x1F389;"
+        ],
+        "emoticon": "",
+        "emoji": "🎉",
+        "name": "tada",
+        "tags": [
+            "celebration",
+            "party",
+            "confetti",
+            "event"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "red_heart",
+        "unicode": "U+2764",
+        "htmlEntity": [
+            "&#10084;",
+            "&#x2764;"
+        ],
+        "emoticon": "",
+        "emoji": "❤️",
+        "name": "red heart",
+        "tags": [
+            "heart",
+            "love",
+            "romance",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "orange_heart",
+        "unicode": "U+1F9E1",
+        "htmlEntity": [
+            "&#129505;",
+            "&#x1F9E1;"
+        ],
+        "emoticon": "",
+        "emoji": "🧡",
+        "name": "orange heart",
+        "tags": [
+            "heart",
+            "orange",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "yellow_heart",
+        "unicode": "U+1F49B",
+        "htmlEntity": [
+            "&#128155;",
+            "&#x1F49B;"
+        ],
+        "emoticon": "",
+        "emoji": "💛",
+        "name": "yellow heart",
+        "tags": [
+            "heart",
+            "yellow",
+            "affection",
+            "friendship"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "green_heart",
+        "unicode": "U+1F49A",
+        "htmlEntity": [
+            "&#128154;",
+            "&#x1F49A;"
+        ],
+        "emoticon": "",
+        "emoji": "💚",
+        "name": "green heart",
+        "tags": [
+            "heart",
+            "green",
+            "love",
+            "nature"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "blue_heart",
+        "unicode": "U+1F499",
+        "htmlEntity": [
+            "&#128153;",
+            "&#x1F499;"
+        ],
+        "emoticon": "",
+        "emoji": "💙",
+        "name": "blue heart",
+        "tags": [
+            "heart",
+            "blue",
+            "trust",
+            "peace"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "purple_heart",
+        "unicode": "U+1F49C",
+        "htmlEntity": [
+            "&#128156;",
+            "&#x1F49C;"
+        ],
+        "emoticon": "",
+        "emoji": "💜",
+        "name": "purple heart",
+        "tags": [
+            "heart",
+            "purple",
+            "love",
+            "luxury"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "brown_heart",
+        "unicode": "U+1F90D",
+        "htmlEntity": [
+            "&#129309;",
+            "&#x1F90D;"
+        ],
+        "emoticon": "",
+        "emoji": "🤎",
+        "name": "brown heart",
+        "tags": [
+            "heart",
+            "brown",
+            "love",
+            "solidarity"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "black_heart",
+        "unicode": "U+1F5A4",
+        "htmlEntity": [
+            "&#128420;",
+            "&#x1F5A4;"
+        ],
+        "emoticon": "",
+        "emoji": "🖤",
+        "name": "black heart",
+        "tags": [
+            "heart",
+            "black",
+            "love",
+            "dark"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "green_heart_sparkle",
+        "unicode": "U+1F49D",
+        "htmlEntity": [
+            "&#128157;",
+            "&#x1F49D;"
+        ],
+        "emoticon": "",
+        "emoji": "🩶",
+        "name": "green heart with sparkle",
+        "tags": [
+            "heart",
+            "green",
+            "sparkle",
+            "shine"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "white_heart",
+        "unicode": "U+1F90D",
+        "htmlEntity": [
+            "&#129309;",
+            "&#x1F90D;"
+        ],
+        "emoticon": "",
+        "emoji": "🤍",
+        "name": "white heart",
+        "tags": [
+            "heart",
+            "white",
+            "love",
+            "pure"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "pink_heart",
+        "unicode": "U+1F90E",
+        "htmlEntity": [
+            "&#129310;",
+            "&#x1F90E;"
+        ],
+        "emoticon": "",
+        "emoji": "🩷",
+        "name": "pink heart",
+        "tags": [
+            "heart",
+            "pink",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_with_arrow",
+        "unicode": "U+1F498",
+        "htmlEntity": [
+            "&#128152;",
+            "&#x1F498;"
+        ],
+        "emoticon": "",
+        "emoji": "💘",
+        "name": "heart with arrow",
+        "tags": [
+            "heart",
+            "arrow",
+            "love",
+            "romance"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_with_ribbon",
+        "unicode": "U+1F49D",
+        "htmlEntity": [
+            "&#128157;",
+            "&#x1F49D;"
+        ],
+        "emoticon": "",
+        "emoji": "💝",
+        "name": "heart with ribbon",
+        "tags": [
+            "heart",
+            "ribbon",
+            "gift",
+            "love"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_with_sparkles",
+        "unicode": "U+1F496",
+        "htmlEntity": [
+            "&#128150;",
+            "&#x1F496;"
+        ],
+        "emoticon": "",
+        "emoji": "💖",
+        "name": "sparkling heart",
+        "tags": [
+            "heart",
+            "sparkles",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_with_eyes",
+        "unicode": "U+1F497",
+        "htmlEntity": [
+            "&#128151;",
+            "&#x1F497;"
+        ],
+        "emoticon": "",
+        "emoji": "💗",
+        "name": "heart with eyes",
+        "tags": [
+            "heart",
+            "love",
+            "eyes",
+            "adoration"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "beating_heart",
+        "unicode": "U+1F493",
+        "htmlEntity": [
+            "&#128149;",
+            "&#x1F493;"
+        ],
+        "emoticon": "",
+        "emoji": "💓",
+        "name": "beating heart",
+        "tags": [
+            "heart",
+            "beating",
+            "pulse",
+            "love"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "revolving_hearts",
+        "unicode": "U+1F49E",
+        "htmlEntity": [
+            "&#128158;",
+            "&#x1F49E;"
+        ],
+        "emoticon": "",
+        "emoji": "💞",
+        "name": "revolving hearts",
+        "tags": [
+            "heart",
+            "revolving",
+            "love",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "two_hearts",
+        "unicode": "U+1F495",
+        "htmlEntity": [
+            "&#128149;",
+            "&#x1F495;"
+        ],
+        "emoticon": "",
+        "emoji": "💕",
+        "name": "two hearts",
+        "tags": [
+            "hearts",
+            "love",
+            "affection",
+            "together"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "love_letter",
+        "unicode": "U+1F48C",
+        "htmlEntity": [
+            "&#128140;",
+            "&#x1F48C;"
+        ],
+        "emoticon": "",
+        "emoji": "💌",
+        "name": "love letter",
+        "tags": [
+            "letter",
+            "love",
+            "message",
+            "affection"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_decoration",
+        "unicode": "U+1F49F",
+        "htmlEntity": [
+            "&#128159;",
+            "&#x1F49F;"
+        ],
+        "emoticon": "",
+        "emoji": "💟",
+        "name": "heart decoration",
+        "tags": [
+            "heart",
+            "decoration",
+            "love",
+            "symbol"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heavy_heart_exclamation",
+        "unicode": "U+2763",
+        "htmlEntity": [
+            "&#10083;",
+            "&#x2763;"
+        ],
+        "emoticon": "",
+        "emoji": "❣️",
+        "name": "heavy heart exclamation",
+        "tags": [
+            "heart",
+            "exclamation",
+            "love",
+            "shock"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "heart_on_fire",
+        "unicode": "U+2764 U+200B U+FE0F",
+        "htmlEntity": [
+            "&#10084;&#8205;&#65039;",
+            "&#x2764;&#x200B;&#xFE0F;"
+        ],
+        "emoticon": "",
+        "emoji": "❤️‍🔥",
+        "name": "heart on fire",
+        "tags": [
+            "heart",
+            "fire",
+            "love",
+            "passion"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "kiss_mark",
+        "unicode": "U+1F48B",
+        "htmlEntity": [
+            "&#128139;",
+            "&#x1F48B;"
+        ],
+        "emoticon": "",
+        "emoji": "💋",
+        "name": "kiss mark",
+        "tags": [
+            "kiss",
+            "mark",
+            "affection",
+            "love"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "people_hugging",
+        "unicode": "U+1F917",
+        "htmlEntity": [
+            "&#129303;",
+            "&#x1F917;"
+        ],
+        "emoticon": "",
+        "emoji": "🫂",
+        "name": "people hugging",
+        "tags": [
+            "hug",
+            "affection",
+            "people",
+            "together"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "busts_in_silhouette",
+        "unicode": "U+1F465",
+        "htmlEntity": [
+            "&#128101;",
+            "&#x1F465;"
+        ],
+        "emoticon": "",
+        "emoji": "👥",
+        "name": "busts in silhouette",
+        "tags": [
+            "people",
+            "silhouette",
+            "group",
+            "profile"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "bust_in_silhouette",
+        "unicode": "U+1F464",
+        "htmlEntity": [
+            "&#128100;",
+            "&#x1F464;"
+        ],
+        "emoticon": "",
+        "emoji": "👤",
+        "name": "bust in silhouette",
+        "tags": [
+            "person",
+            "silhouette",
+            "profile",
+            "user"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "speaking_head_in_silhouette",
+        "unicode": "U+1F5E3",
+        "htmlEntity": [
+            "&#128611;",
+            "&#x1F5E3;"
+        ],
+        "emoticon": "",
+        "emoji": "🗣️",
+        "name": "speaking head in silhouette",
+        "tags": [
+            "speaking",
+            "silhouette",
+            "head",
+            "voice"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "footprints",
+        "unicode": "U+1F463",
+        "htmlEntity": [
+            "&#128099;",
+            "&#x1F463;"
+        ],
+        "emoticon": "",
+        "emoji": "👣",
+        "name": "footprints",
+        "tags": [
+            "footprints",
+            "steps",
+            "walk",
+            "track"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "brain",
+        "unicode": "U+1F9E0",
+        "htmlEntity": [
+            "&#129504;",
+            "&#x1F9E0;"
+        ],
+        "emoticon": "",
+        "emoji": "🧠",
+        "name": "brain",
+        "tags": [
+            "brain",
+            "mind",
+            "thinking",
+            "intelligence"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "anatomical_heart",
+        "unicode": "U+1FA7A",
+        "htmlEntity": [
+            "&#129418;",
+            "&#x1FA7A;"
+        ],
+        "emoticon": "",
+        "emoji": "🫀",
+        "name": "anatomical heart",
+        "tags": [
+            "heart",
+            "anatomy",
+            "organ",
+            "life"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "lungs",
+        "unicode": "U+1FAC1",
+        "htmlEntity": [
+            "&#129489;",
+            "&#x1FAC1;"
+        ],
+        "emoticon": "",
+        "emoji": "🫁",
+        "name": "lungs",
+        "tags": [
+            "lungs",
+            "breathing",
+            "respiratory",
+            "health"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "drop_of_blood",
+        "unicode": "U+1FA78",
+        "htmlEntity": [
+            "&#129400;",
+            "&#x1FA78;"
+        ],
+        "emoticon": "",
+        "emoji": "🩸",
+        "name": "drop of blood",
+        "tags": [
+            "blood",
+            "drop",
+            "health",
+            "red"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "microbe",
+        "unicode": "U+1F9A0",
+        "htmlEntity": [
+            "&#129472;",
+            "&#x1F9A0;"
+        ],
+        "emoticon": "",
+        "emoji": "🦠",
+        "name": "microbe",
+        "tags": [
+            "microbe",
+            "germ",
+            "virus",
+            "bacteria"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "tooth",
+        "unicode": "U+1F9B7",
+        "htmlEntity": [
+            "&#129495;",
+            "&#x1F9B7;"
+        ],
+        "emoticon": "",
+        "emoji": "🦷",
+        "name": "tooth",
+        "tags": [
+            "tooth",
+            "dentistry",
+            "mouth",
+            "teeth",
+            "oral"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "bone",
+        "unicode": "U+1F9B4",
+        "htmlEntity": [
+            "&#129492;",
+            "&#x1F9B4;"
+        ],
+        "emoticon": "",
+        "emoji": "🦴",
+        "name": "bone",
+        "tags": [
+            "bone",
+            "skeleton",
+            "skeleton",
+            "human",
+            "health"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "eyes",
+        "unicode": "U+1F440",
+        "htmlEntity": [
+            "&#128064;",
+            "&#x1F440;"
+        ],
+        "emoticon": "",
+        "emoji": "👀",
+        "name": "eyes",
+        "tags": [
+            "eyes",
+            "look",
+            "watching",
+            "staring",
+            "vision"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "eye",
+        "unicode": "U+1F441",
+        "htmlEntity": [
+            "&#128065;",
+            "&#x1F441;"
+        ],
+        "emoticon": "",
+        "emoji": "👁️",
+        "name": "eye",
+        "tags": [
+            "eye",
+            "vision",
+            "watching",
+            "sight"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "mouth",
+        "unicode": "U+1F444",
+        "htmlEntity": [
+            "&#128068;",
+            "&#x1F444;"
+        ],
+        "emoticon": "",
+        "emoji": "👄",
+        "name": "mouth",
+        "tags": [
+            "mouth",
+            "lips",
+            "speak",
+            "talking",
+            "expression"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "bite",
+        "unicode": "U+1FAE6",
+        "htmlEntity": [
+            "&#129518;",
+            "&#x1FAE6;"
+        ],
+        "emoticon": "",
+        "emoji": "🫦",
+        "name": "biting lip",
+        "tags": [
+            "biting",
+            "lip",
+            "expression",
+            "flirting",
+            "mouth"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    },
+    {
+        "slug": "tongue",
+        "unicode": "U+1F445",
+        "htmlEntity": [
+            "&#128069;",
+            "&#x1F445;"
+        ],
+        "emoticon": "",
+        "emoji": "👅",
+        "name": "tongue",
+        "tags": [
+            "tongue",
+            "mouth",
+            "taste",
+            "licking",
+            "oral"
+        ],
+        "variant": [],
+        "group": "Smileys and emotions"
+    }
+]
