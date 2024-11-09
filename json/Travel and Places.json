@@ -1,0 +1,1986 @@
+[
+    {
+        "slug": "stop_sign",
+        "unicode": "U+1F6D1",
+        "htmlEntity": [
+            "&#128680;",
+            "&#x1F6D1;"
+        ],
+        "emoticon": "",
+        "emoji": "🛑",
+        "name": "stop sign",
+        "tags": [
+            "traffic",
+            "warning"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "construction",
+        "unicode": "U+1F6A7",
+        "htmlEntity": [
+            "&#128680;",
+            "&#x1F6A7;"
+        ],
+        "emoticon": "",
+        "emoji": "🚧",
+        "name": "construction",
+        "tags": [
+            "work",
+            "road",
+            "traffic"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "police_car_light",
+        "unicode": "U+1F6A8",
+        "htmlEntity": [
+            "&#128681;",
+            "&#x1F6A8;"
+        ],
+        "emoticon": "",
+        "emoji": "🚨",
+        "name": "police car light",
+        "tags": [
+            "emergency",
+            "alert"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "fuel_pump",
+        "unicode": "U+26FD",
+        "htmlEntity": [
+            "&#99837;",
+            "&#x26FD;"
+        ],
+        "emoticon": "",
+        "emoji": "⛽",
+        "name": "fuel pump",
+        "tags": [
+            "gas",
+            "fuel"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "oil_drum",
+        "unicode": "U+1F6E2",
+        "htmlEntity": [
+            "&#128994;",
+            "&#x1F6E2;"
+        ],
+        "emoticon": "",
+        "emoji": "🛢️",
+        "name": "oil drum",
+        "tags": [
+            "oil",
+            "storage"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "compass",
+        "unicode": "U+1F9ED",
+        "htmlEntity": [
+            "&#129478;",
+            "&#x1F9ED;"
+        ],
+        "emoticon": "",
+        "emoji": "🧭",
+        "name": "compass",
+        "tags": [
+            "navigation",
+            "travel"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "wheel",
+        "unicode": "U+1F6E4",
+        "htmlEntity": [
+            "&#128996;",
+            "&#x1F6E4;"
+        ],
+        "emoticon": "",
+        "emoji": "🛞",
+        "name": "wheel",
+        "tags": [
+            "transportation",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "ringed_planet",
+        "unicode": "U+1F6F6",
+        "htmlEntity": [
+            "&#128998;",
+            "&#x1F6F6;"
+        ],
+        "emoticon": "",
+        "emoji": "🛟",
+        "name": "ringed planet",
+        "tags": [
+            "space",
+            "planet"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "anchor",
+        "unicode": "U+2693",
+        "htmlEntity": [
+            "&#9875;",
+            "&#x2693;"
+        ],
+        "emoticon": "",
+        "emoji": "⚓",
+        "name": "anchor",
+        "tags": [
+            "nautical",
+            "ship"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bus_stop",
+        "unicode": "U+1F68F",
+        "htmlEntity": [
+            "&#128655;",
+            "&#x1F68F;"
+        ],
+        "emoticon": "",
+        "emoji": "🚏",
+        "name": "bus stop",
+        "tags": [
+            "transport",
+            "bus",
+            "stop"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "metro",
+        "unicode": "U+1F687",
+        "htmlEntity": [
+            "&#128679;",
+            "&#x1F687;"
+        ],
+        "emoticon": "",
+        "emoji": "🚇",
+        "name": "metro",
+        "tags": [
+            "train",
+            "transport",
+            "subway"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "traffic_light",
+        "unicode": "U+1F6A5",
+        "htmlEntity": [
+            "&#128677;",
+            "&#x1F6A5;"
+        ],
+        "emoticon": "",
+        "emoji": "🚥",
+        "name": "traffic light",
+        "tags": [
+            "signal",
+            "traffic"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "horizontal_traffic_light",
+        "unicode": "U+1F6A6",
+        "htmlEntity": [
+            "&#128678;",
+            "&#x1F6A6;"
+        ],
+        "emoticon": "",
+        "emoji": "🚦",
+        "name": "horizontal traffic light",
+        "tags": [
+            "signal",
+            "traffic"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bicycle",
+        "unicode": "U+1F6B2",
+        "htmlEntity": [
+            "&#128690;",
+            "&#x1F6B2;"
+        ],
+        "emoticon": "",
+        "emoji": "🚲",
+        "name": "bicycle",
+        "tags": [
+            "transport",
+            "bike"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "motor_scooter",
+        "unicode": "U+1F6F5",
+        "htmlEntity": [
+            "&#128997;",
+            "&#x1F6F5;"
+        ],
+        "emoticon": "",
+        "emoji": "🛵",
+        "name": "motor scooter",
+        "tags": [
+            "scooter",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "motorcycle",
+        "unicode": "U+1F3CD",
+        "htmlEntity": [
+            "&#127911;",
+            "&#x1F3CD;"
+        ],
+        "emoticon": "",
+        "emoji": "🏍️",
+        "name": "motorcycle",
+        "tags": [
+            "bike",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "car",
+        "unicode": "U+1F697",
+        "htmlEntity": [
+            "&#128661;",
+            "&#x1F697;"
+        ],
+        "emoticon": "",
+        "emoji": "🚙",
+        "name": "car",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "taxi",
+        "unicode": "U+1F695",
+        "htmlEntity": [
+            "&#128659;",
+            "&#x1F695;"
+        ],
+        "emoticon": "",
+        "emoji": "🚗",
+        "name": "taxi",
+        "tags": [
+            "transport",
+            "taxi",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "pickup_truck",
+        "unicode": "U+1F6B6",
+        "htmlEntity": [
+            "&#128690;",
+            "&#x1F6B6;"
+        ],
+        "emoticon": "",
+        "emoji": "🛻",
+        "name": "pickup truck",
+        "tags": [
+            "vehicle",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "minibus",
+        "unicode": "U+1F680",
+        "htmlEntity": [
+            "&#128640;",
+            "&#x1F680;"
+        ],
+        "emoticon": "",
+        "emoji": "🚐",
+        "name": "minibus",
+        "tags": [
+            "transport",
+            "bus"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "delivery_truck",
+        "unicode": "U+1F69A",
+        "htmlEntity": [
+            "&#128674;",
+            "&#x1F69A;"
+        ],
+        "emoticon": "",
+        "emoji": "🚚",
+        "name": "delivery truck",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "articulated_lorry",
+        "unicode": "U+1F69B",
+        "htmlEntity": [
+            "&#128675;",
+            "&#x1F69B;"
+        ],
+        "emoticon": "",
+        "emoji": "🚛",
+        "name": "articulated lorry",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "tractor",
+        "unicode": "U+1F69C",
+        "htmlEntity": [
+            "&#128676;",
+            "&#x1F69C;"
+        ],
+        "emoticon": "",
+        "emoji": "🚜",
+        "name": "tractor",
+        "tags": [
+            "vehicle",
+            "farm"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "racing_car",
+        "unicode": "U+1F3CE",
+        "htmlEntity": [
+            "&#127910;",
+            "&#x1F3CE;"
+        ],
+        "emoticon": "",
+        "emoji": "🏎️",
+        "name": "racing car",
+        "tags": [
+            "vehicle",
+            "race"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "fire_engine",
+        "unicode": "U+1F692",
+        "htmlEntity": [
+            "&#128658;",
+            "&#x1F692;"
+        ],
+        "emoticon": "",
+        "emoji": "🚒",
+        "name": "fire engine",
+        "tags": [
+            "emergency",
+            "fire",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "ambulance",
+        "unicode": "U+1F691",
+        "htmlEntity": [
+            "&#128657;",
+            "&#x1F691;"
+        ],
+        "emoticon": "",
+        "emoji": "🚑",
+        "name": "ambulance",
+        "tags": [
+            "medical",
+            "emergency"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "police_car",
+        "unicode": "U+1F693",
+        "htmlEntity": [
+            "&#128656;",
+            "&#x1F693;"
+        ],
+        "emoticon": "",
+        "emoji": "🚓",
+        "name": "police car",
+        "tags": [
+            "emergency",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "taxi",
+        "unicode": "U+1F695",
+        "htmlEntity": [
+            "&#128659;",
+            "&#x1F695;"
+        ],
+        "emoticon": "",
+        "emoji": "🚕",
+        "name": "taxi",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "rickshaw",
+        "unicode": "U+1F6F9",
+        "htmlEntity": [
+            "&#128721;",
+            "&#x1F6F9;"
+        ],
+        "emoticon": "",
+        "emoji": "🛺",
+        "name": "rickshaw",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bus",
+        "unicode": "U+1F68C",
+        "htmlEntity": [
+            "&#128652;",
+            "&#x1F68C;"
+        ],
+        "emoticon": "",
+        "emoji": "🚌",
+        "name": "bus",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "train",
+        "unicode": "U+1F688",
+        "htmlEntity": [
+            "&#128680;",
+            "&#x1F688;"
+        ],
+        "emoticon": "",
+        "emoji": "🚈",
+        "name": "train",
+        "tags": [
+            "transport",
+            "train"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bullet_train",
+        "unicode": "U+1F684",
+        "htmlEntity": [
+            "&#128684;",
+            "&#x1F684;"
+        ],
+        "emoticon": "",
+        "emoji": "🚅",
+        "name": "bullet train",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "train",
+        "unicode": "U+1F686",
+        "htmlEntity": [
+            "&#128678;",
+            "&#x1F686;"
+        ],
+        "emoticon": "",
+        "emoji": "🚄",
+        "name": "train",
+        "tags": [
+            "transport",
+            "train"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "train",
+        "unicode": "U+1F682",
+        "htmlEntity": [
+            "&#128674;",
+            "&#x1F682;"
+        ],
+        "emoticon": "",
+        "emoji": "🚂",
+        "name": "train",
+        "tags": [
+            "transport",
+            "train"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "railway_car",
+        "unicode": "U+1F683",
+        "htmlEntity": [
+            "&#128675;",
+            "&#x1F683;"
+        ],
+        "emoticon": "",
+        "emoji": "🚃",
+        "name": "railway car",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "railway_car",
+        "unicode": "U+1F688",
+        "htmlEntity": [
+            "&#128680;",
+            "&#x1F688;"
+        ],
+        "emoticon": "",
+        "emoji": "🚋",
+        "name": "railway car",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "trolleybus",
+        "unicode": "U+1F68E",
+        "htmlEntity": [
+            "&#128654;",
+            "&#x1F68E;"
+        ],
+        "emoticon": "",
+        "emoji": "🚎",
+        "name": "trolleybus",
+        "tags": [
+            "bus",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "mountain_railway",
+        "unicode": "U+1F69E",
+        "htmlEntity": [
+            "&#128670;",
+            "&#x1F69E;"
+        ],
+        "emoticon": "",
+        "emoji": "🚞",
+        "name": "mountain railway",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "light_rail",
+        "unicode": "U+1F68C",
+        "htmlEntity": [
+            "&#128652;",
+            "&#x1F68C;"
+        ],
+        "emoticon": "",
+        "emoji": "🚊",
+        "name": "light rail",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "station",
+        "unicode": "U+1F689",
+        "htmlEntity": [
+            "&#128681;",
+            "&#x1F689;"
+        ],
+        "emoticon": "",
+        "emoji": "🚉",
+        "name": "station",
+        "tags": [
+            "transport",
+            "train",
+            "platform"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bus_stop",
+        "unicode": "U+1F68F",
+        "htmlEntity": [
+            "&#128655;",
+            "&#x1F68F;"
+        ],
+        "emoticon": "",
+        "emoji": "🚍",
+        "name": "bus stop",
+        "tags": [
+            "bus",
+            "stop",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "police_car",
+        "unicode": "U+1F693",
+        "htmlEntity": [
+            "&#128656;",
+            "&#x1F693;"
+        ],
+        "emoticon": "",
+        "emoji": "🚔",
+        "name": "police car",
+        "tags": [
+            "emergency",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "oncoming_automobile",
+        "unicode": "U+1F698",
+        "htmlEntity": [
+            "&#128660;",
+            "&#x1F698;"
+        ],
+        "emoticon": "",
+        "emoji": "🚘",
+        "name": "oncoming automobile",
+        "tags": [
+            "car",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "taxi",
+        "unicode": "U+1F695",
+        "htmlEntity": [
+            "&#128659;",
+            "&#x1F695;"
+        ],
+        "emoticon": "",
+        "emoji": "🚖",
+        "name": "taxi",
+        "tags": [
+            "transport",
+            "vehicle"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "railway_car",
+        "unicode": "U+1F688",
+        "htmlEntity": [
+            "&#128680;",
+            "&#x1F688;"
+        ],
+        "emoticon": "",
+        "emoji": "🚆",
+        "name": "railway car",
+        "tags": [
+            "train",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "ship",
+        "unicode": "U+1F6A2",
+        "htmlEntity": [
+            "&#128674;",
+            "&#x1F6A2;"
+        ],
+        "emoticon": "",
+        "emoji": "🚢",
+        "name": "ship",
+        "tags": [
+            "water",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "passenger_ship",
+        "unicode": "U+1F6F3",
+        "htmlEntity": [
+            "&#128997;",
+            "&#x1F6F3;"
+        ],
+        "emoticon": "",
+        "emoji": "🛳️",
+        "name": "passenger ship",
+        "tags": [
+            "ship",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "motorboat",
+        "unicode": "U+1F6E5",
+        "htmlEntity": [
+            "&#128996;",
+            "&#x1F6E5;"
+        ],
+        "emoticon": "",
+        "emoji": "🛥️",
+        "name": "motorboat",
+        "tags": [
+            "boat",
+            "water",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "speedboat",
+        "unicode": "U+1F6A4",
+        "htmlEntity": [
+            "&#128668;",
+            "&#x1F6A4;"
+        ],
+        "emoticon": "",
+        "emoji": "🚤",
+        "name": "speedboat",
+        "tags": [
+            "boat",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "ferry",
+        "unicode": "U+26F4",
+        "htmlEntity": [
+            "&#99844;",
+            "&#x26F4;"
+        ],
+        "emoticon": "",
+        "emoji": "⛴️",
+        "name": "ferry",
+        "tags": [
+            "boat",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "sailboat",
+        "unicode": "U+26F5",
+        "htmlEntity": [
+            "&#99845;",
+            "&#x26F5;"
+        ],
+        "emoticon": "",
+        "emoji": "⛵",
+        "name": "sailboat",
+        "tags": [
+            "boat",
+            "water"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "canoe",
+        "unicode": "U+1F6F6",
+        "htmlEntity": [
+            "&#128998;",
+            "&#x1F6F6;"
+        ],
+        "emoticon": "",
+        "emoji": "🛶",
+        "name": "canoe",
+        "tags": [
+            "boat",
+            "water",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "suspension_railway",
+        "unicode": "U+1F69F",
+        "htmlEntity": [
+            "&#128671;",
+            "&#x1F69F;"
+        ],
+        "emoticon": "",
+        "emoji": "🚟",
+        "name": "suspension railway",
+        "tags": [
+            "transport",
+            "train"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "aerial_tramway",
+        "unicode": "U+1F6A1",
+        "htmlEntity": [
+            "&#128673;",
+            "&#x1F6A1;"
+        ],
+        "emoticon": "",
+        "emoji": "🚠",
+        "name": "aerial tramway",
+        "tags": [
+            "transport",
+            "cable"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "cable_car",
+        "unicode": "U+1F6A0",
+        "htmlEntity": [
+            "&#128672;",
+            "&#x1F6A0;"
+        ],
+        "emoticon": "",
+        "emoji": "🚡",
+        "name": "cable car",
+        "tags": [
+            "transport",
+            "cable"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "helicopter",
+        "unicode": "U+1F681",
+        "htmlEntity": [
+            "&#128641;",
+            "&#x1F681;"
+        ],
+        "emoticon": "",
+        "emoji": "🚁",
+        "name": "helicopter",
+        "tags": [
+            "air",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "flying_saucer",
+        "unicode": "U+1F6F8",
+        "htmlEntity": [
+            "&#128748;",
+            "&#x1F6F8;"
+        ],
+        "emoticon": "",
+        "emoji": "🛸",
+        "name": "flying saucer",
+        "tags": [
+            "alien",
+            "space"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "rocket",
+        "unicode": "U+1F680",
+        "htmlEntity": [
+            "&#128640;",
+            "&#x1F680;"
+        ],
+        "emoticon": "",
+        "emoji": "🚀",
+        "name": "rocket",
+        "tags": [
+            "space",
+            "travel"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "airplane_departure",
+        "unicode": "U+1F6EB",
+        "htmlEntity": [
+            "&#128747;",
+            "&#x1F6EB;"
+        ],
+        "emoticon": "",
+        "emoji": "🛫",
+        "name": "airplane departure",
+        "tags": [
+            "air",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "airplane_arrival",
+        "unicode": "U+1F6EC",
+        "htmlEntity": [
+            "&#128748;",
+            "&#x1F6EC;"
+        ],
+        "emoticon": "",
+        "emoji": "🛬",
+        "name": "airplane arrival",
+        "tags": [
+            "air",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "small_airplane",
+        "unicode": "U+1F6E9",
+        "htmlEntity": [
+            "&#128757;",
+            "&#x1F6E9;"
+        ],
+        "emoticon": "",
+        "emoji": "🛩️",
+        "name": "small airplane",
+        "tags": [
+            "airplane",
+            "transport"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "water_slide",
+        "unicode": "U+1F6E1",
+        "htmlEntity": [
+            "&#128761;",
+            "&#x1F6E1;"
+        ],
+        "emoticon": "",
+        "emoji": "🛝",
+        "name": "water slide",
+        "tags": [
+            "amusement",
+            "park",
+            "slide"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "roller_coaster",
+        "unicode": "U+1F3A2",
+        "htmlEntity": [
+            "&#127906;",
+            "&#x1F3A2;"
+        ],
+        "emoticon": "",
+        "emoji": "🎢",
+        "name": "roller coaster",
+        "tags": [
+            "amusement",
+            "park",
+            "ride"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "ferris_wheel",
+        "unicode": "U+1F3A1",
+        "htmlEntity": [
+            "&#127905;",
+            "&#x1F3A1;"
+        ],
+        "emoticon": "",
+        "emoji": "🎡",
+        "name": "ferris wheel",
+        "tags": [
+            "amusement",
+            "park"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "carousel_horse",
+        "unicode": "U+1F3A0",
+        "htmlEntity": [
+            "&#127904;",
+            "&#x1F3A0;"
+        ],
+        "emoticon": "",
+        "emoji": "🎠",
+        "name": "carousel horse",
+        "tags": [
+            "amusement",
+            "park",
+            "horse"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "circus_tent",
+        "unicode": "U+1F3AA",
+        "htmlEntity": [
+            "&#127910;",
+            "&#x1F3AA;"
+        ],
+        "emoticon": "",
+        "emoji": "🎪",
+        "name": "circus tent",
+        "tags": [
+            "circus",
+            "performance"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "tokyo_tower",
+        "unicode": "U+1F5FC",
+        "htmlEntity": [
+            "&#128508;",
+            "&#x1F5FC;"
+        ],
+        "emoticon": "",
+        "emoji": "🗼",
+        "name": "tokyo tower",
+        "tags": [
+            "building",
+            "tower"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "statue_of_liberty",
+        "unicode": "U+1F5FD",
+        "htmlEntity": [
+            "&#128509;",
+            "&#x1F5FD;"
+        ],
+        "emoticon": "",
+        "emoji": "🗽",
+        "name": "statue of liberty",
+        "tags": [
+            "building",
+            "landmark"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "moyai",
+        "unicode": "U+1F5FF",
+        "htmlEntity": [
+            "&#128511;",
+            "&#x1F5FF;"
+        ],
+        "emoticon": "",
+        "emoji": "🗿",
+        "name": "moyai",
+        "tags": [
+            "statue",
+            "moai"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "mount_fuji",
+        "unicode": "U+1F5FB",
+        "htmlEntity": [
+            "&#128507;",
+            "&#x1F5FB;"
+        ],
+        "emoticon": "",
+        "emoji": "🗻",
+        "name": "mount fuji",
+        "tags": [
+            "mountain",
+            "landmark"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "classical_building",
+        "unicode": "U+1F3DB",
+        "htmlEntity": [
+            "&#127993;",
+            "&#x1F3DB;"
+        ],
+        "emoticon": "",
+        "emoji": "🏛️",
+        "name": "classical building",
+        "tags": [
+            "building",
+            "architecture"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "carnival",
+        "unicode": "U+1F3AA",
+        "htmlEntity": [
+            "&#127910;",
+            "&#x1F3AA;"
+        ],
+        "emoticon": "",
+        "emoji": "🎪",
+        "name": "circus tent",
+        "tags": [
+            "amusement",
+            "entertainment"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "fountain",
+        "unicode": "U+26F2",
+        "htmlEntity": [
+            "&#99842;",
+            "&#x26F2;"
+        ],
+        "emoticon": "",
+        "emoji": "⛲",
+        "name": "fountain",
+        "tags": [
+            "water",
+            "park"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "shinto_shrine",
+        "unicode": "U+26E9",
+        "htmlEntity": [
+            "&#99833;",
+            "&#x26E9;"
+        ],
+        "emoticon": "",
+        "emoji": "⛩️",
+        "name": "shinto shrine",
+        "tags": [
+            "shrine",
+            "japan"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "synagogue",
+        "unicode": "U+1F54D",
+        "htmlEntity": [
+            "&#128781;",
+            "&#x1F54D;"
+        ],
+        "emoticon": "",
+        "emoji": "🕍",
+        "name": "synagogue",
+        "tags": [
+            "building",
+            "jewish"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "mosque",
+        "unicode": "U+1F54C",
+        "htmlEntity": [
+            "&#128780;",
+            "&#x1F54C;"
+        ],
+        "emoticon": "",
+        "emoji": "🕌",
+        "name": "mosque",
+        "tags": [
+            "building",
+            "islamic"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "kaaba",
+        "unicode": "U+1F5F0",
+        "htmlEntity": [
+            "&#128528;",
+            "&#x1F5F0;"
+        ],
+        "emoticon": "",
+        "emoji": "🕋",
+        "name": "kaaba",
+        "tags": [
+            "building",
+            "islamic"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "hindu_temple",
+        "unicode": "U+1F6D5",
+        "htmlEntity": [
+            "&#128853;",
+            "&#x1F6D5;"
+        ],
+        "emoticon": "",
+        "emoji": "🛕",
+        "name": "hindu temple",
+        "tags": [
+            "building",
+            "temple"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "church",
+        "unicode": "U+26EA",
+        "htmlEntity": [
+            "&#99826;",
+            "&#x26EA;"
+        ],
+        "emoticon": "",
+        "emoji": "⛪",
+        "name": "church",
+        "tags": [
+            "building",
+            "christian"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "wedding",
+        "unicode": "U+1F492",
+        "htmlEntity": [
+            "&#128140;",
+            "&#x1F492;"
+        ],
+        "emoticon": "",
+        "emoji": "💒",
+        "name": "wedding",
+        "tags": [
+            "building",
+            "celebration"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "love_hotel",
+        "unicode": "U+1F3E9",
+        "htmlEntity": [
+            "&#127973;",
+            "&#x1F3E9;"
+        ],
+        "emoticon": "",
+        "emoji": "🏩",
+        "name": "love hotel",
+        "tags": [
+            "hotel",
+            "romance"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "castle",
+        "unicode": "U+1F3F0",
+        "htmlEntity": [
+            "&#127984;",
+            "&#x1F3F0;"
+        ],
+        "emoticon": "",
+        "emoji": "🏯",
+        "name": "castle",
+        "tags": [
+            "building",
+            "fortress"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "european_castle",
+        "unicode": "U+1F3F1",
+        "htmlEntity": [
+            "&#127985;",
+            "&#x1F3F1;"
+        ],
+        "emoticon": "",
+        "emoji": "🏰",
+        "name": "european castle",
+        "tags": [
+            "building",
+            "fortress"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "construction_site",
+        "unicode": "U+1F3D7",
+        "htmlEntity": [
+            "&#127995;",
+            "&#x1F3D7;"
+        ],
+        "emoticon": "",
+        "emoji": "🏗️",
+        "name": "construction site",
+        "tags": [
+            "construction",
+            "building"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "office_building",
+        "unicode": "U+1F3E2",
+        "htmlEntity": [
+            "&#127974;",
+            "&#x1F3E2;"
+        ],
+        "emoticon": "",
+        "emoji": "🏢",
+        "name": "office building",
+        "tags": [
+            "building",
+            "office"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "factory",
+        "unicode": "U+1F3ED",
+        "htmlEntity": [
+            "&#127981;",
+            "&#x1F3ED;"
+        ],
+        "emoticon": "",
+        "emoji": "🏭",
+        "name": "factory",
+        "tags": [
+            "building",
+            "industry"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "shopping_mall",
+        "unicode": "U+1F3EC",
+        "htmlEntity": [
+            "&#127980;",
+            "&#x1F3EC;"
+        ],
+        "emoticon": "",
+        "emoji": "🏬",
+        "name": "shopping mall",
+        "tags": [
+            "building",
+            "shopping"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "convenience_store",
+        "unicode": "U+1F3FA",
+        "htmlEntity": [
+            "&#127974;",
+            "&#x1F3FA;"
+        ],
+        "emoticon": "",
+        "emoji": "🏪",
+        "name": "convenience store",
+        "tags": [
+            "store",
+            "shopping"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "stadium",
+        "unicode": "U+1F3C stadium",
+        "htmlEntity": [
+            "&#127942;",
+            "&#x1F3C stadium;"
+        ],
+        "emoticon": "",
+        "emoji": "🏟️",
+        "name": "stadium",
+        "tags": [
+            "sports",
+            "venue"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bank",
+        "unicode": "U+1F3E6",
+        "htmlEntity": [
+            "&#127974;",
+            "&#x1F3E6;"
+        ],
+        "emoticon": "",
+        "emoji": "🏦",
+        "name": "bank",
+        "tags": [
+            "building",
+            "money"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "school",
+        "unicode": "U+1F3EB",
+        "htmlEntity": [
+            "&#127979;",
+            "&#x1F3EB;"
+        ],
+        "emoticon": "",
+        "emoji": "🏫",
+        "name": "school",
+        "tags": [
+            "building",
+            "education"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "hotel",
+        "unicode": "U+1F3E8",
+        "htmlEntity": [
+            "&#127978;",
+            "&#x1F3E8;"
+        ],
+        "emoticon": "",
+        "emoji": "🏨",
+        "name": "hotel",
+        "tags": [
+            "building",
+            "accommodation"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "post_office",
+        "unicode": "U+1F3E3",
+        "htmlEntity": [
+            "&#127975;",
+            "&#x1F3E3;"
+        ],
+        "emoticon": "",
+        "emoji": "🏣",
+        "name": "post office",
+        "tags": [
+            "building",
+            "mail"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bank",
+        "unicode": "U+1F3E6",
+        "htmlEntity": [
+            "&#127974;",
+            "&#x1F3E6;"
+        ],
+        "emoticon": "",
+        "emoji": "🏦",
+        "name": "bank",
+        "tags": [
+            "building",
+            "money"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "hospital",
+        "unicode": "U+1F3E5",
+        "htmlEntity": [
+            "&#127973;",
+            "&#x1F3E5;"
+        ],
+        "emoticon": "",
+        "emoji": "🏥",
+        "name": "hospital",
+        "tags": [
+            "building",
+            "health"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "derelict_house",
+        "unicode": "U+1F3DA",
+        "htmlEntity": [
+            "&#127994;",
+            "&#x1F3DA;"
+        ],
+        "emoticon": "",
+        "emoji": "🏚️",
+        "name": "derelict house",
+        "tags": [
+            "building",
+            "abandoned"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "house",
+        "unicode": "U+1F3E0",
+        "htmlEntity": [
+            "&#127969;",
+            "&#x1F3E0;"
+        ],
+        "emoticon": "",
+        "emoji": "🏠",
+        "name": "house",
+        "tags": [
+            "building",
+            "home"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "house_with_garden",
+        "unicode": "U+1F3E1",
+        "htmlEntity": [
+            "&#127970;",
+            "&#x1F3E1;"
+        ],
+        "emoticon": "",
+        "emoji": "🏡",
+        "name": "house with garden",
+        "tags": [
+            "building",
+            "home"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "houses",
+        "unicode": "U+1F3D8",
+        "htmlEntity": [
+            "&#127996;",
+            "&#x1F3D8;"
+        ],
+        "emoticon": "",
+        "emoji": "🏘️",
+        "name": "houses",
+        "tags": [
+            "building",
+            "home"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "house_with_roof",
+        "unicode": "U+1F6E0",
+        "htmlEntity": [
+            "&#128736;",
+            "&#x1F6E0;"
+        ],
+        "emoticon": "",
+        "emoji": "🛖",
+        "name": "house with roof",
+        "tags": [
+            "building",
+            "home"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "tent",
+        "unicode": "U+1F3FB",
+        "htmlEntity": [
+            "&#127995;",
+            "&#x1F3FB;"
+        ],
+        "emoticon": "",
+        "emoji": "⛺",
+        "name": "tent",
+        "tags": [
+            "camping",
+            "outdoors"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "camping",
+        "unicode": "U+1F3CB",
+        "htmlEntity": [
+            "&#127891;",
+            "&#x1F3CB;"
+        ],
+        "emoticon": "",
+        "emoji": "🏕️",
+        "name": "camping",
+        "tags": [
+            "camping",
+            "outdoors"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "beach_umbrella",
+        "unicode": "U+1F4F1",
+        "htmlEntity": [
+            "&#127922;",
+            "&#x1F4F1;"
+        ],
+        "emoticon": "",
+        "emoji": "⛱️",
+        "name": "beach umbrella",
+        "tags": [
+            "beach",
+            "sun"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "cityscape",
+        "unicode": "U+1F304",
+        "htmlEntity": [
+            "&#127756;",
+            "&#x1F304;"
+        ],
+        "emoticon": "",
+        "emoji": "🏙️",
+        "name": "cityscape",
+        "tags": [
+            "city",
+            "buildings"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "cityscape_at_dusk",
+        "unicode": "U+1F306",
+        "htmlEntity": [
+            "&#127758;",
+            "&#x1F306;"
+        ],
+        "emoticon": "",
+        "emoji": "🌆",
+        "name": "cityscape at dusk",
+        "tags": [
+            "city",
+            "sunset"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "cityscape_at_night",
+        "unicode": "U+1F307",
+        "htmlEntity": [
+            "&#127759;",
+            "&#x1F307;"
+        ],
+        "emoticon": "",
+        "emoji": "🌇",
+        "name": "cityscape at night",
+        "tags": [
+            "city",
+            "night"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "night_with_stars",
+        "unicode": "U+1F303",
+        "htmlEntity": [
+            "&#127759;",
+            "&#x1F303;"
+        ],
+        "emoticon": "",
+        "emoji": "🌃",
+        "name": "night with stars",
+        "tags": [
+            "night",
+            "sky"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "bridge_at_night",
+        "unicode": "U+1F301",
+        "htmlEntity": [
+            "&#127761;",
+            "&#x1F301;"
+        ],
+        "emoticon": "",
+        "emoji": "🌉",
+        "name": "bridge at night",
+        "tags": [
+            "bridge",
+            "night"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "foggy",
+        "unicode": "U+1F301",
+        "htmlEntity": [
+            "&#127761;",
+            "&#x1F301;"
+        ],
+        "emoticon": "",
+        "emoji": "🌁",
+        "name": "foggy",
+        "tags": [
+            "fog",
+            "weather"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "railway_track",
+        "unicode": "U+1F6E4",
+        "htmlEntity": [
+            "&#128758;",
+            "&#x1F6E4;"
+        ],
+        "emoticon": "",
+        "emoji": "🛤️",
+        "name": "railway track",
+        "tags": [
+            "transportation",
+            "rail"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "motorway",
+        "unicode": "U+1F6E2",
+        "htmlEntity": [
+            "&#128760;",
+            "&#x1F6E2;"
+        ],
+        "emoticon": "",
+        "emoji": "🛣️",
+        "name": "motorway",
+        "tags": [
+            "road",
+            "transportation"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "japan",
+        "unicode": "U+1F5FE",
+        "htmlEntity": [
+            "&#128511;",
+            "&#x1F5FE;"
+        ],
+        "emoticon": "",
+        "emoji": "🗾",
+        "name": "map of Japan",
+        "tags": [
+            "map",
+            "country"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "world_map",
+        "unicode": "U+1F5FA",
+        "htmlEntity": [
+            "&#128506;",
+            "&#x1F5FA;"
+        ],
+        "emoticon": "",
+        "emoji": "🗺️",
+        "name": "world map",
+        "tags": [
+            "map",
+            "navigation"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "globe_with_meridians",
+        "unicode": "U+1F30D",
+        "htmlEntity": [
+            "&#127757;",
+            "&#x1F30D;"
+        ],
+        "emoticon": "",
+        "emoji": "🌐",
+        "name": "globe with meridians",
+        "tags": [
+            "globe",
+            "world"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "seat",
+        "unicode": "U+1F4BA",
+        "htmlEntity": [
+            "&#128186;",
+            "&#x1F4BA;"
+        ],
+        "emoticon": "",
+        "emoji": "💺",
+        "name": "seat",
+        "tags": [
+            "chair",
+            "seat"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    },
+    {
+        "slug": "luggage",
+        "unicode": "U+1F9F3",
+        "htmlEntity": [
+            "&#129722;",
+            "&#x1F9F3;"
+        ],
+        "emoticon": "",
+        "emoji": "🧳",
+        "name": "luggage",
+        "tags": [
+            "baggage",
+            "travel"
+        ],
+        "variant": [],
+        "group": "Travel and Places"
+    }
+]
