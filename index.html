@@ -9,7 +9,15 @@
 
 <body>
 
-    <input type="text" name="" id="">
+    <script>
+        const urls = ["./data/Animals and Nature.txt", "./data/Flags.txt", "./data/Food and Drink.txt", "./data/Objects.txt", "./data/People.txt", "./data/Smileys and emotions.txt", "./data/Symbols.txt", "./data/Travel and Places.txt"]
+        async function fetchData() {
+            const res = await fetch(urls[7])
+            const text = await res.text()
+            console.log(text)
+        }
+        fetchData()
+    </script>
 </body>
 
 </html>
