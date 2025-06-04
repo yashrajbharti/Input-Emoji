@@ -84,4 +84,26 @@ JSON
      "variant": ["👍", "👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"],
      "group": "Smileys and emotions"
     }
-    ```
+    ```![Screenshot_20240911-004022](https://github.com/user-attachments/assets/270d6923-a5a9-47ad-b75b-9df83718cdcb)
+![Screenshot_20240911-003600](https://github.com/user-attachments/assets/c775324a-815d-4207-a1f3-19fcaa3fbe72)
+![Screenshot_20240911-003556](https://github.com/user-attachments/assets/f16cd470-70b5-4fb1-9c34-6892e506d050)
+![Screenshot 2024-09-11 at 12 36 59 AM](https://github.com/user-attachments/assets/44f84a33-dd62-483b-b00d-703b386e6e1c)
+
+
+### References
+
+https://github.com/jmadler/emoji-picker
+
+https://github.com/joeattardi/picmo
+
+https://emojipedia.org
+
+https://github.com/w3c/html/issues/495
+
+https://discourse.wicg.io/t/invoke-emoji-input/1030/
+
+https://www.npmjs.com/package/react-input-emoji
+
+https://stackoverflow.com/questions/66261433/add-emojis-to-input
+
+    
