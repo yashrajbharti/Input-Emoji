@@ -793,6 +793,16 @@ code {
   max-height: 220px;
 }
 
+/* Pure CSS Syntax Highlighting Tokens */
+.tok-punct { color: #71717a; }
+.tok-tag { color: #7dd3fc; }
+.tok-attr { color: #c4b5fd; }
+.tok-str { color: #86efac; }
+.tok-key { color: #93c5fd; }
+.tok-num { color: #fcd34d; }
+.tok-bool { color: #fda4af; }
+.tok-comment { color: #71717a; font-style: italic; }
+
 /* ---------- Integration Modes Cards ---------- */
 .modes-grid {
   display: grid;

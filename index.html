@@ -394,7 +394,7 @@
               <h2 class="card-title">Selected Emoji JSON</h2>
               <button type="button" class="btn btn-ghost btn-xs" id="btn-copy-json">Copy</button>
             </div>
-            <pre id="json-inspector" class="code-panel">// Pick an emoji to inspect its structured JSON payload</pre>
+            <pre id="json-inspector" class="code-panel"><span class="tok-comment">// Pick an emoji to inspect its structured JSON payload</span></pre>
           </div>
 
           <div class="card">
@@ -612,24 +612,71 @@
         persist: false,
       };
 
-      function updateSnippet() {
-        const attrs = [state.mode, state.position];
-        if (state.themeColor !== "light") attrs.push(`theme-color="${state.themeColor}"`);
-        if (state.accentColor) attrs.push(`accent-color="${state.accentColor}"`);
-        if (state.fontColor) attrs.push(`font-color="${state.fontColor}"`);
-        if (state.typography) attrs.push(`typography="${state.typography}"`);
-        if (state.size !== "md") attrs.push(`size="${state.size}"`);
-        if (state.defaultSkinTone !== "0") attrs.push(`default-skin-tone="${state.defaultSkinTone}"`);
-        if (state.lockSkinTone) attrs.push("lock-skin-tone");
-        if (state.isShortCut) {
-          attrs.push("isShortCut");
-          if (state.shortcut !== "ctrl+e") attrs.push(`shortcut="${state.shortcut}"`);
-        }
-        if (state.showUnicode) attrs.push("show-unicode");
-        if (state.persist) attrs.push("persist");
+      /* ---------- Pure-CSS Syntax Highlighting (Zero Libraries) ---------- */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
 
-        liveSnippet.textContent =
-          `<input-emoji\n  ${attrs.join("\n  ")}\n></input-emoji>`;
+      function highlightJson(obj) {
+        const json = JSON.stringify(obj, null, 2);
+        return escapeHtml(json).replace(
+          /(&quot;(?:\\&quot;|\\u[a-fA-F0-9]{4}|\\[^u]|[^\\&]|&(?!quot;))*&quot;(\s*:)?|\b(?:true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+-]?\d+)?|[{}[\],:])/g,
+          (match, _g1, isKey) => {
+            if (isKey) {
+              const colonIdx = match.lastIndexOf(":");
+              return `<span class="tok-key">${match.slice(0, colonIdx)}</span><span class="tok-punct">:</span>`;
+            }
+            if (match.startsWith("&quot;")) return `<span class="tok-str">${match}</span>`;
+            if (match === "true" || match === "false" || match === "null") {
+              return `<span class="tok-bool">${match}</span>`;
+            }
+            if (/^-?\d/.test(match)) return `<span class="tok-num">${match}</span>`;
+            return `<span class="tok-punct">${match}</span>`;
+          }
+        );
+      }
+
+      function renderJsonInspector(obj) {
+        jsonInspector.innerHTML = highlightJson(obj);
+      }
+
+      function updateSnippet() {
+        const attrs = [
+          { name: state.mode },
+          { name: state.position },
+        ];
+        if (state.themeColor !== "light") attrs.push({ name: "theme-color", value: state.themeColor });
+        if (state.accentColor) attrs.push({ name: "accent-color", value: state.accentColor });
+        if (state.fontColor) attrs.push({ name: "font-color", value: state.fontColor });
+        if (state.typography) attrs.push({ name: "typography", value: state.typography });
+        if (state.size !== "md") attrs.push({ name: "size", value: state.size });
+        if (state.defaultSkinTone !== "0") {
+          attrs.push({ name: "default-skin-tone", value: state.defaultSkinTone });
+        }
+        if (state.lockSkinTone) attrs.push({ name: "lock-skin-tone" });
+        if (state.isShortCut) {
+          attrs.push({ name: "isShortCut" });
+          if (state.shortcut !== "ctrl+e") attrs.push({ name: "shortcut", value: state.shortcut });
+        }
+        if (state.showUnicode) attrs.push({ name: "show-unicode" });
+        if (state.persist) attrs.push({ name: "persist" });
+
+        const attrLines = attrs
+          .map(({ name, value }) =>
+            value === undefined
+              ? `  <span class="tok-attr">${escapeHtml(name)}</span>`
+              : `  <span class="tok-attr">${escapeHtml(name)}</span><span class="tok-punct">=</span><span class="tok-str">"${escapeHtml(value)}"</span>`
+          )
+          .join("\n");
+
+        liveSnippet.innerHTML =
+          `<span class="tok-punct">&lt;</span><span class="tok-tag">input-emoji</span>\n` +
+          `${attrLines}\n` +
+          `<span class="tok-punct">&gt;&lt;/</span><span class="tok-tag">input-emoji</span><span class="tok-punct">&gt;</span>`;
       }
 
       /* ---------- LRU & Event Inspector ---------- */
@@ -648,7 +695,7 @@
       }
 
       picker.addEventListener("emoji-select", (e) => {
-        jsonInspector.textContent = JSON.stringify(e.detail, null, 2);
+        renderJsonInspector(e.detail);
         renderLru(picker.getRecentEmojis());
       });
 
@@ -657,11 +704,7 @@
       });
 
       picker.addEventListener("emoji-drop", (e) => {
-        jsonInspector.textContent = JSON.stringify(
-          { event: "emoji-drop", ...e.detail.entry },
-          null,
-          2
-        );
+        renderJsonInspector({ event: "emoji-drop", ...e.detail.entry });
       });
 
       // Copy buttons
@@ -834,7 +877,7 @@
         closeOnSelect: true,
         onSelect: (detail) => {
           fnResult.textContent = `Picked: ${detail.selectedEmoji} (${detail.name})`;
-          jsonInspector.textContent = JSON.stringify(detail, null, 2);
+          renderJsonInspector(detail);
         },
       });
       document.getElementById("btn-fn-drawer").addEventListener("click", (e) => {
