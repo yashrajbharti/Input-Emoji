@@ -17,6 +17,10 @@ import {
 } from "./shortcuts.js";
 
 const RECENT_TAB_ID = "__recent__";
+const SMILE_LINE_SVG =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg>';
+const RECENT_LINE_SVG =
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
 
 function isBooleanAttrEnabled(el, attrName) {
   if (!el.hasAttribute(attrName)) return false;
@@ -807,7 +811,7 @@ export class InputEmojiElement extends BaseHTMLElement {
 
     const disabled = this.hasAttribute("disabled");
     const readonly = this.hasAttribute("readonly");
-    const defaultIcon = this.getAttribute("icon") || "😊";
+    const customIcon = this.getAttribute("icon");
 
     if (mode === "emojiDrawerWithIcon") {
       const btn = document.createElement("button");
@@ -820,7 +824,13 @@ export class InputEmojiElement extends BaseHTMLElement {
 
       const glyphSpan = document.createElement("span");
       glyphSpan.className = "ie-trigger-glyph";
-      glyphSpan.textContent = this._selectedEmoji || defaultIcon;
+      if (this._selectedEmoji) {
+        glyphSpan.textContent = this._selectedEmoji;
+      } else if (customIcon) {
+        glyphSpan.textContent = customIcon;
+      } else {
+        glyphSpan.innerHTML = SMILE_LINE_SVG;
+      }
       btn.appendChild(glyphSpan);
 
       const labelText = this.getAttribute("label");
@@ -915,7 +925,11 @@ export class InputEmojiElement extends BaseHTMLElement {
     toggleBtn.setAttribute("aria-haspopup", "dialog");
     toggleBtn.setAttribute("aria-expanded", String(this._isOpen));
     toggleBtn.disabled = disabled;
-    toggleBtn.textContent = defaultIcon;
+    if (customIcon) {
+      toggleBtn.textContent = customIcon;
+    } else {
+      toggleBtn.innerHTML = SMILE_LINE_SVG;
+    }
     toggleBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       this.toggle();
@@ -1304,7 +1318,7 @@ export class InputEmojiElement extends BaseHTMLElement {
     container.innerHTML = "";
 
     const tabDefs = [
-      { id: RECENT_TAB_ID, icon: "🕒", label: "Frequently Used" },
+      { id: RECENT_TAB_ID, svg: RECENT_LINE_SVG, label: "Frequently Used" },
       ...this._engine.groups.map((g) => ({
         id: g.group,
         icon: g.icon,
@@ -1320,7 +1334,11 @@ export class InputEmojiElement extends BaseHTMLElement {
       btn.setAttribute("aria-label", tab.label);
       btn.setAttribute("title", tab.label);
       btn.setAttribute("aria-selected", String(this._activeGroup === tab.id && !this._searchQuery));
-      btn.textContent = tab.icon;
+      if (tab.svg) {
+        btn.innerHTML = tab.svg;
+      } else {
+        btn.textContent = tab.icon;
+      }
       btn.addEventListener("click", () => {
         this._activeGroup = tab.id;
         if (this._searchQuery) {

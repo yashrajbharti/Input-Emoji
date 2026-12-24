@@ -122,18 +122,19 @@ export const SHADOW_STYLES = `
   border: 1px solid transparent;
   border-radius: 7px;
   background: transparent;
-  color: var(--ie-text);
+  color: var(--ie-muted);
   font-size: 18px;
   cursor: pointer;
   padding: 0;
   flex-shrink: 0;
-  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
   font-variant-emoji: emoji;
 }
 
 .ie-icon-btn:hover:not(:disabled) {
   background: var(--ie-surface-hover);
   border-color: var(--ie-border);
+  color: var(--ie-text);
 }
 
 .ie-icon-btn:focus-visible {
@@ -144,6 +145,7 @@ export const SHADOW_STYLES = `
 .ie-icon-btn[aria-expanded="true"] {
   background: color-mix(in srgb, var(--ie-accent) 14%, var(--ie-bg));
   border-color: color-mix(in srgb, var(--ie-accent) 45%, transparent);
+  color: var(--ie-accent);
 }
 
 .ie-icon-btn:disabled {
@@ -182,9 +184,19 @@ export const SHADOW_STYLES = `
 }
 
 .ie-trigger-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 19px;
   line-height: 1;
+  color: var(--ie-muted);
   font-variant-emoji: emoji;
+  transition: color 0.15s ease;
+}
+
+.ie-trigger-standalone:hover .ie-trigger-glyph,
+.ie-trigger-standalone[aria-expanded="true"] .ie-trigger-glyph {
+  color: var(--ie-text);
 }
 
 /* ---------- Inline :shortcode: Autocomplete ---------- */
@@ -483,15 +495,17 @@ export const SHADOW_STYLES = `
   border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
+  color: var(--ie-muted);
   font-size: 16.5px;
   cursor: pointer;
   opacity: 0.78;
-  transition: opacity 0.14s ease, background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  transition: opacity 0.14s ease, color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
   font-variant-emoji: emoji;
 }
 
 .ie-tab:hover {
   opacity: 1;
+  color: var(--ie-text);
   background: var(--ie-surface-hover);
 }
 
@@ -503,6 +517,7 @@ export const SHADOW_STYLES = `
 
 .ie-tab[aria-selected="true"] {
   opacity: 1;
+  color: var(--ie-accent);
   background: color-mix(in srgb, var(--ie-accent) 13%, var(--ie-surface));
   border-color: color-mix(in srgb, var(--ie-accent) 36%, transparent);
 }
