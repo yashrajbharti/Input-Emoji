@@ -1,26 +1,21 @@
 [
   {
-    "id": 911,
     "slug": "stop_sign",
-    "shortcodes": [
-      "stop_sign",
-      "octagonal_sign"
+    "unicode": [
+      "U+1F6D1"
     ],
-    "unicode": "U+1F6D1",
     "htmlEntity": [
       "&#128721;",
       "&#x1F6D1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛑",
     "name": "stop sign",
     "tags": [
+      "ground transportation",
       "octagonal",
       "sign",
       "stop",
-      "traffic",
-      "warning",
       "stop sign",
       "octagonal sign"
     ],
@@ -28,47 +23,39 @@
     "group": "Travel and Places"
   },
   {
-    "id": 912,
     "slug": "construction",
-    "shortcodes": [
-      "construction"
+    "unicode": [
+      "U+1F6A7"
     ],
-    "unicode": "U+1F6A7",
     "htmlEntity": [
       "&#128679;",
       "&#x1F6A7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚧",
     "name": "construction",
     "tags": [
+      "ground transportation",
       "barrier",
-      "work",
-      "road",
-      "traffic",
       "construction"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 913,
     "slug": "rotating_light",
-    "shortcodes": [
-      "rotating_light",
-      "police_car_light"
+    "unicode": [
+      "U+1F6A8"
     ],
-    "unicode": "U+1F6A8",
     "htmlEntity": [
       "&#128680;",
       "&#x1F6A8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚨",
     "name": "police car light",
     "tags": [
+      "ground transportation",
       "alarm",
       "alert",
       "beacon",
@@ -85,22 +72,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 914,
     "slug": "fuelpump",
-    "shortcodes": [
-      "fuelpump",
-      "fuel_pump"
+    "unicode": [
+      "U+26FD"
     ],
-    "unicode": "U+26FD",
     "htmlEntity": [
       "&#9981;",
       "&#x26FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛽",
     "name": "fuel pump",
     "tags": [
+      "ground transportation",
       "diesel",
       "fuel",
       "fuelpump",
@@ -114,99 +98,88 @@
     "group": "Travel and Places"
   },
   {
-    "id": 915,
     "slug": "oil_drum",
-    "shortcodes": [
-      "oil_drum"
+    "unicode": [
+      "U+1F6E2",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6E2 U+FE0F",
     "htmlEntity": [
       "&#128738;&#65039;",
       "&#x1F6E2;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛢️",
     "name": "oil drum",
     "tags": [
+      "ground transportation",
       "drum",
       "oil",
-      "storage",
       "oil drum"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 916,
     "slug": "compass",
-    "shortcodes": [
-      "compass"
+    "unicode": [
+      "U+1F9ED"
     ],
-    "unicode": "U+1F9ED",
     "htmlEntity": [
       "&#129517;",
       "&#x1F9ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧭",
     "name": "compass",
     "tags": [
+      "globes & maps",
       "direction",
       "magnetic",
       "navigation",
       "orienteering",
-      "travel",
       "compass"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 917,
     "slug": "wheel",
-    "shortcodes": [
-      "wheel"
+    "unicode": [
+      "U+1F6DE"
     ],
-    "unicode": "U+1F6DE",
     "htmlEntity": [
       "&#128734;",
       "&#x1F6DE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛞",
     "name": "wheel",
     "tags": [
+      "ground transportation",
       "car",
       "circle",
       "tire",
       "turn",
       "vehicle",
-      "transportation",
       "wheel"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 918,
     "slug": "ring_buoy",
-    "shortcodes": [
-      "ring_buoy",
-      "lifebuoy"
+    "unicode": [
+      "U+1F6DF"
     ],
-    "unicode": "U+1F6DF",
     "htmlEntity": [
       "&#128735;",
       "&#x1F6DF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛟",
     "name": "ring buoy",
     "tags": [
+      "water transportation",
       "buoy",
       "float",
       "life",
@@ -218,8 +191,6 @@
       "save",
       "saver",
       "swim",
-      "space",
-      "planet",
       "ring buoy",
       "lifebuoy"
     ],
@@ -227,97 +198,83 @@
     "group": "Travel and Places"
   },
   {
-    "id": 919,
     "slug": "anchor",
-    "shortcodes": [
-      "anchor"
+    "unicode": [
+      "U+2693"
     ],
-    "unicode": "U+2693",
     "htmlEntity": [
       "&#9875;",
       "&#x2693;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚓",
     "name": "anchor",
     "tags": [
+      "water transportation",
       "ship",
       "tool",
-      "nautical",
       "anchor"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 920,
     "slug": "busstop",
-    "shortcodes": [
-      "busstop",
-      "bus_stop"
+    "unicode": [
+      "U+1F68F"
     ],
-    "unicode": "U+1F68F",
     "htmlEntity": [
       "&#128655;",
       "&#x1F68F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚏",
     "name": "bus stop",
     "tags": [
+      "ground transportation",
       "bus",
       "busstop",
       "stop",
-      "transport",
       "bus stop"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 921,
     "slug": "metro",
-    "shortcodes": [
-      "metro"
+    "unicode": [
+      "U+1F687"
     ],
-    "unicode": "U+1F687",
     "htmlEntity": [
       "&#128647;",
       "&#x1F687;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚇",
     "name": "metro",
     "tags": [
+      "ground transportation",
       "subway",
       "travel",
-      "train",
-      "transport",
       "metro"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 922,
     "slug": "traffic_light",
-    "shortcodes": [
-      "traffic_light",
-      "horizontal_traffic_light"
+    "unicode": [
+      "U+1F6A5"
     ],
-    "unicode": "U+1F6A5",
     "htmlEntity": [
       "&#128677;",
       "&#x1F6A5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚥",
     "name": "horizontal traffic light",
     "tags": [
+      "ground transportation",
       "horizontal",
       "intersection",
       "light",
@@ -332,21 +289,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 923,
     "slug": "vertical_traffic_light",
-    "shortcodes": [
-      "vertical_traffic_light"
+    "unicode": [
+      "U+1F6A6"
     ],
-    "unicode": "U+1F6A6",
     "htmlEntity": [
       "&#128678;",
       "&#x1F6A6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚦",
     "name": "vertical traffic light",
     "tags": [
+      "ground transportation",
       "drove",
       "intersection",
       "light",
@@ -361,22 +316,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 924,
     "slug": "kick_scooter",
-    "shortcodes": [
-      "kick_scooter",
-      "scooter"
+    "unicode": [
+      "U+1F6F4"
     ],
-    "unicode": "U+1F6F4",
     "htmlEntity": [
       "&#128756;",
       "&#x1F6F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛴",
     "name": "kick scooter",
     "tags": [
+      "ground transportation",
       "kick",
       "scooter",
       "kick scooter"
@@ -385,21 +337,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 925,
     "slug": "manual_wheelchair",
-    "shortcodes": [
-      "manual_wheelchair"
+    "unicode": [
+      "U+1F9BD"
     ],
-    "unicode": "U+1F9BD",
     "htmlEntity": [
       "&#129469;",
       "&#x1F9BD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦽",
     "name": "manual wheelchair",
     "tags": [
+      "ground transportation",
       "accessibility",
       "manual",
       "wheelchair",
@@ -409,21 +359,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 926,
     "slug": "motorized_wheelchair",
-    "shortcodes": [
-      "motorized_wheelchair"
+    "unicode": [
+      "U+1F9BC"
     ],
-    "unicode": "U+1F9BC",
     "htmlEntity": [
       "&#129468;",
       "&#x1F9BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦼",
     "name": "motorized wheelchair",
     "tags": [
+      "ground transportation",
       "accessibility",
       "motorized",
       "wheelchair",
@@ -433,21 +381,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 927,
     "slug": "crutch",
-    "shortcodes": [
-      "crutch"
+    "unicode": [
+      "U+1FA7C"
     ],
-    "unicode": "U+1FA7C",
     "htmlEntity": [
       "&#129660;",
       "&#x1FA7C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🩼",
     "name": "crutch",
     "tags": [
+      "medical",
       "aid",
       "cane",
       "disability",
@@ -462,22 +408,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 928,
     "slug": "bike",
-    "shortcodes": [
-      "bike",
-      "bicycle"
+    "unicode": [
+      "U+1F6B2"
     ],
-    "unicode": "U+1F6B2",
     "htmlEntity": [
       "&#128690;",
       "&#x1F6B2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚲",
     "name": "bicycle",
     "tags": [
+      "ground transportation",
       "bike",
       "class",
       "cycle",
@@ -487,78 +430,67 @@
       "ride",
       "spin",
       "spinning",
-      "transport",
       "bicycle"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 929,
     "slug": "motor_scooter",
-    "shortcodes": [
-      "motor_scooter"
+    "unicode": [
+      "U+1F6F5"
     ],
-    "unicode": "U+1F6F5",
     "htmlEntity": [
       "&#128757;",
       "&#x1F6F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛵",
     "name": "motor scooter",
     "tags": [
+      "ground transportation",
       "motor",
       "scooter",
-      "transport",
       "motor scooter"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 930,
     "slug": "motorcycle",
-    "shortcodes": [
-      "motorcycle"
+    "unicode": [
+      "U+1F3CD",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CD U+FE0F",
     "htmlEntity": [
       "&#127949;&#65039;",
       "&#x1F3CD;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏍️",
     "name": "motorcycle",
     "tags": [
+      "ground transportation",
       "racing",
-      "bike",
-      "transport",
       "motorcycle"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 931,
     "slug": "blue_car",
-    "shortcodes": [
-      "blue_car",
-      "suv",
-      "sport_utility_vehicle"
+    "unicode": [
+      "U+1F699"
     ],
-    "unicode": "U+1F699",
     "htmlEntity": [
       "&#128665;",
       "&#x1F699;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚙",
     "name": "sport utility vehicle",
     "tags": [
+      "ground transportation",
       "car",
       "drive",
       "recreational",
@@ -566,7 +498,6 @@
       "sportutility",
       "utility",
       "vehicle",
-      "transport",
       "blue car",
       "suv",
       "sport utility vehicle"
@@ -575,28 +506,22 @@
     "group": "Travel and Places"
   },
   {
-    "id": 932,
     "slug": "car",
-    "shortcodes": [
-      "car",
-      "red_car",
-      "automobile"
+    "unicode": [
+      "U+1F697"
     ],
-    "unicode": "U+1F697",
     "htmlEntity": [
       "&#128663;",
       "&#x1F697;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚗",
     "name": "automobile",
     "tags": [
+      "ground transportation",
       "car",
       "driving",
       "vehicle",
-      "transport",
-      "taxi",
       "red car",
       "automobile"
     ],
@@ -604,21 +529,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 933,
     "slug": "pickup_truck",
-    "shortcodes": [
-      "pickup_truck"
+    "unicode": [
+      "U+1F6FB"
     ],
-    "unicode": "U+1F6FB",
     "htmlEntity": [
       "&#128763;",
       "&#x1F6FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛻",
     "name": "pickup truck",
     "tags": [
+      "ground transportation",
       "automobile",
       "car",
       "flatbed",
@@ -626,83 +549,72 @@
       "pickup",
       "transportation",
       "truck",
-      "vehicle",
-      "transport",
       "pickup truck"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 934,
     "slug": "minibus",
-    "shortcodes": [
-      "minibus"
+    "unicode": [
+      "U+1F690"
     ],
-    "unicode": "U+1F690",
     "htmlEntity": [
       "&#128656;",
       "&#x1F690;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚐",
     "name": "minibus",
     "tags": [
+      "ground transportation",
       "bus",
       "drive",
       "van",
       "vehicle",
-      "transport",
       "minibus"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 935,
     "slug": "truck",
-    "shortcodes": [
-      "truck",
-      "delivery_truck"
+    "unicode": [
+      "U+1F69A"
     ],
-    "unicode": "U+1F69A",
     "htmlEntity": [
       "&#128666;",
       "&#x1F69A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚚",
     "name": "delivery truck",
     "tags": [
+      "ground transportation",
       "car",
       "delivery",
       "drive",
       "truck",
       "vehicle",
-      "transport",
       "delivery truck"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 936,
     "slug": "articulated_lorry",
-    "shortcodes": [
-      "articulated_lorry"
+    "unicode": [
+      "U+1F69B"
     ],
-    "unicode": "U+1F69B",
     "htmlEntity": [
       "&#128667;",
       "&#x1F69B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚛",
     "name": "articulated lorry",
     "tags": [
+      "ground transportation",
       "articulated",
       "car",
       "drive",
@@ -711,261 +623,227 @@
       "semi",
       "truck",
       "vehicle",
-      "transport",
       "articulated lorry"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 937,
     "slug": "tractor",
-    "shortcodes": [
-      "tractor"
+    "unicode": [
+      "U+1F69C"
     ],
-    "unicode": "U+1F69C",
     "htmlEntity": [
       "&#128668;",
       "&#x1F69C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚜",
     "name": "tractor",
     "tags": [
+      "ground transportation",
       "vehicle",
-      "farm",
       "tractor"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 938,
     "slug": "racing_car",
-    "shortcodes": [
-      "racing_car"
+    "unicode": [
+      "U+1F3CE",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CE U+FE0F",
     "htmlEntity": [
       "&#127950;&#65039;",
       "&#x1F3CE;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏎️",
     "name": "racing car",
     "tags": [
+      "ground transportation",
       "car",
       "racing",
       "zoom",
-      "vehicle",
-      "race",
       "racing car"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 939,
     "slug": "fire_engine",
-    "shortcodes": [
-      "fire_engine"
+    "unicode": [
+      "U+1F692"
     ],
-    "unicode": "U+1F692",
     "htmlEntity": [
       "&#128658;",
       "&#x1F692;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚒",
     "name": "fire engine",
     "tags": [
+      "ground transportation",
       "engine",
       "fire",
       "truck",
-      "emergency",
-      "vehicle",
       "fire engine"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 940,
     "slug": "ambulance",
-    "shortcodes": [
-      "ambulance"
+    "unicode": [
+      "U+1F691"
     ],
-    "unicode": "U+1F691",
     "htmlEntity": [
       "&#128657;",
       "&#x1F691;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚑",
     "name": "ambulance",
     "tags": [
+      "ground transportation",
       "emergency",
       "vehicle",
-      "medical",
       "ambulance"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 941,
     "slug": "police_car",
-    "shortcodes": [
-      "police_car"
+    "unicode": [
+      "U+1F693"
     ],
-    "unicode": "U+1F693",
     "htmlEntity": [
       "&#128659;",
       "&#x1F693;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚓",
     "name": "police car",
     "tags": [
+      "ground transportation",
       "5–0",
       "car",
       "cops",
       "patrol",
       "police",
-      "emergency",
-      "vehicle",
       "police car"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 942,
     "slug": "taxi",
-    "shortcodes": [
-      "taxi"
+    "unicode": [
+      "U+1F695"
     ],
-    "unicode": "U+1F695",
     "htmlEntity": [
       "&#128661;",
       "&#x1F695;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚕",
     "name": "taxi",
     "tags": [
+      "ground transportation",
       "cab",
       "cabbie",
       "car",
       "drive",
       "vehicle",
       "yellow",
-      "transport",
       "taxi"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 943,
     "slug": "auto_rickshaw",
-    "shortcodes": [
-      "auto_rickshaw"
+    "unicode": [
+      "U+1F6FA"
     ],
-    "unicode": "U+1F6FA",
     "htmlEntity": [
       "&#128762;",
       "&#x1F6FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛺",
     "name": "auto rickshaw",
     "tags": [
+      "ground transportation",
       "auto",
       "rickshaw",
       "tuk",
-      "transport",
-      "vehicle",
       "auto rickshaw"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 944,
     "slug": "bus",
-    "shortcodes": [
-      "bus"
+    "unicode": [
+      "U+1F68C"
     ],
-    "unicode": "U+1F68C",
     "htmlEntity": [
       "&#128652;",
       "&#x1F68C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚌",
     "name": "bus",
     "tags": [
+      "ground transportation",
       "school",
       "vehicle",
-      "transport",
       "bus"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 945,
     "slug": "light_rail",
-    "shortcodes": [
-      "light_rail"
+    "unicode": [
+      "U+1F688"
     ],
-    "unicode": "U+1F688",
     "htmlEntity": [
       "&#128648;",
       "&#x1F688;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚈",
     "name": "light rail",
     "tags": [
+      "ground transportation",
       "arrived",
       "light",
       "monorail",
       "rail",
       "railway",
-      "transport",
-      "train",
       "light rail"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 946,
     "slug": "monorail",
-    "shortcodes": [
-      "monorail"
+    "unicode": [
+      "U+1F69D"
     ],
-    "unicode": "U+1F69D",
     "htmlEntity": [
       "&#128669;",
       "&#x1F69D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚝",
     "name": "monorail",
     "tags": [
+      "ground transportation",
       "vehicle",
       "monorail"
     ],
@@ -973,22 +851,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 947,
     "slug": "bullettrain_front",
-    "shortcodes": [
-      "bullettrain_front",
-      "bullet_train"
+    "unicode": [
+      "U+1F685"
     ],
-    "unicode": "U+1F685",
     "htmlEntity": [
       "&#128645;",
       "&#x1F685;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚅",
     "name": "bullet train",
     "tags": [
+      "ground transportation",
       "bullet",
       "high-speed",
       "nose",
@@ -997,7 +872,6 @@
       "speed",
       "train",
       "travel",
-      "transport",
       "bullettrain front",
       "bullet train"
     ],
@@ -1005,28 +879,24 @@
     "group": "Travel and Places"
   },
   {
-    "id": 948,
     "slug": "bullettrain_side",
-    "shortcodes": [
-      "bullettrain_side",
-      "high_speed_train"
+    "unicode": [
+      "U+1F684"
     ],
-    "unicode": "U+1F684",
     "htmlEntity": [
       "&#128644;",
       "&#x1F684;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚄",
     "name": "high-speed train",
     "tags": [
+      "ground transportation",
       "high-speed",
       "railway",
       "shinkansen",
       "speed",
       "train",
-      "transport",
       "bullettrain side",
       "high speed train"
     ],
@@ -1034,22 +904,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 949,
     "slug": "steam_locomotive",
-    "shortcodes": [
-      "steam_locomotive",
-      "locomotive"
+    "unicode": [
+      "U+1F682"
     ],
-    "unicode": "U+1F682",
     "htmlEntity": [
       "&#128642;",
       "&#x1F682;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚂",
     "name": "locomotive",
     "tags": [
+      "ground transportation",
       "caboose",
       "engine",
       "railway",
@@ -1057,7 +924,6 @@
       "train",
       "trains",
       "travel",
-      "transport",
       "steam locomotive",
       "locomotive"
     ],
@@ -1065,21 +931,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 950,
     "slug": "railway_car",
-    "shortcodes": [
-      "railway_car"
+    "unicode": [
+      "U+1F683"
     ],
-    "unicode": "U+1F683",
     "htmlEntity": [
       "&#128643;",
       "&#x1F683;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚃",
     "name": "railway car",
     "tags": [
+      "ground transportation",
       "car",
       "electric",
       "railway",
@@ -1087,238 +951,205 @@
       "tram",
       "travel",
       "trolleybus",
-      "transport",
       "railway car"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 951,
     "slug": "train",
-    "shortcodes": [
-      "train",
-      "tram_car"
+    "unicode": [
+      "U+1F68B"
     ],
-    "unicode": "U+1F68B",
     "htmlEntity": [
       "&#128651;",
       "&#x1F68B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚋",
     "name": "tram car",
     "tags": [
+      "ground transportation",
       "bus",
       "car",
       "tram",
       "trolley",
       "trolleybus",
       "train",
-      "transport",
       "tram car"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 952,
     "slug": "trolleybus",
-    "shortcodes": [
-      "trolleybus"
+    "unicode": [
+      "U+1F68E"
     ],
-    "unicode": "U+1F68E",
     "htmlEntity": [
       "&#128654;",
       "&#x1F68E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚎",
     "name": "trolleybus",
     "tags": [
+      "ground transportation",
       "bus",
       "tram",
       "trolley",
-      "transport",
       "trolleybus"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 953,
     "slug": "mountain_railway",
-    "shortcodes": [
-      "mountain_railway"
+    "unicode": [
+      "U+1F69E"
     ],
-    "unicode": "U+1F69E",
     "htmlEntity": [
       "&#128670;",
       "&#x1F69E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚞",
     "name": "mountain railway",
     "tags": [
+      "ground transportation",
       "car",
       "mountain",
       "railway",
       "trip",
-      "train",
-      "transport",
       "mountain railway"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 954,
     "slug": "tram",
-    "shortcodes": [
-      "tram"
+    "unicode": [
+      "U+1F68A"
     ],
-    "unicode": "U+1F68A",
     "htmlEntity": [
       "&#128650;",
       "&#x1F68A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚊",
     "name": "tram",
     "tags": [
+      "ground transportation",
       "trolleybus",
-      "train",
-      "transport",
       "tram"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 955,
     "slug": "station",
-    "shortcodes": [
-      "station"
+    "unicode": [
+      "U+1F689"
     ],
-    "unicode": "U+1F689",
     "htmlEntity": [
       "&#128649;",
       "&#x1F689;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚉",
     "name": "station",
     "tags": [
+      "ground transportation",
       "railway",
       "train",
-      "transport",
-      "platform",
       "station"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 956,
     "slug": "oncoming_bus",
-    "shortcodes": [
-      "oncoming_bus"
+    "unicode": [
+      "U+1F68D"
     ],
-    "unicode": "U+1F68D",
     "htmlEntity": [
       "&#128653;",
       "&#x1F68D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚍",
     "name": "oncoming bus",
     "tags": [
+      "ground transportation",
       "bus",
       "cars",
       "oncoming",
-      "stop",
-      "transport",
       "oncoming bus"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 957,
     "slug": "oncoming_police_car",
-    "shortcodes": [
-      "oncoming_police_car"
+    "unicode": [
+      "U+1F694"
     ],
-    "unicode": "U+1F694",
     "htmlEntity": [
       "&#128660;",
       "&#x1F694;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚔",
     "name": "oncoming police car",
     "tags": [
+      "ground transportation",
       "car",
       "oncoming",
       "police",
-      "emergency",
-      "transport",
       "oncoming police car"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 958,
     "slug": "oncoming_automobile",
-    "shortcodes": [
-      "oncoming_automobile"
+    "unicode": [
+      "U+1F698"
     ],
-    "unicode": "U+1F698",
     "htmlEntity": [
       "&#128664;",
       "&#x1F698;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚘",
     "name": "oncoming automobile",
     "tags": [
+      "ground transportation",
       "automobile",
       "car",
       "cars",
       "drove",
       "oncoming",
       "vehicle",
-      "transport",
       "oncoming automobile"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 959,
     "slug": "oncoming_taxi",
-    "shortcodes": [
-      "oncoming_taxi"
+    "unicode": [
+      "U+1F696"
     ],
-    "unicode": "U+1F696",
     "htmlEntity": [
       "&#128662;",
       "&#x1F696;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚖",
     "name": "oncoming taxi",
     "tags": [
+      "ground transportation",
       "cab",
       "cabbie",
       "cars",
@@ -1327,86 +1158,73 @@
       "oncoming",
       "taxi",
       "yellow",
-      "transport",
-      "vehicle",
       "oncoming taxi"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 960,
     "slug": "train2",
-    "shortcodes": [
-      "train2",
-      "train"
+    "unicode": [
+      "U+1F686"
     ],
-    "unicode": "U+1F686",
     "htmlEntity": [
       "&#128646;",
       "&#x1F686;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚆",
     "name": "train",
     "tags": [
+      "ground transportation",
       "arrived",
       "choo",
       "railway",
-      "train",
-      "transport",
-      "train2"
+      "train2",
+      "train"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 961,
     "slug": "ship",
-    "shortcodes": [
-      "ship"
+    "unicode": [
+      "U+1F6A2"
     ],
-    "unicode": "U+1F6A2",
     "htmlEntity": [
       "&#128674;",
       "&#x1F6A2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚢",
     "name": "ship",
     "tags": [
+      "water transportation",
       "boat",
       "passenger",
       "travel",
-      "water",
-      "transport",
       "ship"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 962,
     "slug": "passenger_ship",
-    "shortcodes": [
-      "passenger_ship",
-      "cruise_ship"
+    "unicode": [
+      "U+1F6F3",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6F3 U+FE0F",
     "htmlEntity": [
       "&#128755;&#65039;",
       "&#x1F6F3;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛳️",
     "name": "passenger ship",
     "tags": [
+      "water transportation",
       "passenger",
       "ship",
-      "transport",
       "passenger ship",
       "cruise ship"
     ],
@@ -1414,48 +1232,42 @@
     "group": "Travel and Places"
   },
   {
-    "id": 963,
     "slug": "motor_boat",
-    "shortcodes": [
-      "motor_boat",
-      "motorboat"
+    "unicode": [
+      "U+1F6E5",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6E5 U+FE0F",
     "htmlEntity": [
       "&#128741;&#65039;",
       "&#x1F6E5;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛥️",
     "name": "motor boat",
     "tags": [
+      "water transportation",
       "boat",
       "motor",
       "motorboat",
-      "water",
-      "transport",
       "motor boat"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 964,
     "slug": "speedboat",
-    "shortcodes": [
-      "speedboat"
+    "unicode": [
+      "U+1F6A4"
     ],
-    "unicode": "U+1F6A4",
     "htmlEntity": [
       "&#128676;",
       "&#x1F6A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚤",
     "name": "speedboat",
     "tags": [
+      "water transportation",
       "billionaire",
       "boat",
       "lake",
@@ -1463,241 +1275,210 @@
       "millionaire",
       "summer",
       "travel",
-      "transport",
       "speedboat"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 965,
     "slug": "ferry",
-    "shortcodes": [
-      "ferry"
+    "unicode": [
+      "U+26F4",
+      "U+FE0F"
     ],
-    "unicode": "U+26F4 U+FE0F",
     "htmlEntity": [
       "&#9972;&#65039;",
       "&#x26F4;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛴️",
     "name": "ferry",
     "tags": [
+      "water transportation",
       "boat",
       "passenger",
-      "transport",
       "ferry"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 966,
     "slug": "boat",
-    "shortcodes": [
-      "boat",
-      "sailboat"
+    "unicode": [
+      "U+26F5"
     ],
-    "unicode": "U+26F5",
     "htmlEntity": [
       "&#9973;",
       "&#x26F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛵",
     "name": "sailboat",
     "tags": [
+      "water transportation",
       "boat",
       "resort",
       "sailing",
       "sea",
       "yacht",
-      "water",
       "sailboat"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 967,
     "slug": "canoe",
-    "shortcodes": [
-      "canoe"
+    "unicode": [
+      "U+1F6F6"
     ],
-    "unicode": "U+1F6F6",
     "htmlEntity": [
       "&#128758;",
       "&#x1F6F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛶",
     "name": "canoe",
     "tags": [
+      "water transportation",
       "boat",
-      "water",
-      "transport",
       "canoe"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 968,
     "slug": "suspension_railway",
-    "shortcodes": [
-      "suspension_railway"
+    "unicode": [
+      "U+1F69F"
     ],
-    "unicode": "U+1F69F",
     "htmlEntity": [
       "&#128671;",
       "&#x1F69F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚟",
     "name": "suspension railway",
     "tags": [
+      "air transportation",
       "railway",
       "suspension",
-      "transport",
-      "train",
       "suspension railway"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 969,
     "slug": "mountain_cableway",
-    "shortcodes": [
-      "mountain_cableway"
+    "unicode": [
+      "U+1F6A0"
     ],
-    "unicode": "U+1F6A0",
     "htmlEntity": [
       "&#128672;",
       "&#x1F6A0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚠",
     "name": "mountain cableway",
     "tags": [
+      "air transportation",
       "cable",
       "cableway",
       "gondola",
       "lift",
       "mountain",
       "ski",
-      "transport",
       "mountain cableway"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 970,
     "slug": "aerial_tramway",
-    "shortcodes": [
-      "aerial_tramway"
+    "unicode": [
+      "U+1F6A1"
     ],
-    "unicode": "U+1F6A1",
     "htmlEntity": [
       "&#128673;",
       "&#x1F6A1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚡",
     "name": "aerial tramway",
     "tags": [
+      "air transportation",
       "aerial",
       "cable",
       "car",
       "gondola",
       "ropeway",
       "tramway",
-      "transport",
       "aerial tramway"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 971,
     "slug": "helicopter",
-    "shortcodes": [
-      "helicopter"
+    "unicode": [
+      "U+1F681"
     ],
-    "unicode": "U+1F681",
     "htmlEntity": [
       "&#128641;",
       "&#x1F681;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚁",
     "name": "helicopter",
     "tags": [
+      "air transportation",
       "copter",
       "roflcopter",
       "travel",
       "vehicle",
-      "air",
-      "transport",
       "helicopter"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 972,
     "slug": "flying_saucer",
-    "shortcodes": [
-      "flying_saucer"
+    "unicode": [
+      "U+1F6F8"
     ],
-    "unicode": "U+1F6F8",
     "htmlEntity": [
       "&#128760;",
       "&#x1F6F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛸",
     "name": "flying saucer",
     "tags": [
+      "air transportation",
       "ufo",
       "aliens",
       "extra",
       "flying",
       "saucer",
       "terrestrial",
-      "alien",
-      "space",
       "flying saucer"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 973,
     "slug": "rocket",
-    "shortcodes": [
-      "rocket"
+    "unicode": [
+      "U+1F680"
     ],
-    "unicode": "U+1F680",
     "htmlEntity": [
       "&#128640;",
       "&#x1F680;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚀",
     "name": "rocket",
     "tags": [
+      "air transportation",
       "launch",
       "rockets",
       "space",
@@ -1708,21 +1489,20 @@
     "group": "Travel and Places"
   },
   {
-    "id": 974,
     "slug": "airplane",
-    "shortcodes": [
-      "airplane"
+    "unicode": [
+      "U+2708",
+      "U+FE0F"
     ],
-    "unicode": "U+2708 U+FE0F",
     "htmlEntity": [
       "&#9992;&#65039;",
       "&#x2708;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✈️",
     "name": "airplane",
     "tags": [
+      "air transportation",
       "aeroplane",
       "fly",
       "flying",
@@ -1735,30 +1515,25 @@
     "group": "Travel and Places"
   },
   {
-    "id": 975,
     "slug": "flight_departure",
-    "shortcodes": [
-      "flight_departure",
-      "airplane_departure"
+    "unicode": [
+      "U+1F6EB"
     ],
-    "unicode": "U+1F6EB",
     "htmlEntity": [
       "&#128747;",
       "&#x1F6EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛫",
     "name": "airplane departure",
     "tags": [
+      "air transportation",
       "aeroplane",
       "airplane",
       "check-in",
       "departure",
       "departures",
       "plane",
-      "air",
-      "transport",
       "flight departure",
       "airplane departure"
     ],
@@ -1766,23 +1541,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 976,
     "slug": "flight_arrival",
-    "shortcodes": [
-      "flight_arrival",
-      "airplane_arriving",
-      "airplane_arrival"
+    "unicode": [
+      "U+1F6EC"
     ],
-    "unicode": "U+1F6EC",
     "htmlEntity": [
       "&#128748;",
       "&#x1F6EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛬",
     "name": "airplane arrival",
     "tags": [
+      "air transportation",
       "aeroplane",
       "airplane",
       "arrival",
@@ -1790,8 +1561,6 @@
       "arriving",
       "landing",
       "plane",
-      "air",
-      "transport",
       "flight arrival",
       "airplane arriving",
       "airplane arrival"
@@ -1800,48 +1569,43 @@
     "group": "Travel and Places"
   },
   {
-    "id": 977,
     "slug": "small_airplane",
-    "shortcodes": [
-      "small_airplane"
+    "unicode": [
+      "U+1F6E9",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6E9 U+FE0F",
     "htmlEntity": [
       "&#128745;&#65039;",
       "&#x1F6E9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛩️",
     "name": "small airplane",
     "tags": [
+      "air transportation",
       "aeroplane",
       "airplane",
       "plane",
       "small",
-      "transport",
       "small airplane"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 978,
     "slug": "playground_slide",
-    "shortcodes": [
-      "playground_slide",
-      "slide"
+    "unicode": [
+      "U+1F6DD"
     ],
-    "unicode": "U+1F6DD",
     "htmlEntity": [
       "&#128733;",
       "&#x1F6DD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛝",
     "name": "playground slide",
     "tags": [
+      "other places",
       "amusement",
       "park",
       "play",
@@ -1856,48 +1620,43 @@
     "group": "Travel and Places"
   },
   {
-    "id": 979,
     "slug": "roller_coaster",
-    "shortcodes": [
-      "roller_coaster"
+    "unicode": [
+      "U+1F3A2"
     ],
-    "unicode": "U+1F3A2",
     "htmlEntity": [
       "&#127906;",
       "&#x1F3A2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎢",
     "name": "roller coaster",
     "tags": [
+      "other places",
       "amusement",
       "coaster",
       "park",
       "roller",
       "theme",
-      "ride",
       "roller coaster"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 980,
     "slug": "ferris_wheel",
-    "shortcodes": [
-      "ferris_wheel"
+    "unicode": [
+      "U+1F3A1"
     ],
-    "unicode": "U+1F3A1",
     "htmlEntity": [
       "&#127905;",
       "&#x1F3A1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎡",
     "name": "ferris wheel",
     "tags": [
+      "other places",
       "amusement",
       "ferris",
       "park",
@@ -1909,126 +1668,108 @@
     "group": "Travel and Places"
   },
   {
-    "id": 981,
     "slug": "carousel_horse",
-    "shortcodes": [
-      "carousel_horse"
+    "unicode": [
+      "U+1F3A0"
     ],
-    "unicode": "U+1F3A0",
     "htmlEntity": [
       "&#127904;",
       "&#x1F3A0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎠",
     "name": "carousel horse",
     "tags": [
+      "other places",
       "carousel",
       "entertainment",
       "horse",
-      "amusement",
-      "park",
       "carousel horse"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 982,
     "slug": "circus_tent",
-    "shortcodes": [
-      "circus_tent"
+    "unicode": [
+      "U+1F3AA"
     ],
-    "unicode": "U+1F3AA",
     "htmlEntity": [
       "&#127914;",
       "&#x1F3AA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎪",
     "name": "circus tent",
     "tags": [
+      "other places",
       "circus",
       "tent",
-      "amusement",
-      "entertainment",
       "circus tent"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 983,
     "slug": "tokyo_tower",
-    "shortcodes": [
-      "tokyo_tower"
+    "unicode": [
+      "U+1F5FC"
     ],
-    "unicode": "U+1F5FC",
     "htmlEntity": [
       "&#128508;",
       "&#x1F5FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗼",
     "name": "Tokyo tower",
     "tags": [
+      "buildings",
       "tokyo",
       "tower",
-      "building",
       "tokyo tower"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 984,
     "slug": "statue_of_liberty",
-    "shortcodes": [
-      "statue_of_liberty"
+    "unicode": [
+      "U+1F5FD"
     ],
-    "unicode": "U+1F5FD",
     "htmlEntity": [
       "&#128509;",
       "&#x1F5FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗽",
     "name": "Statue of Liberty",
     "tags": [
+      "buildings",
       "liberty",
       "statue",
       "new",
       "ny",
       "nyc",
       "york",
-      "building",
-      "landmark",
       "statue of liberty"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 985,
     "slug": "moyai",
-    "shortcodes": [
-      "moyai",
-      "moai"
+    "unicode": [
+      "U+1F5FF"
     ],
-    "unicode": "U+1F5FF",
     "htmlEntity": [
       "&#128511;",
       "&#x1F5FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗿",
     "name": "moai",
     "tags": [
+      "other objects",
       "face",
       "moyai",
       "statue",
@@ -2040,72 +1781,64 @@
     "group": "Travel and Places"
   },
   {
-    "id": 986,
     "slug": "mount_fuji",
-    "shortcodes": [
-      "mount_fuji"
+    "unicode": [
+      "U+1F5FB"
     ],
-    "unicode": "U+1F5FB",
     "htmlEntity": [
       "&#128507;",
       "&#x1F5FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗻",
     "name": "mount fuji",
     "tags": [
+      "geographic locations",
       "fuji",
       "mount",
       "mountain",
       "nature",
-      "landmark",
       "mount fuji"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 987,
     "slug": "classical_building",
-    "shortcodes": [
-      "classical_building"
+    "unicode": [
+      "U+1F3DB",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3DB U+FE0F",
     "htmlEntity": [
       "&#127963;&#65039;",
       "&#x1F3DB;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏛️",
     "name": "classical building",
     "tags": [
+      "buildings",
       "building",
       "classical",
-      "architecture",
       "classical building"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 988,
     "slug": "barber",
-    "shortcodes": [
-      "barber",
-      "barber_pole"
+    "unicode": [
+      "U+1F488"
     ],
-    "unicode": "U+1F488",
     "htmlEntity": [
       "&#128136;",
       "&#x1F488;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💈",
     "name": "barber pole",
     "tags": [
+      "other places",
       "barber",
       "cut",
       "fresh",
@@ -2118,283 +1851,246 @@
     "group": "Travel and Places"
   },
   {
-    "id": 989,
     "slug": "fountain",
-    "shortcodes": [
-      "fountain"
+    "unicode": [
+      "U+26F2"
     ],
-    "unicode": "U+26F2",
     "htmlEntity": [
       "&#9970;",
       "&#x26F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛲",
     "name": "fountain",
     "tags": [
-      "fountain",
-      "water",
-      "park"
+      "other places",
+      "fountain"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 990,
     "slug": "shinto_shrine",
-    "shortcodes": [
-      "shinto_shrine"
+    "unicode": [
+      "U+26E9",
+      "U+FE0F"
     ],
-    "unicode": "U+26E9 U+FE0F",
     "htmlEntity": [
       "&#9961;&#65039;",
       "&#x26E9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛩️",
     "name": "shinto shrine",
     "tags": [
+      "religious buildings",
       "religion",
       "shinto",
       "shrine",
-      "japan",
       "shinto shrine"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 991,
     "slug": "synagogue",
-    "shortcodes": [
-      "synagogue"
+    "unicode": [
+      "U+1F54D"
     ],
-    "unicode": "U+1F54D",
     "htmlEntity": [
       "&#128333;",
       "&#x1F54D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕍",
     "name": "synagogue",
     "tags": [
+      "religious buildings",
       "jew",
       "jewish",
       "judaism",
       "religion",
       "temple",
-      "building",
       "synagogue"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 992,
     "slug": "mosque",
-    "shortcodes": [
-      "mosque"
+    "unicode": [
+      "U+1F54C"
     ],
-    "unicode": "U+1F54C",
     "htmlEntity": [
       "&#128332;",
       "&#x1F54C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕌",
     "name": "mosque",
     "tags": [
+      "religious buildings",
       "muslim",
       "islam",
       "masjid",
       "religion",
-      "building",
-      "islamic",
       "mosque"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 993,
     "slug": "kaaba",
-    "shortcodes": [
-      "kaaba"
+    "unicode": [
+      "U+1F54B"
     ],
-    "unicode": "U+1F54B",
     "htmlEntity": [
       "&#128331;",
       "&#x1F54B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕋",
     "name": "kaaba",
     "tags": [
+      "religious buildings",
       "muslim",
       "hajj",
       "islam",
       "religion",
       "umrah",
-      "building",
-      "islamic",
       "kaaba"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 994,
     "slug": "hindu_temple",
-    "shortcodes": [
-      "hindu_temple"
+    "unicode": [
+      "U+1F6D5"
     ],
-    "unicode": "U+1F6D5",
     "htmlEntity": [
       "&#128725;",
       "&#x1F6D5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛕",
     "name": "hindu temple",
     "tags": [
+      "religious buildings",
       "hindu",
       "temple",
-      "building",
       "hindu temple"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 995,
     "slug": "church",
-    "shortcodes": [
-      "church"
+    "unicode": [
+      "U+26EA"
     ],
-    "unicode": "U+26EA",
     "htmlEntity": [
       "&#9962;",
       "&#x26EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛪",
     "name": "church",
     "tags": [
+      "religious buildings",
       "christian",
       "bless",
       "chapel",
       "cross",
       "religion",
-      "building",
       "church"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 996,
     "slug": "wedding",
-    "shortcodes": [
-      "wedding"
+    "unicode": [
+      "U+1F492"
     ],
-    "unicode": "U+1F492",
     "htmlEntity": [
       "&#128146;",
       "&#x1F492;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💒",
     "name": "wedding",
     "tags": [
+      "buildings",
       "chapel",
       "hitched",
       "nuptials",
       "romance",
-      "building",
-      "celebration",
       "wedding"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 997,
     "slug": "love_hotel",
-    "shortcodes": [
-      "love_hotel"
+    "unicode": [
+      "U+1F3E9"
     ],
-    "unicode": "U+1F3E9",
     "htmlEntity": [
       "&#127977;",
       "&#x1F3E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏩",
     "name": "love hotel",
     "tags": [
+      "buildings",
       "building",
       "hotel",
       "love",
-      "romance",
       "love hotel"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 998,
     "slug": "japanese_castle",
-    "shortcodes": [
-      "japanese_castle"
+    "unicode": [
+      "U+1F3EF"
     ],
-    "unicode": "U+1F3EF",
     "htmlEntity": [
       "&#127983;",
       "&#x1F3EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏯",
     "name": "Japanese castle",
     "tags": [
+      "buildings",
       "japanese",
       "building",
       "castle",
-      "fortress",
       "japanese castle"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 999,
     "slug": "european_castle",
-    "shortcodes": [
-      "european_castle",
-      "castle"
+    "unicode": [
+      "U+1F3F0"
     ],
-    "unicode": "U+1F3F0",
     "htmlEntity": [
       "&#127984;",
       "&#x1F3F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏰",
     "name": "castle",
     "tags": [
+      "buildings",
       "european",
       "building",
-      "fortress",
       "european castle",
       "castle"
     ],
@@ -2402,22 +2098,20 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1000,
     "slug": "building_construction",
-    "shortcodes": [
-      "building_construction",
-      "construction_site"
+    "unicode": [
+      "U+1F3D7",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D7 U+FE0F",
     "htmlEntity": [
       "&#127959;&#65039;",
       "&#x1F3D7;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏗️",
     "name": "building construction",
     "tags": [
+      "buildings",
       "building",
       "construction",
       "crane",
@@ -2428,22 +2122,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1001,
     "slug": "office",
-    "shortcodes": [
-      "office",
-      "office_building"
+    "unicode": [
+      "U+1F3E2"
     ],
-    "unicode": "U+1F3E2",
     "htmlEntity": [
       "&#127970;",
       "&#x1F3E2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏢",
     "name": "office building",
     "tags": [
+      "buildings",
       "building",
       "city",
       "cubical",
@@ -2455,194 +2146,169 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1002,
     "slug": "factory",
-    "shortcodes": [
-      "factory"
+    "unicode": [
+      "U+1F3ED"
     ],
-    "unicode": "U+1F3ED",
     "htmlEntity": [
       "&#127981;",
       "&#x1F3ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏭",
     "name": "factory",
     "tags": [
+      "buildings",
       "building",
-      "industry",
       "factory"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1003,
     "slug": "department_store",
-    "shortcodes": [
-      "department_store"
+    "unicode": [
+      "U+1F3EC"
     ],
-    "unicode": "U+1F3EC",
     "htmlEntity": [
       "&#127980;",
       "&#x1F3EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏬",
     "name": "department store",
     "tags": [
+      "buildings",
       "building",
       "department",
       "store",
-      "shopping",
       "department store"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1004,
     "slug": "convenience_store",
-    "shortcodes": [
-      "convenience_store"
+    "unicode": [
+      "U+1F3EA"
     ],
-    "unicode": "U+1F3EA",
     "htmlEntity": [
       "&#127978;",
       "&#x1F3EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏪",
     "name": "convenience store",
     "tags": [
+      "buildings",
       "24",
       "building",
       "convenience",
       "hours",
       "store",
-      "shopping",
       "convenience store"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1005,
     "slug": "stadium",
-    "shortcodes": [
-      "stadium"
+    "unicode": [
+      "U+1F3DF",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3DF U+FE0F",
     "htmlEntity": [
       "&#127967;&#65039;",
       "&#x1F3DF;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏟️",
     "name": "stadium",
     "tags": [
-      "stadium",
-      "sports",
-      "venue"
+      "buildings",
+      "stadium"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1006,
     "slug": "bank",
-    "shortcodes": [
-      "bank"
+    "unicode": [
+      "U+1F3E6"
     ],
-    "unicode": "U+1F3E6",
     "htmlEntity": [
       "&#127974;",
       "&#x1F3E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏦",
     "name": "bank",
     "tags": [
+      "buildings",
       "building",
-      "money",
       "bank"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1007,
     "slug": "school",
-    "shortcodes": [
-      "school"
+    "unicode": [
+      "U+1F3EB"
     ],
-    "unicode": "U+1F3EB",
     "htmlEntity": [
       "&#127979;",
       "&#x1F3EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏫",
     "name": "school",
     "tags": [
+      "buildings",
       "building",
-      "education",
       "school"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1008,
     "slug": "hotel",
-    "shortcodes": [
-      "hotel"
+    "unicode": [
+      "U+1F3E8"
     ],
-    "unicode": "U+1F3E8",
     "htmlEntity": [
       "&#127976;",
       "&#x1F3E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏨",
     "name": "hotel",
     "tags": [
+      "buildings",
       "building",
-      "accommodation",
       "hotel"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1009,
     "slug": "post_office",
-    "shortcodes": [
-      "post_office",
-      "japanese_post_office"
+    "unicode": [
+      "U+1F3E3"
     ],
-    "unicode": "U+1F3E3",
     "htmlEntity": [
       "&#127971;",
       "&#x1F3E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏣",
     "name": "Japanese post office",
     "tags": [
+      "buildings",
       "japanese",
       "building",
       "office",
       "post",
-      "mail",
       "post office",
       "japanese post office"
     ],
@@ -2650,22 +2316,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1010,
     "slug": "european_post_office",
-    "shortcodes": [
-      "european_post_office",
-      "post_office"
+    "unicode": [
+      "U+1F3E4"
     ],
-    "unicode": "U+1F3E4",
     "htmlEntity": [
       "&#127972;",
       "&#x1F3E4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏤",
     "name": "post office",
     "tags": [
+      "buildings",
       "european",
       "building",
       "office",
@@ -2677,52 +2340,45 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1011,
     "slug": "hospital",
-    "shortcodes": [
-      "hospital"
+    "unicode": [
+      "U+1F3E5"
     ],
-    "unicode": "U+1F3E5",
     "htmlEntity": [
       "&#127973;",
       "&#x1F3E5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏥",
     "name": "hospital",
     "tags": [
+      "buildings",
       "building",
       "doctor",
       "medicine",
-      "health",
       "hospital"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1012,
     "slug": "derelict_house",
-    "shortcodes": [
-      "derelict_house",
-      "house_abandoned"
+    "unicode": [
+      "U+1F3DA",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3DA U+FE0F",
     "htmlEntity": [
       "&#127962;&#65039;",
       "&#x1F3DA;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏚️",
     "name": "derelict house",
     "tags": [
+      "buildings",
       "derelict",
       "home",
       "house",
-      "building",
-      "abandoned",
       "derelict house",
       "house abandoned"
     ],
@@ -2730,21 +2386,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1013,
     "slug": "house",
-    "shortcodes": [
-      "house"
+    "unicode": [
+      "U+1F3E0"
     ],
-    "unicode": "U+1F3E0",
     "htmlEntity": [
       "&#127968;",
       "&#x1F3E0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏠",
     "name": "house",
     "tags": [
+      "buildings",
       "building",
       "country",
       "heart",
@@ -2761,21 +2415,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1014,
     "slug": "house_with_garden",
-    "shortcodes": [
-      "house_with_garden"
+    "unicode": [
+      "U+1F3E1"
     ],
-    "unicode": "U+1F3E1",
     "htmlEntity": [
       "&#127969;",
       "&#x1F3E1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏡",
     "name": "house with garden",
     "tags": [
+      "buildings",
       "building",
       "country",
       "garden",
@@ -2794,25 +2446,21 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1015,
     "slug": "houses",
-    "shortcodes": [
-      "houses",
-      "homes"
+    "unicode": [
+      "U+1F3D8",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D8 U+FE0F",
     "htmlEntity": [
       "&#127960;&#65039;",
       "&#x1F3D8;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏘️",
     "name": "houses",
     "tags": [
+      "buildings",
       "house",
-      "building",
-      "home",
       "houses",
       "homes"
     ],
@@ -2820,100 +2468,88 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1016,
     "slug": "hut",
-    "shortcodes": [
-      "hut"
+    "unicode": [
+      "U+1F6D6"
     ],
-    "unicode": "U+1F6D6",
     "htmlEntity": [
       "&#128726;",
       "&#x1F6D6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛖",
     "name": "hut",
     "tags": [
+      "buildings",
       "home",
       "house",
       "roundhouse",
       "shelter",
       "yurt",
-      "building",
       "hut"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1017,
     "slug": "tent",
-    "shortcodes": [
-      "tent"
+    "unicode": [
+      "U+26FA"
     ],
-    "unicode": "U+26FA",
     "htmlEntity": [
       "&#9978;",
       "&#x26FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛺",
     "name": "tent",
     "tags": [
+      "other places",
       "camping",
-      "outdoors",
       "tent"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1018,
     "slug": "camping",
-    "shortcodes": [
-      "camping"
+    "unicode": [
+      "U+1F3D5",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D5 U+FE0F",
     "htmlEntity": [
       "&#127957;&#65039;",
       "&#x1F3D5;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏕️",
     "name": "camping",
     "tags": [
-      "camping",
-      "outdoors"
+      "geographic locations",
+      "camping"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1019,
     "slug": "parasol_on_ground",
-    "shortcodes": [
-      "parasol_on_ground",
-      "beach_umbrella",
-      "umbrella_on_ground"
+    "unicode": [
+      "U+26F1",
+      "U+FE0F"
     ],
-    "unicode": "U+26F1 U+FE0F",
     "htmlEntity": [
       "&#9969;&#65039;",
       "&#x26F1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛱️",
     "name": "umbrella on ground",
     "tags": [
+      "weather",
       "ground",
       "rain",
       "sun",
       "umbrella",
-      "beach",
       "parasol on ground",
       "beach umbrella",
       "umbrella on ground"
@@ -2922,46 +2558,40 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1020,
     "slug": "cityscape",
-    "shortcodes": [
-      "cityscape"
+    "unicode": [
+      "U+1F3D9",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D9 U+FE0F",
     "htmlEntity": [
       "&#127961;&#65039;",
       "&#x1F3D9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏙️",
     "name": "cityscape",
     "tags": [
+      "other places",
       "city",
-      "buildings",
       "cityscape"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1021,
     "slug": "city_sunset",
-    "shortcodes": [
-      "city_sunset",
-      "city_dusk",
-      "cityscape_at_dusk"
+    "unicode": [
+      "U+1F306"
     ],
-    "unicode": "U+1F306",
     "htmlEntity": [
       "&#127750;",
       "&#x1F306;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌆",
     "name": "cityscape at dusk",
     "tags": [
+      "other places",
       "at",
       "building",
       "city",
@@ -2979,28 +2609,22 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1022,
     "slug": "city_sunrise",
-    "shortcodes": [
-      "city_sunrise",
-      "city_sunset",
-      "sunset"
+    "unicode": [
+      "U+1F307"
     ],
-    "unicode": "U+1F307",
     "htmlEntity": [
       "&#127751;",
       "&#x1F307;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌇",
     "name": "sunset",
     "tags": [
+      "other places",
       "building",
       "dusk",
       "sun",
-      "city",
-      "night",
       "city sunrise",
       "city sunset",
       "sunset"
@@ -3009,46 +2633,41 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1023,
     "slug": "night_with_stars",
-    "shortcodes": [
-      "night_with_stars"
+    "unicode": [
+      "U+1F303"
     ],
-    "unicode": "U+1F303",
     "htmlEntity": [
       "&#127747;",
       "&#x1F303;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌃",
     "name": "night with stars",
     "tags": [
+      "other places",
       "night",
       "star",
       "stars",
-      "sky",
       "night with stars"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1024,
     "slug": "bridge_at_night",
-    "shortcodes": [
-      "bridge_at_night"
+    "unicode": [
+      "U+1F309"
     ],
-    "unicode": "U+1F309",
     "htmlEntity": [
       "&#127753;",
       "&#x1F309;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌉",
     "name": "bridge at night",
     "tags": [
+      "other places",
       "at",
       "bridge",
       "night",
@@ -3058,99 +2677,86 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1025,
     "slug": "foggy",
-    "shortcodes": [
-      "foggy"
+    "unicode": [
+      "U+1F301"
     ],
-    "unicode": "U+1F301",
     "htmlEntity": [
       "&#127745;",
       "&#x1F301;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌁",
     "name": "foggy",
     "tags": [
+      "other places",
       "fog",
-      "weather",
       "foggy"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1026,
     "slug": "railway_track",
-    "shortcodes": [
-      "railway_track"
+    "unicode": [
+      "U+1F6E4",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6E4 U+FE0F",
     "htmlEntity": [
       "&#128740;&#65039;",
       "&#x1F6E4;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛤️",
     "name": "railway track",
     "tags": [
+      "ground transportation",
       "railway",
       "track",
       "train",
-      "transportation",
-      "rail",
       "railway track"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1027,
     "slug": "motorway",
-    "shortcodes": [
-      "motorway"
+    "unicode": [
+      "U+1F6E3",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6E3 U+FE0F",
     "htmlEntity": [
       "&#128739;&#65039;",
       "&#x1F6E3;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛣️",
     "name": "motorway",
     "tags": [
+      "ground transportation",
       "highway",
       "road",
-      "transportation",
       "motorway"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1028,
     "slug": "japan",
-    "shortcodes": [
-      "japan",
-      "japan_map",
-      "map_of_japan"
+    "unicode": [
+      "U+1F5FE"
     ],
-    "unicode": "U+1F5FE",
     "htmlEntity": [
       "&#128510;",
       "&#x1F5FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗾",
     "name": "map of Japan",
     "tags": [
+      "globes & maps",
       "japan",
       "map",
-      "country",
       "japan map",
       "map of japan"
     ],
@@ -3158,45 +2764,41 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1029,
     "slug": "world_map",
-    "shortcodes": [
-      "world_map"
+    "unicode": [
+      "U+1F5FA",
+      "U+FE0F"
     ],
-    "unicode": "U+1F5FA U+FE0F",
     "htmlEntity": [
       "&#128506;&#65039;",
       "&#x1F5FA;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗺️",
     "name": "world map",
     "tags": [
+      "globes & maps",
       "map",
       "world",
-      "navigation",
       "world map"
     ],
     "variant": [],
     "group": "Travel and Places"
   },
   {
-    "id": 1030,
     "slug": "globe_with_meridians",
-    "shortcodes": [
-      "globe_with_meridians"
+    "unicode": [
+      "U+1F310"
     ],
-    "unicode": "U+1F310",
     "htmlEntity": [
       "&#127760;",
       "&#x1F310;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌐",
     "name": "globe with meridians",
     "tags": [
+      "globes & maps",
       "earth",
       "globe",
       "internet",
@@ -3210,21 +2812,19 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1031,
     "slug": "seat",
-    "shortcodes": [
-      "seat"
+    "unicode": [
+      "U+1F4BA"
     ],
-    "unicode": "U+1F4BA",
     "htmlEntity": [
       "&#128186;",
       "&#x1F4BA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💺",
     "name": "seat",
     "tags": [
+      "air transportation",
       "chair",
       "seat"
     ],
@@ -3232,28 +2832,105 @@
     "group": "Travel and Places"
   },
   {
-    "id": 1032,
     "slug": "luggage",
-    "shortcodes": [
-      "luggage"
+    "unicode": [
+      "U+1F9F3"
     ],
-    "unicode": "U+1F9F3",
     "htmlEntity": [
       "&#129523;",
       "&#x1F9F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧳",
     "name": "luggage",
     "tags": [
+      "hotel",
       "bag",
       "packing",
       "roller",
       "suitcase",
       "travel",
-      "baggage",
       "luggage"
+    ],
+    "variant": [],
+    "group": "Travel and Places"
+  },
+  {
+    "slug": "landslide",
+    "unicode": [
+      "U+1F6D8"
+    ],
+    "htmlEntity": [
+      "&#128728;",
+      "&#x1F6D8;"
+    ],
+    "emoticon": "",
+    "emoji": "🛘",
+    "name": "landslide",
+    "tags": [
+      "geographic locations",
+      "avalanche",
+      "danger",
+      "disaster",
+      "earthquake",
+      "mountain",
+      "mudslide",
+      "rocks",
+      "landslide"
+    ],
+    "variant": [],
+    "group": "Travel and Places"
+  },
+  {
+    "slug": "lighthouse",
+    "unicode": [
+      "U+1F6D9"
+    ],
+    "htmlEntity": [
+      "&#128729;",
+      "&#x1F6D9;"
+    ],
+    "emoticon": "",
+    "emoji": "🛙",
+    "name": "lighthouse",
+    "tags": [
+      "water transportation",
+      "beacon",
+      "enlightenment",
+      "guidance",
+      "hope",
+      "light",
+      "maritime",
+      "navigation",
+      "sea",
+      "signal",
+      "lighthouse"
+    ],
+    "variant": [],
+    "group": "Travel and Places"
+  },
+  {
+    "slug": "meteor",
+    "unicode": [
+      "U+1FA8B"
+    ],
+    "htmlEntity": [
+      "&#129675;",
+      "&#x1FA8B;"
+    ],
+    "emoticon": "",
+    "emoji": "🪋",
+    "name": "meteor",
+    "tags": [
+      "weather",
+      "apocalypse",
+      "falling",
+      "fireball",
+      "gravity",
+      "rock",
+      "space",
+      "star",
+      "meteor"
     ],
     "variant": [],
     "group": "Travel and Places"

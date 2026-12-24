@@ -16,10 +16,10 @@ function splitGraphemes(text) {
   return [...text];
 }
 
-function toUnicodeString(emoji) {
-  return [...emoji]
-    .map((ch) => "U+" + ch.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"))
-    .join(" ");
+function toUnicodeArray(emoji) {
+  return [...emoji].map(
+    (ch) => "U+" + ch.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")
+  );
 }
 
 function toHtmlEntities(emoji) {
@@ -59,11 +59,9 @@ export function parseEmojiText(text, group = "") {
       pendingVariants.push(ch);
     } else {
       items.push({
-        id: items.length,
         slug: "",
-        unicode: toUnicodeString(ch),
+        unicode: toUnicodeArray(ch),
         htmlEntity: toHtmlEntities(ch),
-        ascii: "",
         emoticon: "",
         emoji: ch,
         name: "",

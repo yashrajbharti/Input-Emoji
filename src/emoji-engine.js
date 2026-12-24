@@ -62,17 +62,19 @@ function normalizeCustomGroups(customData) {
       byGroup.set(g, { group: g, icon: item.emoji, emojis: [] });
     }
     byGroup.get(g).emojis.push({
-      id: item.id ?? byGroup.get(g).emojis.length,
       slug: item.slug || "",
       shortcodes: Array.isArray(item.shortcodes)
         ? item.shortcodes
         : item.slug
         ? [item.slug]
         : [],
-      unicode: item.unicode || "",
+      unicode: Array.isArray(item.unicode)
+        ? item.unicode
+        : item.unicode
+        ? String(item.unicode).split(/\s+/).filter(Boolean)
+        : [],
       htmlEntity: Array.isArray(item.htmlEntity) ? item.htmlEntity : [],
-      ascii: item.ascii || item.emoticon || "",
-      emoticon: item.emoticon || item.ascii || "",
+      emoticon: item.emoticon || "",
       emoji: item.emoji,
       name: item.name || item.slug || item.emoji,
       tags: Array.isArray(item.tags) ? item.tags : [],
@@ -120,7 +122,7 @@ export function createEmojiEngine(customData = null) {
         }
       }
 
-      const emo = entry.emoticon || entry.ascii;
+      const emo = entry.emoticon;
       if (emo && !byEmoticon.has(emo)) {
         byEmoticon.set(emo, entry);
       }
@@ -170,8 +172,12 @@ export function createEmojiEngine(customData = null) {
     const stripped = stripVariationSelectors(raw);
     const scored = [];
 
-    for (const entry of source) {
+    for (let idx = 0; idx < source.length; idx++) {
+      const entry = source[idx];
       let score = 0;
+      const unicodeJoined = Array.isArray(entry.unicode)
+        ? entry.unicode.join(" ").toLowerCase()
+        : String(entry.unicode || "").toLowerCase();
 
       if (
         entry.emoji === raw ||
@@ -200,16 +206,16 @@ export function createEmojiEngine(customData = null) {
         score = 50;
       } else if (entry.tags && entry.tags.some((t) => t.includes(q))) {
         score = 35;
-      } else if (entry.unicode && entry.unicode.toLowerCase().includes(q)) {
+      } else if (unicodeJoined.includes(q)) {
         score = 30;
       }
 
       if (score > 0) {
-        scored.push({ entry, score });
+        scored.push({ entry, score, idx });
       }
     }
 
-    scored.sort((a, b) => b.score - a.score || a.entry.id - b.entry.id);
+    scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
     return scored.slice(0, limit).map((s) => s.entry);
   }
 
@@ -294,7 +300,8 @@ export function createEmojiEngine(customData = null) {
     if (!match) return null;
     const query = match[1].toLowerCase();
     const matches = [];
-    for (const entry of all) {
+    for (let idx = 0; idx < all.length; idx++) {
+      const entry = all[idx];
       const codes = entry.shortcodes || [entry.slug];
       const matchedCode = codes.find((c) => c.startsWith(query)) ||
         codes.find((c) => c.includes(query));
@@ -303,6 +310,7 @@ export function createEmojiEngine(customData = null) {
           entry,
           shortcode: matchedCode,
           exactPrefix: matchedCode.startsWith(query),
+          idx,
         });
       }
     }
@@ -310,7 +318,7 @@ export function createEmojiEngine(customData = null) {
       (a, b) =>
         Number(b.exactPrefix) - Number(a.exactPrefix) ||
         a.shortcode.length - b.shortcode.length ||
-        a.entry.id - b.entry.id
+        a.idx - b.idx
     );
     const items = matches.slice(0, limit);
     if (items.length === 0) return null;

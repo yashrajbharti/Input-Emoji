@@ -20,12 +20,10 @@ export type SkinToneValue =
   | "dark";
 
 export interface EmojiEntry {
-  id: number;
   slug: string;
   shortcodes?: string[];
-  unicode: string;
+  unicode: string[];
   htmlEntity: string[];
-  ascii: string;
   emoticon: string;
   emoji: string;
   name: string;

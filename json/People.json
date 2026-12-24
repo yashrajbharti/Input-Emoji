@@ -1,21 +1,18 @@
 [
   {
-    "id": 242,
     "slug": "bow",
-    "shortcodes": [
-      "bow",
-      "person_bowing"
+    "unicode": [
+      "U+1F647"
     ],
-    "unicode": "U+1F647",
     "htmlEntity": [
       "&#128583;",
       "&#x1F647;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙇",
     "name": "person bowing",
     "tags": [
+      "gestures",
       "apology",
       "ask",
       "beg",
@@ -55,22 +52,19 @@
     "group": "People"
   },
   {
-    "id": 243,
     "slug": "raising_hand",
-    "shortcodes": [
-      "raising_hand",
-      "person_raising_hand"
+    "unicode": [
+      "U+1F64B"
     ],
-    "unicode": "U+1F64B",
     "htmlEntity": [
       "&#128587;",
       "&#x1F64B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙋",
     "name": "person raising hand",
     "tags": [
+      "gestures",
       "gesture",
       "hand",
       "here",
@@ -107,23 +101,19 @@
     "group": "People"
   },
   {
-    "id": 244,
     "slug": "information_desk_person",
-    "shortcodes": [
-      "information_desk_person",
-      "tipping_hand_person",
-      "person_tipping_hand"
+    "unicode": [
+      "U+1F481"
     ],
-    "unicode": "U+1F481",
     "htmlEntity": [
       "&#128129;",
       "&#x1F481;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💁",
     "name": "person tipping hand",
     "tags": [
+      "gestures",
       "fetch",
       "flick",
       "flip",
@@ -163,23 +153,19 @@
     "group": "People"
   },
   {
-    "id": 245,
     "slug": "ok_person",
-    "shortcodes": [
-      "ok_person",
-      "all_good",
-      "person_gesturing_ok"
+    "unicode": [
+      "U+1F646"
     ],
-    "unicode": "U+1F646",
     "htmlEntity": [
       "&#128582;",
       "&#x1F646;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙆",
     "name": "person gesturing OK",
     "tags": [
+      "gestures",
       "ok",
       "exercise",
       "gesture",
@@ -214,22 +200,19 @@
     "group": "People"
   },
   {
-    "id": 246,
     "slug": "no_good",
-    "shortcodes": [
-      "no_good",
-      "person_gesturing_no"
+    "unicode": [
+      "U+1F645"
     ],
-    "unicode": "U+1F645",
     "htmlEntity": [
       "&#128581;",
       "&#x1F645;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙅",
     "name": "person gesturing NO",
     "tags": [
+      "gestures",
       "no",
       "forbidden",
       "gesture",
@@ -263,22 +246,19 @@
     "group": "People"
   },
   {
-    "id": 247,
     "slug": "shrug",
-    "shortcodes": [
-      "shrug",
-      "person_shrugging"
+    "unicode": [
+      "U+1F937"
     ],
-    "unicode": "U+1F937",
     "htmlEntity": [
       "&#129335;",
       "&#x1F937;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤷",
     "name": "person shrugging",
     "tags": [
+      "gestures",
       "doubt",
       "dunno",
       "guess",
@@ -317,22 +297,19 @@
     "group": "People"
   },
   {
-    "id": 248,
     "slug": "facepalm",
-    "shortcodes": [
-      "facepalm",
-      "person_facepalming"
+    "unicode": [
+      "U+1F926"
     ],
-    "unicode": "U+1F926",
     "htmlEntity": [
       "&#129318;",
       "&#x1F926;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤦",
     "name": "person facepalming",
     "tags": [
+      "gestures",
       "again",
       "bewilder",
       "disbelief",
@@ -370,22 +347,19 @@
     "group": "People"
   },
   {
-    "id": 249,
     "slug": "frowning_person",
-    "shortcodes": [
-      "frowning_person",
-      "person_frowning"
+    "unicode": [
+      "U+1F64D"
     ],
-    "unicode": "U+1F64D",
     "htmlEntity": [
       "&#128589;",
       "&#x1F64D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙍",
     "name": "person frowning",
     "tags": [
+      "gestures",
       "annoyed",
       "disappointed",
       "disgruntled",
@@ -423,23 +397,19 @@
     "group": "People"
   },
   {
-    "id": 250,
     "slug": "pouting_face",
-    "shortcodes": [
-      "pouting_face",
-      "person_pouting",
-      "pouting"
+    "unicode": [
+      "U+1F64E"
     ],
-    "unicode": "U+1F64E",
     "htmlEntity": [
       "&#128590;",
       "&#x1F64E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙎",
     "name": "person pouting",
     "tags": [
+      "gestures",
       "disappointed",
       "downtrodden",
       "frown",
@@ -476,22 +446,19 @@
     "group": "People"
   },
   {
-    "id": 251,
     "slug": "leftwards_thumb",
-    "shortcodes": [
-      "leftwards_thumb",
-      "leftwards_thumb_sign"
+    "unicode": [
+      "U+1FAF9"
     ],
-    "unicode": "U+1FAF9",
     "htmlEntity": [
       "&#129785;",
       "&#x1FAF9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫹",
     "name": "leftwards thumb sign",
     "tags": [
+      "fingers closed",
       "grip",
       "left",
       "neutral",
@@ -512,22 +479,19 @@
     "group": "People"
   },
   {
-    "id": 252,
     "slug": "rightwards_thumb",
-    "shortcodes": [
-      "rightwards_thumb",
-      "rightwards_thumb_sign"
+    "unicode": [
+      "U+1FAFA"
     ],
-    "unicode": "U+1FAFA",
     "htmlEntity": [
       "&#129786;",
       "&#x1FAFA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫺",
     "name": "rightwards thumb sign",
     "tags": [
+      "fingers closed",
       "grip",
       "neutral",
       "point",
@@ -548,21 +512,19 @@
     "group": "People"
   },
   {
-    "id": 253,
     "slug": "baby",
-    "shortcodes": [
-      "baby"
+    "unicode": [
+      "U+1F476"
     ],
-    "unicode": "U+1F476",
     "htmlEntity": [
       "&#128118;",
       "&#x1F476;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👶",
     "name": "baby",
     "tags": [
+      "people",
       "babies",
       "children",
       "goo",
@@ -583,21 +545,19 @@
     "group": "People"
   },
   {
-    "id": 254,
     "slug": "child",
-    "shortcodes": [
-      "child"
+    "unicode": [
+      "U+1F9D2"
     ],
-    "unicode": "U+1F9D2",
     "htmlEntity": [
       "&#129490;",
       "&#x1F9D2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧒",
     "name": "child",
     "tags": [
+      "people",
       "bright-eyed",
       "grandchild",
       "kid",
@@ -616,21 +576,19 @@
     "group": "People"
   },
   {
-    "id": 255,
     "slug": "boy",
-    "shortcodes": [
-      "boy"
+    "unicode": [
+      "U+1F466"
     ],
-    "unicode": "U+1F466",
     "htmlEntity": [
       "&#128102;",
       "&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👦",
     "name": "boy",
     "tags": [
+      "people",
       "bright-eyed",
       "child",
       "grandson",
@@ -651,21 +609,19 @@
     "group": "People"
   },
   {
-    "id": 256,
     "slug": "girl",
-    "shortcodes": [
-      "girl"
+    "unicode": [
+      "U+1F467"
     ],
-    "unicode": "U+1F467",
     "htmlEntity": [
       "&#128103;",
       "&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👧",
     "name": "girl",
     "tags": [
+      "people",
       "virgo",
       "bright-eyed",
       "child",
@@ -688,22 +644,19 @@
     "group": "People"
   },
   {
-    "id": 257,
     "slug": "adult",
-    "shortcodes": [
-      "adult",
-      "person"
+    "unicode": [
+      "U+1F9D1"
     ],
-    "unicode": "U+1F9D1",
     "htmlEntity": [
       "&#129489;",
       "&#x1F9D1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑",
     "name": "person",
     "tags": [
+      "people",
       "adult",
       "person"
     ],
@@ -718,23 +671,19 @@
     "group": "People"
   },
   {
-    "id": 258,
     "slug": "blond_haired_person",
-    "shortcodes": [
-      "blond_haired_person",
-      "blond_haired",
-      "person_blond_hair"
+    "unicode": [
+      "U+1F471"
     ],
-    "unicode": "U+1F471",
     "htmlEntity": [
       "&#128113;",
       "&#x1F471;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👱",
     "name": "person: blond hair",
     "tags": [
+      "people",
       "blond",
       "blond-haired",
       "human",
@@ -754,21 +703,19 @@
     "group": "People"
   },
   {
-    "id": 259,
     "slug": "man",
-    "shortcodes": [
-      "man"
+    "unicode": [
+      "U+1F468"
     ],
-    "unicode": "U+1F468",
     "htmlEntity": [
       "&#128104;",
       "&#x1F468;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨",
     "name": "man",
     "tags": [
+      "people",
       "adult",
       "bro",
       "man"
@@ -784,23 +731,19 @@
     "group": "People"
   },
   {
-    "id": 260,
     "slug": "bearded_person",
-    "shortcodes": [
-      "bearded_person",
-      "person_bearded",
-      "person_beard"
+    "unicode": [
+      "U+1F9D4"
     ],
-    "unicode": "U+1F9D4",
     "htmlEntity": [
       "&#129492;",
       "&#x1F9D4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧔",
     "name": "person: beard",
     "tags": [
+      "people",
       "beard",
       "bearded",
       "person",
@@ -820,22 +763,22 @@
     "group": "People"
   },
   {
-    "id": 261,
     "slug": "man_beard",
-    "shortcodes": [
-      "man_beard",
-      "man_bearded"
+    "unicode": [
+      "U+1F9D4",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D4 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129492;&#8205;&#9794;&#65039;",
       "&#x1F9D4;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧔‍♂️",
     "name": "man: beard",
     "tags": [
+      "people",
       "beard",
       "bearded",
       "man",
@@ -854,22 +797,22 @@
     "group": "People"
   },
   {
-    "id": 262,
     "slug": "woman_beard",
-    "shortcodes": [
-      "woman_beard",
-      "woman_bearded"
+    "unicode": [
+      "U+1F9D4",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D4 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129492;&#8205;&#9792;&#65039;",
       "&#x1F9D4;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧔‍♀️",
     "name": "woman: beard",
     "tags": [
+      "people",
       "beard",
       "bearded",
       "whiskers",
@@ -888,23 +831,21 @@
     "group": "People"
   },
   {
-    "id": 263,
     "slug": "red_haired_man",
-    "shortcodes": [
-      "red_haired_man",
-      "man_red_haired",
-      "man_red_hair"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9B0"
     ],
-    "unicode": "U+1F468 U+200D U+1F9B0",
     "htmlEntity": [
       "&#128104;&#8205;&#129456;",
       "&#x1F468;&#x200D;&#x1F9B0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦰",
     "name": "man: red hair",
     "tags": [
+      "people",
       "adult",
       "bro",
       "man",
@@ -924,23 +865,21 @@
     "group": "People"
   },
   {
-    "id": 264,
     "slug": "curly_haired_man",
-    "shortcodes": [
-      "curly_haired_man",
-      "man_curly_haired",
-      "man_curly_hair"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9B1"
     ],
-    "unicode": "U+1F468 U+200D U+1F9B1",
     "htmlEntity": [
       "&#128104;&#8205;&#129457;",
       "&#x1F468;&#x200D;&#x1F9B1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦱",
     "name": "man: curly hair",
     "tags": [
+      "people",
       "adult",
       "bro",
       "curly hair",
@@ -960,23 +899,21 @@
     "group": "People"
   },
   {
-    "id": 265,
     "slug": "white_haired_man",
-    "shortcodes": [
-      "white_haired_man",
-      "man_white_haired",
-      "man_white_hair"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9B3"
     ],
-    "unicode": "U+1F468 U+200D U+1F9B3",
     "htmlEntity": [
       "&#128104;&#8205;&#129459;",
       "&#x1F468;&#x200D;&#x1F9B3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦳",
     "name": "man: white hair",
     "tags": [
+      "people",
       "adult",
       "bro",
       "man",
@@ -996,22 +933,21 @@
     "group": "People"
   },
   {
-    "id": 266,
     "slug": "bald_man",
-    "shortcodes": [
-      "bald_man",
-      "man_bald"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9B2"
     ],
-    "unicode": "U+1F468 U+200D U+1F9B2",
     "htmlEntity": [
       "&#128104;&#8205;&#129458;",
       "&#x1F468;&#x200D;&#x1F9B2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦲",
     "name": "man: bald",
     "tags": [
+      "people",
       "adult",
       "bald",
       "bro",
@@ -1030,21 +966,19 @@
     "group": "People"
   },
   {
-    "id": 267,
     "slug": "woman",
-    "shortcodes": [
-      "woman"
+    "unicode": [
+      "U+1F469"
     ],
-    "unicode": "U+1F469",
     "htmlEntity": [
       "&#128105;",
       "&#x1F469;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩",
     "name": "woman",
     "tags": [
+      "people",
       "adult",
       "lady",
       "woman"
@@ -1060,23 +994,21 @@
     "group": "People"
   },
   {
-    "id": 268,
     "slug": "red_haired_woman",
-    "shortcodes": [
-      "red_haired_woman",
-      "woman_red_haired",
-      "woman_red_hair"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9B0"
     ],
-    "unicode": "U+1F469 U+200D U+1F9B0",
     "htmlEntity": [
       "&#128105;&#8205;&#129456;",
       "&#x1F469;&#x200D;&#x1F9B0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦰",
     "name": "woman: red hair",
     "tags": [
+      "people",
       "adult",
       "lady",
       "red hair",
@@ -1096,22 +1028,21 @@
     "group": "People"
   },
   {
-    "id": 269,
     "slug": "person_red_hair",
-    "shortcodes": [
-      "person_red_hair",
-      "red_haired"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9B0"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9B0",
     "htmlEntity": [
       "&#129489;&#8205;&#129456;",
       "&#x1F9D1;&#x200D;&#x1F9B0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦰",
     "name": "person: red hair",
     "tags": [
+      "people",
       "adult",
       "person",
       "red hair",
@@ -1129,23 +1060,21 @@
     "group": "People"
   },
   {
-    "id": 270,
     "slug": "curly_haired_woman",
-    "shortcodes": [
-      "curly_haired_woman",
-      "woman_curly_haired",
-      "woman_curly_hair"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9B1"
     ],
-    "unicode": "U+1F469 U+200D U+1F9B1",
     "htmlEntity": [
       "&#128105;&#8205;&#129457;",
       "&#x1F469;&#x200D;&#x1F9B1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦱",
     "name": "woman: curly hair",
     "tags": [
+      "people",
       "adult",
       "curly hair",
       "lady",
@@ -1165,22 +1094,21 @@
     "group": "People"
   },
   {
-    "id": 271,
     "slug": "person_curly_hair",
-    "shortcodes": [
-      "person_curly_hair",
-      "curly_haired"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9B1"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9B1",
     "htmlEntity": [
       "&#129489;&#8205;&#129457;",
       "&#x1F9D1;&#x200D;&#x1F9B1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦱",
     "name": "person: curly hair",
     "tags": [
+      "people",
       "adult",
       "curly hair",
       "person",
@@ -1198,23 +1126,21 @@
     "group": "People"
   },
   {
-    "id": 272,
     "slug": "white_haired_woman",
-    "shortcodes": [
-      "white_haired_woman",
-      "woman_white_haired",
-      "woman_white_hair"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9B3"
     ],
-    "unicode": "U+1F469 U+200D U+1F9B3",
     "htmlEntity": [
       "&#128105;&#8205;&#129459;",
       "&#x1F469;&#x200D;&#x1F9B3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦳",
     "name": "woman: white hair",
     "tags": [
+      "people",
       "adult",
       "lady",
       "white hair",
@@ -1234,22 +1160,21 @@
     "group": "People"
   },
   {
-    "id": 273,
     "slug": "person_white_hair",
-    "shortcodes": [
-      "person_white_hair",
-      "white_haired"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9B3"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9B3",
     "htmlEntity": [
       "&#129489;&#8205;&#129459;",
       "&#x1F9D1;&#x200D;&#x1F9B3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦳",
     "name": "person: white hair",
     "tags": [
+      "people",
       "adult",
       "person",
       "white hair",
@@ -1267,22 +1192,21 @@
     "group": "People"
   },
   {
-    "id": 274,
     "slug": "bald_woman",
-    "shortcodes": [
-      "bald_woman",
-      "woman_bald"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9B2"
     ],
-    "unicode": "U+1F469 U+200D U+1F9B2",
     "htmlEntity": [
       "&#128105;&#8205;&#129458;",
       "&#x1F469;&#x200D;&#x1F9B2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦲",
     "name": "woman: bald",
     "tags": [
+      "people",
       "adult",
       "bald",
       "lady",
@@ -1301,22 +1225,21 @@
     "group": "People"
   },
   {
-    "id": 275,
     "slug": "person_bald",
-    "shortcodes": [
-      "person_bald",
-      "bald"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9B2"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9B2",
     "htmlEntity": [
       "&#129489;&#8205;&#129458;",
       "&#x1F9D1;&#x200D;&#x1F9B2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦲",
     "name": "person: bald",
     "tags": [
+      "people",
       "adult",
       "bald",
       "person",
@@ -1333,24 +1256,22 @@
     "group": "People"
   },
   {
-    "id": 276,
     "slug": "blond_haired_woman",
-    "shortcodes": [
-      "blond_haired_woman",
-      "blonde_woman",
-      "woman_blond_haired",
-      "woman_blond_hair"
+    "unicode": [
+      "U+1F471",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F471 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128113;&#8205;&#9792;&#65039;",
       "&#x1F471;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👱‍♀️",
     "name": "woman: blond hair",
     "tags": [
+      "people",
       "blond",
       "blond-haired",
       "blonde",
@@ -1372,23 +1293,22 @@
     "group": "People"
   },
   {
-    "id": 277,
     "slug": "blond_haired_man",
-    "shortcodes": [
-      "blond_haired_man",
-      "man_blond_haired",
-      "man_blond_hair"
+    "unicode": [
+      "U+1F471",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F471 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128113;&#8205;&#9794;&#65039;",
       "&#x1F471;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👱‍♂️",
     "name": "man: blond hair",
     "tags": [
+      "people",
       "blond",
       "blond-haired",
       "hair",
@@ -1408,22 +1328,19 @@
     "group": "People"
   },
   {
-    "id": 278,
     "slug": "older_adult",
-    "shortcodes": [
-      "older_adult",
-      "older_person"
+    "unicode": [
+      "U+1F9D3"
     ],
-    "unicode": "U+1F9D3",
     "htmlEntity": [
       "&#129491;",
       "&#x1F9D3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧓",
     "name": "older person",
     "tags": [
+      "people",
       "adult",
       "elderly",
       "grandparent",
@@ -1444,22 +1361,19 @@
     "group": "People"
   },
   {
-    "id": 279,
     "slug": "older_man",
-    "shortcodes": [
-      "older_man",
-      "old_man"
+    "unicode": [
+      "U+1F474"
     ],
-    "unicode": "U+1F474",
     "htmlEntity": [
       "&#128116;",
       "&#x1F474;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👴",
     "name": "old man",
     "tags": [
+      "people",
       "adult",
       "bald",
       "elderly",
@@ -1483,22 +1397,19 @@
     "group": "People"
   },
   {
-    "id": 280,
     "slug": "older_woman",
-    "shortcodes": [
-      "older_woman",
-      "old_woman"
+    "unicode": [
+      "U+1F475"
     ],
-    "unicode": "U+1F475",
     "htmlEntity": [
       "&#128117;",
       "&#x1F475;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👵",
     "name": "old woman",
     "tags": [
+      "people",
       "adult",
       "elderly",
       "grandma",
@@ -1522,22 +1433,22 @@
     "group": "People"
   },
   {
-    "id": 281,
     "slug": "frowning_man",
-    "shortcodes": [
-      "frowning_man",
-      "man_frowning"
+    "unicode": [
+      "U+1F64D",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64D U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128589;&#8205;&#9794;&#65039;",
       "&#x1F64D;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙍‍♂️",
     "name": "man frowning",
     "tags": [
+      "gestures",
       "annoyed",
       "disappointed",
       "disgruntled",
@@ -1563,22 +1474,22 @@
     "group": "People"
   },
   {
-    "id": 282,
     "slug": "frowning_woman",
-    "shortcodes": [
-      "frowning_woman",
-      "woman_frowning"
+    "unicode": [
+      "U+1F64D",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64D U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128589;&#8205;&#9792;&#65039;",
       "&#x1F64D;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙍‍♀️",
     "name": "woman frowning",
     "tags": [
+      "gestures",
       "annoyed",
       "disappointed",
       "disgruntled",
@@ -1604,22 +1515,22 @@
     "group": "People"
   },
   {
-    "id": 283,
     "slug": "pouting_man",
-    "shortcodes": [
-      "pouting_man",
-      "man_pouting"
+    "unicode": [
+      "U+1F64E",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64E U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128590;&#8205;&#9794;&#65039;",
       "&#x1F64E;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙎‍♂️",
     "name": "man pouting",
     "tags": [
+      "gestures",
       "disappointed",
       "downtrodden",
       "frown",
@@ -1644,22 +1555,22 @@
     "group": "People"
   },
   {
-    "id": 284,
     "slug": "pouting_woman",
-    "shortcodes": [
-      "pouting_woman",
-      "woman_pouting"
+    "unicode": [
+      "U+1F64E",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64E U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128590;&#8205;&#9792;&#65039;",
       "&#x1F64E;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙎‍♀️",
     "name": "woman pouting",
     "tags": [
+      "gestures",
       "disappointed",
       "downtrodden",
       "frown",
@@ -1684,23 +1595,22 @@
     "group": "People"
   },
   {
-    "id": 285,
     "slug": "ng_man",
-    "shortcodes": [
-      "ng_man",
-      "no_good_man",
-      "man_gesturing_no"
+    "unicode": [
+      "U+1F645",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F645 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128581;&#8205;&#9794;&#65039;",
       "&#x1F645;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙅‍♂️",
     "name": "man gesturing NO",
     "tags": [
+      "gestures",
       "no",
       "forbidden",
       "gesture",
@@ -1723,23 +1633,22 @@
     "group": "People"
   },
   {
-    "id": 286,
     "slug": "ng_woman",
-    "shortcodes": [
-      "ng_woman",
-      "no_good_woman",
-      "woman_gesturing_no"
+    "unicode": [
+      "U+1F645",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F645 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128581;&#8205;&#9792;&#65039;",
       "&#x1F645;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙅‍♀️",
     "name": "woman gesturing NO",
     "tags": [
+      "gestures",
       "no",
       "forbidden",
       "gesture",
@@ -1762,22 +1671,22 @@
     "group": "People"
   },
   {
-    "id": 287,
     "slug": "ok_man",
-    "shortcodes": [
-      "ok_man",
-      "man_gesturing_ok"
+    "unicode": [
+      "U+1F646",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F646 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128582;&#8205;&#9794;&#65039;",
       "&#x1F646;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙆‍♂️",
     "name": "man gesturing OK",
     "tags": [
+      "gestures",
       "ok",
       "exercise",
       "gesture",
@@ -1799,22 +1708,22 @@
     "group": "People"
   },
   {
-    "id": 288,
     "slug": "ok_woman",
-    "shortcodes": [
-      "ok_woman",
-      "woman_gesturing_ok"
+    "unicode": [
+      "U+1F646",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F646 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128582;&#8205;&#9792;&#65039;",
       "&#x1F646;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙆‍♀️",
     "name": "woman gesturing OK",
     "tags": [
+      "gestures",
       "ok",
       "exercise",
       "gesture",
@@ -1836,23 +1745,22 @@
     "group": "People"
   },
   {
-    "id": 289,
     "slug": "sassy_man",
-    "shortcodes": [
-      "sassy_man",
-      "tipping_hand_man",
-      "man_tipping_hand"
+    "unicode": [
+      "U+1F481",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F481 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128129;&#8205;&#9794;&#65039;",
       "&#x1F481;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💁‍♂️",
     "name": "man tipping hand",
     "tags": [
+      "gestures",
       "fetch",
       "flick",
       "flip",
@@ -1880,23 +1788,22 @@
     "group": "People"
   },
   {
-    "id": 290,
     "slug": "sassy_woman",
-    "shortcodes": [
-      "sassy_woman",
-      "tipping_hand_woman",
-      "woman_tipping_hand"
+    "unicode": [
+      "U+1F481",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F481 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128129;&#8205;&#9792;&#65039;",
       "&#x1F481;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💁‍♀️",
     "name": "woman tipping hand",
     "tags": [
+      "gestures",
       "fetch",
       "flick",
       "flip",
@@ -1924,22 +1831,22 @@
     "group": "People"
   },
   {
-    "id": 291,
     "slug": "raising_hand_man",
-    "shortcodes": [
-      "raising_hand_man",
-      "man_raising_hand"
+    "unicode": [
+      "U+1F64B",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64B U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128587;&#8205;&#9794;&#65039;",
       "&#x1F64B;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙋‍♂️",
     "name": "man raising hand",
     "tags": [
+      "gestures",
       "gesture",
       "hand",
       "here",
@@ -1964,22 +1871,22 @@
     "group": "People"
   },
   {
-    "id": 292,
     "slug": "raising_hand_woman",
-    "shortcodes": [
-      "raising_hand_woman",
-      "woman_raising_hand"
+    "unicode": [
+      "U+1F64B",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F64B U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128587;&#8205;&#9792;&#65039;",
       "&#x1F64B;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙋‍♀️",
     "name": "woman raising hand",
     "tags": [
+      "gestures",
       "gesture",
       "hand",
       "here",
@@ -2004,21 +1911,19 @@
     "group": "People"
   },
   {
-    "id": 293,
     "slug": "deaf_person",
-    "shortcodes": [
-      "deaf_person"
+    "unicode": [
+      "U+1F9CF"
     ],
-    "unicode": "U+1F9CF",
     "htmlEntity": [
       "&#129487;",
       "&#x1F9CF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧏",
     "name": "deaf person",
     "tags": [
+      "gestures",
       "accessibility",
       "deaf",
       "ear",
@@ -2038,21 +1943,22 @@
     "group": "People"
   },
   {
-    "id": 294,
     "slug": "deaf_man",
-    "shortcodes": [
-      "deaf_man"
+    "unicode": [
+      "U+1F9CF",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CF U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129487;&#8205;&#9794;&#65039;",
       "&#x1F9CF;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧏‍♂️",
     "name": "deaf man",
     "tags": [
+      "gestures",
       "accessibility",
       "deaf",
       "ear",
@@ -2072,21 +1978,22 @@
     "group": "People"
   },
   {
-    "id": 295,
     "slug": "deaf_woman",
-    "shortcodes": [
-      "deaf_woman"
+    "unicode": [
+      "U+1F9CF",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CF U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129487;&#8205;&#9792;&#65039;",
       "&#x1F9CF;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧏‍♀️",
     "name": "deaf woman",
     "tags": [
+      "gestures",
       "accessibility",
       "deaf",
       "ear",
@@ -2106,22 +2013,22 @@
     "group": "People"
   },
   {
-    "id": 296,
     "slug": "bowing_man",
-    "shortcodes": [
-      "bowing_man",
-      "man_bowing"
+    "unicode": [
+      "U+1F647",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F647 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128583;&#8205;&#9794;&#65039;",
       "&#x1F647;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙇‍♂️",
     "name": "man bowing",
     "tags": [
+      "gestures",
       "apology",
       "ask",
       "beg",
@@ -2150,22 +2057,22 @@
     "group": "People"
   },
   {
-    "id": 297,
     "slug": "bowing_woman",
-    "shortcodes": [
-      "bowing_woman",
-      "woman_bowing"
+    "unicode": [
+      "U+1F647",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F647 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128583;&#8205;&#9792;&#65039;",
       "&#x1F647;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙇‍♀️",
     "name": "woman bowing",
     "tags": [
+      "gestures",
       "apology",
       "ask",
       "beg",
@@ -2194,21 +2101,22 @@
     "group": "People"
   },
   {
-    "id": 298,
     "slug": "man_facepalming",
-    "shortcodes": [
-      "man_facepalming"
+    "unicode": [
+      "U+1F926",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F926 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129318;&#8205;&#9794;&#65039;",
       "&#x1F926;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤦‍♂️",
     "name": "man facepalming",
     "tags": [
+      "gestures",
       "again",
       "bewilder",
       "disbelief",
@@ -2234,21 +2142,22 @@
     "group": "People"
   },
   {
-    "id": 299,
     "slug": "woman_facepalming",
-    "shortcodes": [
-      "woman_facepalming"
+    "unicode": [
+      "U+1F926",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F926 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129318;&#8205;&#9792;&#65039;",
       "&#x1F926;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤦‍♀️",
     "name": "woman facepalming",
     "tags": [
+      "gestures",
       "again",
       "bewilder",
       "disbelief",
@@ -2274,21 +2183,22 @@
     "group": "People"
   },
   {
-    "id": 300,
     "slug": "man_shrugging",
-    "shortcodes": [
-      "man_shrugging"
+    "unicode": [
+      "U+1F937",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F937 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129335;&#8205;&#9794;&#65039;",
       "&#x1F937;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤷‍♂️",
     "name": "man shrugging",
     "tags": [
+      "gestures",
       "doubt",
       "dunno",
       "guess",
@@ -2315,21 +2225,22 @@
     "group": "People"
   },
   {
-    "id": 301,
     "slug": "woman_shrugging",
-    "shortcodes": [
-      "woman_shrugging"
+    "unicode": [
+      "U+1F937",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F937 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129335;&#8205;&#9792;&#65039;",
       "&#x1F937;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤷‍♀️",
     "name": "woman shrugging",
     "tags": [
+      "gestures",
       "doubt",
       "dunno",
       "guess",
@@ -2356,21 +2267,22 @@
     "group": "People"
   },
   {
-    "id": 302,
     "slug": "health_worker",
-    "shortcodes": [
-      "health_worker"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+2695",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+2695 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#9877;&#65039;",
       "&#x1F9D1;&#x200D;&#x2695;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍⚕️",
     "name": "health worker",
     "tags": [
+      "roles & careers",
       "doctor",
       "health",
       "healthcare",
@@ -2390,21 +2302,22 @@
     "group": "People"
   },
   {
-    "id": 303,
     "slug": "man_health_worker",
-    "shortcodes": [
-      "man_health_worker"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+2695",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+2695 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#9877;&#65039;",
       "&#x1F468;&#x200D;&#x2695;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍⚕️",
     "name": "man health worker",
     "tags": [
+      "roles & careers",
       "doctor",
       "health",
       "healthcare",
@@ -2425,21 +2338,22 @@
     "group": "People"
   },
   {
-    "id": 304,
     "slug": "woman_health_worker",
-    "shortcodes": [
-      "woman_health_worker"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2695",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+2695 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#9877;&#65039;",
       "&#x1F469;&#x200D;&#x2695;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍⚕️",
     "name": "woman health worker",
     "tags": [
+      "roles & careers",
       "doctor",
       "health",
       "healthcare",
@@ -2460,21 +2374,21 @@
     "group": "People"
   },
   {
-    "id": 305,
     "slug": "student",
-    "shortcodes": [
-      "student"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F393"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F393",
     "htmlEntity": [
       "&#129489;&#8205;&#127891;",
       "&#x1F9D1;&#x200D;&#x1F393;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🎓",
     "name": "student",
     "tags": [
+      "roles & careers",
       "graduate",
       "student"
     ],
@@ -2489,21 +2403,21 @@
     "group": "People"
   },
   {
-    "id": 306,
     "slug": "man_student",
-    "shortcodes": [
-      "man_student"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F393"
     ],
-    "unicode": "U+1F468 U+200D U+1F393",
     "htmlEntity": [
       "&#128104;&#8205;&#127891;",
       "&#x1F468;&#x200D;&#x1F393;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🎓",
     "name": "man student",
     "tags": [
+      "roles & careers",
       "graduate",
       "man",
       "student",
@@ -2520,21 +2434,21 @@
     "group": "People"
   },
   {
-    "id": 307,
     "slug": "woman_student",
-    "shortcodes": [
-      "woman_student"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F393"
     ],
-    "unicode": "U+1F469 U+200D U+1F393",
     "htmlEntity": [
       "&#128105;&#8205;&#127891;",
       "&#x1F469;&#x200D;&#x1F393;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🎓",
     "name": "woman student",
     "tags": [
+      "roles & careers",
       "graduate",
       "student",
       "woman",
@@ -2551,21 +2465,21 @@
     "group": "People"
   },
   {
-    "id": 308,
     "slug": "teacher",
-    "shortcodes": [
-      "teacher"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F3EB"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F3EB",
     "htmlEntity": [
       "&#129489;&#8205;&#127979;",
       "&#x1F9D1;&#x200D;&#x1F3EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🏫",
     "name": "teacher",
     "tags": [
+      "roles & careers",
       "instructor",
       "lecturer",
       "professor",
@@ -2582,21 +2496,21 @@
     "group": "People"
   },
   {
-    "id": 309,
     "slug": "man_teacher",
-    "shortcodes": [
-      "man_teacher"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F3EB"
     ],
-    "unicode": "U+1F468 U+200D U+1F3EB",
     "htmlEntity": [
       "&#128104;&#8205;&#127979;",
       "&#x1F468;&#x200D;&#x1F3EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🏫",
     "name": "man teacher",
     "tags": [
+      "roles & careers",
       "instructor",
       "lecturer",
       "man",
@@ -2615,21 +2529,21 @@
     "group": "People"
   },
   {
-    "id": 310,
     "slug": "woman_teacher",
-    "shortcodes": [
-      "woman_teacher"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F3EB"
     ],
-    "unicode": "U+1F469 U+200D U+1F3EB",
     "htmlEntity": [
       "&#128105;&#8205;&#127979;",
       "&#x1F469;&#x200D;&#x1F3EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🏫",
     "name": "woman teacher",
     "tags": [
+      "roles & careers",
       "instructor",
       "lecturer",
       "professor",
@@ -2648,21 +2562,22 @@
     "group": "People"
   },
   {
-    "id": 311,
     "slug": "judge",
-    "shortcodes": [
-      "judge"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+2696",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+2696 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#9878;&#65039;",
       "&#x1F9D1;&#x200D;&#x2696;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍⚖️",
     "name": "judge",
     "tags": [
+      "roles & careers",
       "justice",
       "law",
       "scales",
@@ -2679,21 +2594,22 @@
     "group": "People"
   },
   {
-    "id": 312,
     "slug": "man_judge",
-    "shortcodes": [
-      "man_judge"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+2696",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+2696 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#9878;&#65039;",
       "&#x1F468;&#x200D;&#x2696;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍⚖️",
     "name": "man judge",
     "tags": [
+      "roles & careers",
       "judge",
       "justice",
       "law",
@@ -2712,21 +2628,22 @@
     "group": "People"
   },
   {
-    "id": 313,
     "slug": "woman_judge",
-    "shortcodes": [
-      "woman_judge"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2696",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+2696 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#9878;&#65039;",
       "&#x1F469;&#x200D;&#x2696;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍⚖️",
     "name": "woman judge",
     "tags": [
+      "roles & careers",
       "judge",
       "justice",
       "law",
@@ -2745,21 +2662,21 @@
     "group": "People"
   },
   {
-    "id": 314,
     "slug": "farmer",
-    "shortcodes": [
-      "farmer"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F33E"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F33E",
     "htmlEntity": [
       "&#129489;&#8205;&#127806;",
       "&#x1F9D1;&#x200D;&#x1F33E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🌾",
     "name": "farmer",
     "tags": [
+      "roles & careers",
       "gardener",
       "rancher",
       "farmer"
@@ -2775,21 +2692,21 @@
     "group": "People"
   },
   {
-    "id": 315,
     "slug": "man_farmer",
-    "shortcodes": [
-      "man_farmer"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F33E"
     ],
-    "unicode": "U+1F468 U+200D U+1F33E",
     "htmlEntity": [
       "&#128104;&#8205;&#127806;",
       "&#x1F468;&#x200D;&#x1F33E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🌾",
     "name": "man farmer",
     "tags": [
+      "roles & careers",
       "farmer",
       "gardener",
       "man",
@@ -2807,21 +2724,21 @@
     "group": "People"
   },
   {
-    "id": 316,
     "slug": "woman_farmer",
-    "shortcodes": [
-      "woman_farmer"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F33E"
     ],
-    "unicode": "U+1F469 U+200D U+1F33E",
     "htmlEntity": [
       "&#128105;&#8205;&#127806;",
       "&#x1F469;&#x200D;&#x1F33E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🌾",
     "name": "woman farmer",
     "tags": [
+      "roles & careers",
       "farmer",
       "gardener",
       "rancher",
@@ -2839,21 +2756,21 @@
     "group": "People"
   },
   {
-    "id": 317,
     "slug": "cook",
-    "shortcodes": [
-      "cook"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F373"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F373",
     "htmlEntity": [
       "&#129489;&#8205;&#127859;",
       "&#x1F9D1;&#x200D;&#x1F373;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🍳",
     "name": "cook",
     "tags": [
+      "roles & careers",
       "chef",
       "cook"
     ],
@@ -2868,21 +2785,21 @@
     "group": "People"
   },
   {
-    "id": 318,
     "slug": "man_cook",
-    "shortcodes": [
-      "man_cook"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F373"
     ],
-    "unicode": "U+1F468 U+200D U+1F373",
     "htmlEntity": [
       "&#128104;&#8205;&#127859;",
       "&#x1F468;&#x200D;&#x1F373;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🍳",
     "name": "man cook",
     "tags": [
+      "roles & careers",
       "chef",
       "cook",
       "man",
@@ -2899,21 +2816,21 @@
     "group": "People"
   },
   {
-    "id": 319,
     "slug": "woman_cook",
-    "shortcodes": [
-      "woman_cook"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F373"
     ],
-    "unicode": "U+1F469 U+200D U+1F373",
     "htmlEntity": [
       "&#128105;&#8205;&#127859;",
       "&#x1F469;&#x200D;&#x1F373;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🍳",
     "name": "woman cook",
     "tags": [
+      "roles & careers",
       "chef",
       "cook",
       "woman",
@@ -2930,21 +2847,21 @@
     "group": "People"
   },
   {
-    "id": 320,
     "slug": "mechanic",
-    "shortcodes": [
-      "mechanic"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F527"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F527",
     "htmlEntity": [
       "&#129489;&#8205;&#128295;",
       "&#x1F9D1;&#x200D;&#x1F527;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🔧",
     "name": "mechanic",
     "tags": [
+      "roles & careers",
       "electrician",
       "plumber",
       "tradesperson",
@@ -2961,21 +2878,21 @@
     "group": "People"
   },
   {
-    "id": 321,
     "slug": "man_mechanic",
-    "shortcodes": [
-      "man_mechanic"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F527"
     ],
-    "unicode": "U+1F468 U+200D U+1F527",
     "htmlEntity": [
       "&#128104;&#8205;&#128295;",
       "&#x1F468;&#x200D;&#x1F527;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🔧",
     "name": "man mechanic",
     "tags": [
+      "roles & careers",
       "electrician",
       "man",
       "mechanic",
@@ -2994,21 +2911,21 @@
     "group": "People"
   },
   {
-    "id": 322,
     "slug": "woman_mechanic",
-    "shortcodes": [
-      "woman_mechanic"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F527"
     ],
-    "unicode": "U+1F469 U+200D U+1F527",
     "htmlEntity": [
       "&#128105;&#8205;&#128295;",
       "&#x1F469;&#x200D;&#x1F527;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🔧",
     "name": "woman mechanic",
     "tags": [
+      "roles & careers",
       "electrician",
       "mechanic",
       "plumber",
@@ -3027,21 +2944,21 @@
     "group": "People"
   },
   {
-    "id": 323,
     "slug": "factory_worker",
-    "shortcodes": [
-      "factory_worker"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F3ED"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F3ED",
     "htmlEntity": [
       "&#129489;&#8205;&#127981;",
       "&#x1F9D1;&#x200D;&#x1F3ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🏭",
     "name": "factory worker",
     "tags": [
+      "roles & careers",
       "assembly",
       "factory",
       "industrial",
@@ -3059,21 +2976,21 @@
     "group": "People"
   },
   {
-    "id": 324,
     "slug": "man_factory_worker",
-    "shortcodes": [
-      "man_factory_worker"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F3ED"
     ],
-    "unicode": "U+1F468 U+200D U+1F3ED",
     "htmlEntity": [
       "&#128104;&#8205;&#127981;",
       "&#x1F468;&#x200D;&#x1F3ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🏭",
     "name": "man factory worker",
     "tags": [
+      "roles & careers",
       "assembly",
       "factory",
       "industrial",
@@ -3092,21 +3009,21 @@
     "group": "People"
   },
   {
-    "id": 325,
     "slug": "woman_factory_worker",
-    "shortcodes": [
-      "woman_factory_worker"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F3ED"
     ],
-    "unicode": "U+1F469 U+200D U+1F3ED",
     "htmlEntity": [
       "&#128105;&#8205;&#127981;",
       "&#x1F469;&#x200D;&#x1F3ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🏭",
     "name": "woman factory worker",
     "tags": [
+      "roles & careers",
       "assembly",
       "factory",
       "industrial",
@@ -3125,21 +3042,21 @@
     "group": "People"
   },
   {
-    "id": 326,
     "slug": "office_worker",
-    "shortcodes": [
-      "office_worker"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F4BC"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F4BC",
     "htmlEntity": [
       "&#129489;&#8205;&#128188;",
       "&#x1F9D1;&#x200D;&#x1F4BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍💼",
     "name": "office worker",
     "tags": [
+      "roles & careers",
       "architect",
       "business",
       "manager",
@@ -3159,21 +3076,21 @@
     "group": "People"
   },
   {
-    "id": 327,
     "slug": "man_office_worker",
-    "shortcodes": [
-      "man_office_worker"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F4BC"
     ],
-    "unicode": "U+1F468 U+200D U+1F4BC",
     "htmlEntity": [
       "&#128104;&#8205;&#128188;",
       "&#x1F468;&#x200D;&#x1F4BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍💼",
     "name": "man office worker",
     "tags": [
+      "roles & careers",
       "architect",
       "business",
       "man",
@@ -3194,21 +3111,21 @@
     "group": "People"
   },
   {
-    "id": 328,
     "slug": "woman_office_worker",
-    "shortcodes": [
-      "woman_office_worker"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F4BC"
     ],
-    "unicode": "U+1F469 U+200D U+1F4BC",
     "htmlEntity": [
       "&#128105;&#8205;&#128188;",
       "&#x1F469;&#x200D;&#x1F4BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍💼",
     "name": "woman office worker",
     "tags": [
+      "roles & careers",
       "architect",
       "business",
       "manager",
@@ -3229,21 +3146,21 @@
     "group": "People"
   },
   {
-    "id": 329,
     "slug": "scientist",
-    "shortcodes": [
-      "scientist"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F52C"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F52C",
     "htmlEntity": [
       "&#129489;&#8205;&#128300;",
       "&#x1F9D1;&#x200D;&#x1F52C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🔬",
     "name": "scientist",
     "tags": [
+      "roles & careers",
       "biologist",
       "chemist",
       "engineer",
@@ -3262,21 +3179,21 @@
     "group": "People"
   },
   {
-    "id": 330,
     "slug": "man_scientist",
-    "shortcodes": [
-      "man_scientist"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F52C"
     ],
-    "unicode": "U+1F468 U+200D U+1F52C",
     "htmlEntity": [
       "&#128104;&#8205;&#128300;",
       "&#x1F468;&#x200D;&#x1F52C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🔬",
     "name": "man scientist",
     "tags": [
+      "roles & careers",
       "biologist",
       "chemist",
       "engineer",
@@ -3297,21 +3214,21 @@
     "group": "People"
   },
   {
-    "id": 331,
     "slug": "woman_scientist",
-    "shortcodes": [
-      "woman_scientist"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F52C"
     ],
-    "unicode": "U+1F469 U+200D U+1F52C",
     "htmlEntity": [
       "&#128105;&#8205;&#128300;",
       "&#x1F469;&#x200D;&#x1F52C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🔬",
     "name": "woman scientist",
     "tags": [
+      "roles & careers",
       "biologist",
       "chemist",
       "engineer",
@@ -3332,21 +3249,21 @@
     "group": "People"
   },
   {
-    "id": 332,
     "slug": "technologist",
-    "shortcodes": [
-      "technologist"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F4BB"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F4BB",
     "htmlEntity": [
       "&#129489;&#8205;&#128187;",
       "&#x1F9D1;&#x200D;&#x1F4BB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍💻",
     "name": "technologist",
     "tags": [
+      "roles & careers",
       "coder",
       "computer",
       "developer",
@@ -3365,21 +3282,21 @@
     "group": "People"
   },
   {
-    "id": 333,
     "slug": "man_technologist",
-    "shortcodes": [
-      "man_technologist"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F4BB"
     ],
-    "unicode": "U+1F468 U+200D U+1F4BB",
     "htmlEntity": [
       "&#128104;&#8205;&#128187;",
       "&#x1F468;&#x200D;&#x1F4BB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍💻",
     "name": "man technologist",
     "tags": [
+      "roles & careers",
       "coder",
       "computer",
       "developer",
@@ -3400,21 +3317,21 @@
     "group": "People"
   },
   {
-    "id": 334,
     "slug": "woman_technologist",
-    "shortcodes": [
-      "woman_technologist"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F4BB"
     ],
-    "unicode": "U+1F469 U+200D U+1F4BB",
     "htmlEntity": [
       "&#128105;&#8205;&#128187;",
       "&#x1F469;&#x200D;&#x1F4BB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍💻",
     "name": "woman technologist",
     "tags": [
+      "roles & careers",
       "coder",
       "computer",
       "developer",
@@ -3435,21 +3352,21 @@
     "group": "People"
   },
   {
-    "id": 335,
     "slug": "singer",
-    "shortcodes": [
-      "singer"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F3A4"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F3A4",
     "htmlEntity": [
       "&#129489;&#8205;&#127908;",
       "&#x1F9D1;&#x200D;&#x1F3A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🎤",
     "name": "singer",
     "tags": [
+      "roles & careers",
       "actor",
       "entertainer",
       "rock",
@@ -3468,21 +3385,21 @@
     "group": "People"
   },
   {
-    "id": 336,
     "slug": "man_singer",
-    "shortcodes": [
-      "man_singer"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F3A4"
     ],
-    "unicode": "U+1F468 U+200D U+1F3A4",
     "htmlEntity": [
       "&#128104;&#8205;&#127908;",
       "&#x1F468;&#x200D;&#x1F3A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🎤",
     "name": "man singer",
     "tags": [
+      "roles & careers",
       "actor",
       "entertainer",
       "man",
@@ -3503,21 +3420,21 @@
     "group": "People"
   },
   {
-    "id": 337,
     "slug": "woman_singer",
-    "shortcodes": [
-      "woman_singer"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F3A4"
     ],
-    "unicode": "U+1F469 U+200D U+1F3A4",
     "htmlEntity": [
       "&#128105;&#8205;&#127908;",
       "&#x1F469;&#x200D;&#x1F3A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🎤",
     "name": "woman singer",
     "tags": [
+      "roles & careers",
       "actor",
       "entertainer",
       "rock",
@@ -3538,21 +3455,21 @@
     "group": "People"
   },
   {
-    "id": 338,
     "slug": "artist",
-    "shortcodes": [
-      "artist"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F3A8"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F3A8",
     "htmlEntity": [
       "&#129489;&#8205;&#127912;",
       "&#x1F9D1;&#x200D;&#x1F3A8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🎨",
     "name": "artist",
     "tags": [
+      "roles & careers",
       "palette",
       "artist"
     ],
@@ -3567,21 +3484,21 @@
     "group": "People"
   },
   {
-    "id": 339,
     "slug": "man_artist",
-    "shortcodes": [
-      "man_artist"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F3A8"
     ],
-    "unicode": "U+1F468 U+200D U+1F3A8",
     "htmlEntity": [
       "&#128104;&#8205;&#127912;",
       "&#x1F468;&#x200D;&#x1F3A8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🎨",
     "name": "man artist",
     "tags": [
+      "roles & careers",
       "artist",
       "man",
       "palette",
@@ -3598,21 +3515,21 @@
     "group": "People"
   },
   {
-    "id": 340,
     "slug": "woman_artist",
-    "shortcodes": [
-      "woman_artist"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F3A8"
     ],
-    "unicode": "U+1F469 U+200D U+1F3A8",
     "htmlEntity": [
       "&#128105;&#8205;&#127912;",
       "&#x1F469;&#x200D;&#x1F3A8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🎨",
     "name": "woman artist",
     "tags": [
+      "roles & careers",
       "artist",
       "palette",
       "woman",
@@ -3629,21 +3546,22 @@
     "group": "People"
   },
   {
-    "id": 341,
     "slug": "pilot",
-    "shortcodes": [
-      "pilot"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+2708",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+2708 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#9992;&#65039;",
       "&#x1F9D1;&#x200D;&#x2708;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍✈️",
     "name": "pilot",
     "tags": [
+      "roles & careers",
       "plane",
       "pilot"
     ],
@@ -3658,21 +3576,22 @@
     "group": "People"
   },
   {
-    "id": 342,
     "slug": "man_pilot",
-    "shortcodes": [
-      "man_pilot"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+2708",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+2708 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#9992;&#65039;",
       "&#x1F468;&#x200D;&#x2708;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍✈️",
     "name": "man pilot",
     "tags": [
+      "roles & careers",
       "man",
       "pilot",
       "plane",
@@ -3689,21 +3608,22 @@
     "group": "People"
   },
   {
-    "id": 343,
     "slug": "woman_pilot",
-    "shortcodes": [
-      "woman_pilot"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2708",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+2708 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#9992;&#65039;",
       "&#x1F469;&#x200D;&#x2708;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍✈️",
     "name": "woman pilot",
     "tags": [
+      "roles & careers",
       "pilot",
       "plane",
       "woman",
@@ -3720,21 +3640,21 @@
     "group": "People"
   },
   {
-    "id": 344,
     "slug": "astronaut",
-    "shortcodes": [
-      "astronaut"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F680"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F680",
     "htmlEntity": [
       "&#129489;&#8205;&#128640;",
       "&#x1F9D1;&#x200D;&#x1F680;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🚀",
     "name": "astronaut",
     "tags": [
+      "roles & careers",
       "rocket",
       "space",
       "astronaut"
@@ -3750,21 +3670,21 @@
     "group": "People"
   },
   {
-    "id": 345,
     "slug": "man_astronaut",
-    "shortcodes": [
-      "man_astronaut"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F680"
     ],
-    "unicode": "U+1F468 U+200D U+1F680",
     "htmlEntity": [
       "&#128104;&#8205;&#128640;",
       "&#x1F468;&#x200D;&#x1F680;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🚀",
     "name": "man astronaut",
     "tags": [
+      "roles & careers",
       "astronaut",
       "man",
       "rocket",
@@ -3782,21 +3702,21 @@
     "group": "People"
   },
   {
-    "id": 346,
     "slug": "woman_astronaut",
-    "shortcodes": [
-      "woman_astronaut"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F680"
     ],
-    "unicode": "U+1F469 U+200D U+1F680",
     "htmlEntity": [
       "&#128105;&#8205;&#128640;",
       "&#x1F469;&#x200D;&#x1F680;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🚀",
     "name": "woman astronaut",
     "tags": [
+      "roles & careers",
       "astronaut",
       "rocket",
       "space",
@@ -3814,21 +3734,21 @@
     "group": "People"
   },
   {
-    "id": 347,
     "slug": "firefighter",
-    "shortcodes": [
-      "firefighter"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F692"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F692",
     "htmlEntity": [
       "&#129489;&#8205;&#128658;",
       "&#x1F9D1;&#x200D;&#x1F692;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🚒",
     "name": "firefighter",
     "tags": [
+      "roles & careers",
       "fire",
       "firetruck",
       "firefighter"
@@ -3844,21 +3764,21 @@
     "group": "People"
   },
   {
-    "id": 348,
     "slug": "man_firefighter",
-    "shortcodes": [
-      "man_firefighter"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F692"
     ],
-    "unicode": "U+1F468 U+200D U+1F692",
     "htmlEntity": [
       "&#128104;&#8205;&#128658;",
       "&#x1F468;&#x200D;&#x1F692;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🚒",
     "name": "man firefighter",
     "tags": [
+      "roles & careers",
       "fire",
       "firefighter",
       "firetruck",
@@ -3876,21 +3796,21 @@
     "group": "People"
   },
   {
-    "id": 349,
     "slug": "woman_firefighter",
-    "shortcodes": [
-      "woman_firefighter"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F692"
     ],
-    "unicode": "U+1F469 U+200D U+1F692",
     "htmlEntity": [
       "&#128105;&#8205;&#128658;",
       "&#x1F469;&#x200D;&#x1F692;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🚒",
     "name": "woman firefighter",
     "tags": [
+      "roles & careers",
       "fire",
       "firefighter",
       "firetruck",
@@ -3908,22 +3828,19 @@
     "group": "People"
   },
   {
-    "id": 350,
     "slug": "cop",
-    "shortcodes": [
-      "cop",
-      "police_officer"
+    "unicode": [
+      "U+1F46E"
     ],
-    "unicode": "U+1F46E",
     "htmlEntity": [
       "&#128110;",
       "&#x1F46E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👮",
     "name": "police officer",
     "tags": [
+      "roles & careers",
       "apprehend",
       "arrest",
       "citation",
@@ -3947,22 +3864,22 @@
     "group": "People"
   },
   {
-    "id": 351,
     "slug": "policeman",
-    "shortcodes": [
-      "policeman",
-      "man_police_officer"
+    "unicode": [
+      "U+1F46E",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F46E U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128110;&#8205;&#9794;&#65039;",
       "&#x1F46E;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👮‍♂️",
     "name": "man police officer",
     "tags": [
+      "roles & careers",
       "apprehend",
       "arrest",
       "citation",
@@ -3988,22 +3905,22 @@
     "group": "People"
   },
   {
-    "id": 352,
     "slug": "policewoman",
-    "shortcodes": [
-      "policewoman",
-      "woman_police_officer"
+    "unicode": [
+      "U+1F46E",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F46E U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128110;&#8205;&#9792;&#65039;",
       "&#x1F46E;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👮‍♀️",
     "name": "woman police officer",
     "tags": [
+      "roles & careers",
       "apprehend",
       "arrest",
       "citation",
@@ -4029,21 +3946,20 @@
     "group": "People"
   },
   {
-    "id": 353,
     "slug": "detective",
-    "shortcodes": [
-      "detective"
+    "unicode": [
+      "U+1F575",
+      "U+FE0F"
     ],
-    "unicode": "U+1F575 U+FE0F",
     "htmlEntity": [
       "&#128373;&#65039;",
       "&#x1F575;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕵️",
     "name": "detective",
     "tags": [
+      "roles & careers",
       "sleuth",
       "spy",
       "detective"
@@ -4059,22 +3975,23 @@
     "group": "People"
   },
   {
-    "id": 354,
     "slug": "male_detective",
-    "shortcodes": [
-      "male_detective",
-      "man_detective"
+    "unicode": [
+      "U+1F575",
+      "U+FE0F",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F575 U+FE0F U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128373;&#65039;&#8205;&#9794;&#65039;",
       "&#x1F575;&#xFE0F;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕵️‍♂️",
     "name": "man detective",
     "tags": [
+      "roles & careers",
       "detective",
       "man",
       "sleuth",
@@ -4093,22 +4010,23 @@
     "group": "People"
   },
   {
-    "id": 355,
     "slug": "female_detective",
-    "shortcodes": [
-      "female_detective",
-      "woman_detective"
+    "unicode": [
+      "U+1F575",
+      "U+FE0F",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F575 U+FE0F U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128373;&#65039;&#8205;&#9792;&#65039;",
       "&#x1F575;&#xFE0F;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕵️‍♀️",
     "name": "woman detective",
     "tags": [
+      "roles & careers",
       "detective",
       "sleuth",
       "spy",
@@ -4127,21 +4045,19 @@
     "group": "People"
   },
   {
-    "id": 356,
     "slug": "guard",
-    "shortcodes": [
-      "guard"
+    "unicode": [
+      "U+1F482"
     ],
-    "unicode": "U+1F482",
     "htmlEntity": [
       "&#128130;",
       "&#x1F482;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💂",
     "name": "guard",
     "tags": [
+      "roles & careers",
       "buckingham",
       "helmet",
       "london",
@@ -4159,22 +4075,22 @@
     "group": "People"
   },
   {
-    "id": 357,
     "slug": "guardsman",
-    "shortcodes": [
-      "guardsman",
-      "man_guard"
+    "unicode": [
+      "U+1F482",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F482 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128130;&#8205;&#9794;&#65039;",
       "&#x1F482;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💂‍♂️",
     "name": "man guard",
     "tags": [
+      "roles & careers",
       "buckingham",
       "guard",
       "helmet",
@@ -4195,22 +4111,22 @@
     "group": "People"
   },
   {
-    "id": 358,
     "slug": "guardswoman",
-    "shortcodes": [
-      "guardswoman",
-      "woman_guard"
+    "unicode": [
+      "U+1F482",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F482 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128130;&#8205;&#9792;&#65039;",
       "&#x1F482;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💂‍♀️",
     "name": "woman guard",
     "tags": [
+      "roles & careers",
       "buckingham",
       "guard",
       "helmet",
@@ -4231,21 +4147,19 @@
     "group": "People"
   },
   {
-    "id": 359,
     "slug": "ninja",
-    "shortcodes": [
-      "ninja"
+    "unicode": [
+      "U+1F977"
     ],
-    "unicode": "U+1F977",
     "htmlEntity": [
       "&#129399;",
       "&#x1F977;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥷",
     "name": "ninja",
     "tags": [
+      "roles & careers",
       "assassin",
       "fight",
       "fighter",
@@ -4270,21 +4184,19 @@
     "group": "People"
   },
   {
-    "id": 360,
     "slug": "construction_worker",
-    "shortcodes": [
-      "construction_worker"
+    "unicode": [
+      "U+1F477"
     ],
-    "unicode": "U+1F477",
     "htmlEntity": [
       "&#128119;",
       "&#x1F477;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👷",
     "name": "construction worker",
     "tags": [
+      "roles & careers",
       "build",
       "construction",
       "fix",
@@ -4310,22 +4222,22 @@
     "group": "People"
   },
   {
-    "id": 361,
     "slug": "construction_worker_man",
-    "shortcodes": [
-      "construction_worker_man",
-      "man_construction_worker"
+    "unicode": [
+      "U+1F477",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F477 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128119;&#8205;&#9794;&#65039;",
       "&#x1F477;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👷‍♂️",
     "name": "man construction worker",
     "tags": [
+      "roles & careers",
       "build",
       "construction",
       "fix",
@@ -4351,22 +4263,22 @@
     "group": "People"
   },
   {
-    "id": 362,
     "slug": "construction_worker_woman",
-    "shortcodes": [
-      "construction_worker_woman",
-      "woman_construction_worker"
+    "unicode": [
+      "U+1F477",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F477 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128119;&#8205;&#9792;&#65039;",
       "&#x1F477;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👷‍♀️",
     "name": "woman construction worker",
     "tags": [
+      "roles & careers",
       "build",
       "construction",
       "fix",
@@ -4393,22 +4305,19 @@
     "group": "People"
   },
   {
-    "id": 363,
     "slug": "person_with_crown",
-    "shortcodes": [
-      "person_with_crown",
-      "royalty"
+    "unicode": [
+      "U+1FAC5"
     ],
-    "unicode": "U+1FAC5",
     "htmlEntity": [
       "&#129733;",
       "&#x1FAC5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫅",
     "name": "person with crown",
     "tags": [
+      "roles & careers",
       "crown",
       "monarch",
       "noble",
@@ -4429,21 +4338,19 @@
     "group": "People"
   },
   {
-    "id": 364,
     "slug": "prince",
-    "shortcodes": [
-      "prince"
+    "unicode": [
+      "U+1F934"
     ],
-    "unicode": "U+1F934",
     "htmlEntity": [
       "&#129332;",
       "&#x1F934;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤴",
     "name": "prince",
     "tags": [
+      "roles & careers",
       "crown",
       "fairy",
       "fairytale",
@@ -4465,21 +4372,19 @@
     "group": "People"
   },
   {
-    "id": 365,
     "slug": "princess",
-    "shortcodes": [
-      "princess"
+    "unicode": [
+      "U+1F478"
     ],
-    "unicode": "U+1F478",
     "htmlEntity": [
       "&#128120;",
       "&#x1F478;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👸",
     "name": "princess",
     "tags": [
+      "roles & careers",
       "crown",
       "fairy",
       "fairytale",
@@ -4501,22 +4406,19 @@
     "group": "People"
   },
   {
-    "id": 366,
     "slug": "person_with_turban",
-    "shortcodes": [
-      "person_with_turban",
-      "person_wearing_turban"
+    "unicode": [
+      "U+1F473"
     ],
-    "unicode": "U+1F473",
     "htmlEntity": [
       "&#128115;",
       "&#x1F473;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👳",
     "name": "person wearing turban",
     "tags": [
+      "roles & careers",
       "person",
       "turban",
       "wearing",
@@ -4534,22 +4436,22 @@
     "group": "People"
   },
   {
-    "id": 367,
     "slug": "man_with_turban",
-    "shortcodes": [
-      "man_with_turban",
-      "man_wearing_turban"
+    "unicode": [
+      "U+1F473",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F473 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128115;&#8205;&#9794;&#65039;",
       "&#x1F473;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👳‍♂️",
     "name": "man wearing turban",
     "tags": [
+      "roles & careers",
       "man",
       "turban",
       "wearing",
@@ -4567,22 +4469,22 @@
     "group": "People"
   },
   {
-    "id": 368,
     "slug": "woman_with_turban",
-    "shortcodes": [
-      "woman_with_turban",
-      "woman_wearing_turban"
+    "unicode": [
+      "U+1F473",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F473 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128115;&#8205;&#9792;&#65039;",
       "&#x1F473;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👳‍♀️",
     "name": "woman wearing turban",
     "tags": [
+      "roles & careers",
       "turban",
       "wearing",
       "woman",
@@ -4600,22 +4502,19 @@
     "group": "People"
   },
   {
-    "id": 369,
     "slug": "man_with_gua_pi_mao",
-    "shortcodes": [
-      "man_with_gua_pi_mao",
-      "person_with_skullcap"
+    "unicode": [
+      "U+1F472"
     ],
-    "unicode": "U+1F472",
     "htmlEntity": [
       "&#128114;",
       "&#x1F472;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👲",
     "name": "person with skullcap",
     "tags": [
+      "roles & careers",
       "chinese",
       "cap",
       "gua",
@@ -4639,21 +4538,19 @@
     "group": "People"
   },
   {
-    "id": 370,
     "slug": "woman_with_headscarf",
-    "shortcodes": [
-      "woman_with_headscarf"
+    "unicode": [
+      "U+1F9D5"
     ],
-    "unicode": "U+1F9D5",
     "htmlEntity": [
       "&#129493;",
       "&#x1F9D5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧕",
     "name": "woman with headscarf",
     "tags": [
+      "roles & careers",
       "bandana",
       "head",
       "headscarf",
@@ -4675,21 +4572,19 @@
     "group": "People"
   },
   {
-    "id": 371,
     "slug": "person_in_tuxedo",
-    "shortcodes": [
-      "person_in_tuxedo"
+    "unicode": [
+      "U+1F935"
     ],
-    "unicode": "U+1F935",
     "htmlEntity": [
       "&#129333;",
       "&#x1F935;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤵",
     "name": "person in tuxedo",
     "tags": [
+      "roles & careers",
       "formal",
       "person",
       "tuxedo",
@@ -4707,21 +4602,22 @@
     "group": "People"
   },
   {
-    "id": 372,
     "slug": "man_in_tuxedo",
-    "shortcodes": [
-      "man_in_tuxedo"
+    "unicode": [
+      "U+1F935",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F935 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129333;&#8205;&#9794;&#65039;",
       "&#x1F935;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤵‍♂️",
     "name": "man in tuxedo",
     "tags": [
+      "roles & careers",
       "formal",
       "groom",
       "man",
@@ -4740,21 +4636,22 @@
     "group": "People"
   },
   {
-    "id": 373,
     "slug": "woman_in_tuxedo",
-    "shortcodes": [
-      "woman_in_tuxedo"
+    "unicode": [
+      "U+1F935",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F935 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129333;&#8205;&#9792;&#65039;",
       "&#x1F935;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤵‍♀️",
     "name": "woman in tuxedo",
     "tags": [
+      "roles & careers",
       "formal",
       "tuxedo",
       "wedding",
@@ -4772,21 +4669,19 @@
     "group": "People"
   },
   {
-    "id": 374,
     "slug": "person_with_veil",
-    "shortcodes": [
-      "person_with_veil"
+    "unicode": [
+      "U+1F470"
     ],
-    "unicode": "U+1F470",
     "htmlEntity": [
       "&#128112;",
       "&#x1F470;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👰",
     "name": "person with veil",
     "tags": [
+      "roles & careers",
       "person",
       "veil",
       "wedding",
@@ -4803,21 +4698,22 @@
     "group": "People"
   },
   {
-    "id": 375,
     "slug": "man_with_veil",
-    "shortcodes": [
-      "man_with_veil"
+    "unicode": [
+      "U+1F470",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F470 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128112;&#8205;&#9794;&#65039;",
       "&#x1F470;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👰‍♂️",
     "name": "man with veil",
     "tags": [
+      "roles & careers",
       "man",
       "veil",
       "wedding",
@@ -4834,22 +4730,22 @@
     "group": "People"
   },
   {
-    "id": 376,
     "slug": "bride_with_veil",
-    "shortcodes": [
-      "bride_with_veil",
-      "woman_with_veil"
+    "unicode": [
+      "U+1F470",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F470 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128112;&#8205;&#9792;&#65039;",
       "&#x1F470;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👰‍♀️",
     "name": "woman with veil",
     "tags": [
+      "roles & careers",
       "bride",
       "veil",
       "wedding",
@@ -4868,21 +4764,19 @@
     "group": "People"
   },
   {
-    "id": 377,
     "slug": "pregnant_woman",
-    "shortcodes": [
-      "pregnant_woman"
+    "unicode": [
+      "U+1F930"
     ],
-    "unicode": "U+1F930",
     "htmlEntity": [
       "&#129328;",
       "&#x1F930;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤰",
     "name": "pregnant woman",
     "tags": [
+      "roles & careers",
       "pregnant",
       "woman",
       "pregnant woman"
@@ -4898,21 +4792,19 @@
     "group": "People"
   },
   {
-    "id": 378,
     "slug": "pregnant_man",
-    "shortcodes": [
-      "pregnant_man"
+    "unicode": [
+      "U+1FAC3"
     ],
-    "unicode": "U+1FAC3",
     "htmlEntity": [
       "&#129731;",
       "&#x1FAC3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫃",
     "name": "pregnant man",
     "tags": [
+      "roles & careers",
       "belly",
       "bloated",
       "full",
@@ -4932,21 +4824,19 @@
     "group": "People"
   },
   {
-    "id": 379,
     "slug": "pregnant_person",
-    "shortcodes": [
-      "pregnant_person"
+    "unicode": [
+      "U+1FAC4"
     ],
-    "unicode": "U+1FAC4",
     "htmlEntity": [
       "&#129732;",
       "&#x1FAC4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫄",
     "name": "pregnant person",
     "tags": [
+      "roles & careers",
       "belly",
       "bloated",
       "full",
@@ -4967,21 +4857,19 @@
     "group": "People"
   },
   {
-    "id": 380,
     "slug": "breast_feeding",
-    "shortcodes": [
-      "breast_feeding"
+    "unicode": [
+      "U+1F931"
     ],
-    "unicode": "U+1F931",
     "htmlEntity": [
       "&#129329;",
       "&#x1F931;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤱",
     "name": "breast-feeding",
     "tags": [
+      "roles & careers",
       "baby",
       "breast",
       "feeding",
@@ -5002,21 +4890,21 @@
     "group": "People"
   },
   {
-    "id": 381,
     "slug": "woman_feeding_baby",
-    "shortcodes": [
-      "woman_feeding_baby"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F37C"
     ],
-    "unicode": "U+1F469 U+200D U+1F37C",
     "htmlEntity": [
       "&#128105;&#8205;&#127868;",
       "&#x1F469;&#x200D;&#x1F37C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🍼",
     "name": "woman feeding baby",
     "tags": [
+      "roles & careers",
       "baby",
       "feed",
       "feeding",
@@ -5039,21 +4927,21 @@
     "group": "People"
   },
   {
-    "id": 382,
     "slug": "man_feeding_baby",
-    "shortcodes": [
-      "man_feeding_baby"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F37C"
     ],
-    "unicode": "U+1F468 U+200D U+1F37C",
     "htmlEntity": [
       "&#128104;&#8205;&#127868;",
       "&#x1F468;&#x200D;&#x1F37C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🍼",
     "name": "man feeding baby",
     "tags": [
+      "roles & careers",
       "baby",
       "dad",
       "father",
@@ -5076,21 +4964,21 @@
     "group": "People"
   },
   {
-    "id": 383,
     "slug": "person_feeding_baby",
-    "shortcodes": [
-      "person_feeding_baby"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F37C"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F37C",
     "htmlEntity": [
       "&#129489;&#8205;&#127868;",
       "&#x1F9D1;&#x200D;&#x1F37C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🍼",
     "name": "person feeding baby",
     "tags": [
+      "roles & careers",
       "baby",
       "feed",
       "feeding",
@@ -5111,29 +4999,25 @@
     "group": "People"
   },
   {
-    "id": 384,
     "slug": "angel",
-    "shortcodes": [
-      "angel",
-      "baby_angel"
+    "unicode": [
+      "U+1F47C"
     ],
-    "unicode": "U+1F47C",
     "htmlEntity": [
       "&#128124;",
       "&#x1F47C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👼",
     "name": "baby angel",
     "tags": [
+      "fantasy",
       "angel",
       "baby",
       "church",
       "face",
       "fairy",
       "fairytale",
-      "fantasy",
       "tale",
       "baby angel"
     ],
@@ -5148,27 +5032,23 @@
     "group": "People"
   },
   {
-    "id": 385,
     "slug": "santa",
-    "shortcodes": [
-      "santa",
-      "santa_claus"
+    "unicode": [
+      "U+1F385"
     ],
-    "unicode": "U+1F385",
     "htmlEntity": [
       "&#127877;",
       "&#x1F385;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎅",
     "name": "Santa Claus",
     "tags": [
+      "fantasy",
       "christmas",
       "celebration",
       "claus",
       "fairy",
-      "fantasy",
       "father",
       "holiday",
       "merry",
@@ -5188,27 +5068,24 @@
     "group": "People"
   },
   {
-    "id": 386,
     "slug": "mrs_claus",
-    "shortcodes": [
-      "mrs_claus"
+    "unicode": [
+      "U+1F936"
     ],
-    "unicode": "U+1F936",
     "htmlEntity": [
       "&#129334;",
       "&#x1F936;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤶",
     "name": "Mrs. Claus",
     "tags": [
+      "fantasy",
       "christmas",
       "mrs",
       "celebration",
       "claus",
       "fairy",
-      "fantasy",
       "holiday",
       "merry",
       "mother",
@@ -5228,27 +5105,26 @@
     "group": "People"
   },
   {
-    "id": 387,
     "slug": "mx_claus",
-    "shortcodes": [
-      "mx_claus"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F384"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F384",
     "htmlEntity": [
       "&#129489;&#8205;&#127876;",
       "&#x1F9D1;&#x200D;&#x1F384;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🎄",
     "name": "Mx Claus",
     "tags": [
+      "fantasy",
       "christmas",
       "mx",
       "celebration",
       "claus",
       "fairy",
-      "fantasy",
       "holiday",
       "merry",
       "santa",
@@ -5267,21 +5143,19 @@
     "group": "People"
   },
   {
-    "id": 388,
     "slug": "superhero",
-    "shortcodes": [
-      "superhero"
+    "unicode": [
+      "U+1F9B8"
     ],
-    "unicode": "U+1F9B8",
     "htmlEntity": [
       "&#129464;",
       "&#x1F9B8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦸",
     "name": "superhero",
     "tags": [
+      "fantasy",
       "good",
       "hero",
       "superpower",
@@ -5298,22 +5172,22 @@
     "group": "People"
   },
   {
-    "id": 389,
     "slug": "superhero_man",
-    "shortcodes": [
-      "superhero_man",
-      "man_superhero"
+    "unicode": [
+      "U+1F9B8",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9B8 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129464;&#8205;&#9794;&#65039;",
       "&#x1F9B8;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦸‍♂️",
     "name": "man superhero",
     "tags": [
+      "fantasy",
       "good",
       "hero",
       "man",
@@ -5333,22 +5207,22 @@
     "group": "People"
   },
   {
-    "id": 390,
     "slug": "superhero_woman",
-    "shortcodes": [
-      "superhero_woman",
-      "woman_superhero"
+    "unicode": [
+      "U+1F9B8",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9B8 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129464;&#8205;&#9792;&#65039;",
       "&#x1F9B8;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦸‍♀️",
     "name": "woman superhero",
     "tags": [
+      "fantasy",
       "good",
       "hero",
       "heroine",
@@ -5369,21 +5243,19 @@
     "group": "People"
   },
   {
-    "id": 391,
     "slug": "supervillain",
-    "shortcodes": [
-      "supervillain"
+    "unicode": [
+      "U+1F9B9"
     ],
-    "unicode": "U+1F9B9",
     "htmlEntity": [
       "&#129465;",
       "&#x1F9B9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦹",
     "name": "supervillain",
     "tags": [
+      "fantasy",
       "bad",
       "criminal",
       "evil",
@@ -5402,22 +5274,22 @@
     "group": "People"
   },
   {
-    "id": 392,
     "slug": "supervillain_man",
-    "shortcodes": [
-      "supervillain_man",
-      "man_supervillain"
+    "unicode": [
+      "U+1F9B9",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9B9 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129465;&#8205;&#9794;&#65039;",
       "&#x1F9B9;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦹‍♂️",
     "name": "man supervillain",
     "tags": [
+      "fantasy",
       "bad",
       "criminal",
       "evil",
@@ -5439,22 +5311,22 @@
     "group": "People"
   },
   {
-    "id": 393,
     "slug": "supervillain_woman",
-    "shortcodes": [
-      "supervillain_woman",
-      "woman_supervillain"
+    "unicode": [
+      "U+1F9B9",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9B9 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129465;&#8205;&#9792;&#65039;",
       "&#x1F9B9;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦹‍♀️",
     "name": "woman supervillain",
     "tags": [
+      "fantasy",
       "bad",
       "criminal",
       "evil",
@@ -5476,17 +5348,14 @@
     "group": "People"
   },
   {
-    "id": 394,
     "slug": "mage",
-    "shortcodes": [
-      "mage"
+    "unicode": [
+      "U+1F9D9"
     ],
-    "unicode": "U+1F9D9",
     "htmlEntity": [
       "&#129497;",
       "&#x1F9D9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧙",
     "name": "mage",
@@ -5514,18 +5383,17 @@
     "group": "People"
   },
   {
-    "id": 395,
     "slug": "mage_man",
-    "shortcodes": [
-      "mage_man",
-      "man_mage"
+    "unicode": [
+      "U+1F9D9",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D9 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129497;&#8205;&#9794;&#65039;",
       "&#x1F9D9;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": ":{>",
     "emoticon": ":{>",
     "emoji": "🧙‍♂️",
     "name": "man mage",
@@ -5556,18 +5424,17 @@
     "group": "People"
   },
   {
-    "id": 396,
     "slug": "mage_woman",
-    "shortcodes": [
-      "mage_woman",
-      "woman_mage"
+    "unicode": [
+      "U+1F9D9",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D9 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129497;&#8205;&#9792;&#65039;",
       "&#x1F9D9;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧙‍♀️",
     "name": "woman mage",
@@ -5598,23 +5465,20 @@
     "group": "People"
   },
   {
-    "id": 397,
     "slug": "fairy",
-    "shortcodes": [
-      "fairy"
+    "unicode": [
+      "U+1F9DA"
     ],
-    "unicode": "U+1F9DA",
     "htmlEntity": [
       "&#129498;",
       "&#x1F9DA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧚",
     "name": "fairy",
     "tags": [
-      "fairytale",
       "fantasy",
+      "fairytale",
       "myth",
       "person",
       "pixie",
@@ -5633,27 +5497,26 @@
     "group": "People"
   },
   {
-    "id": 398,
     "slug": "fairy_man",
-    "shortcodes": [
-      "fairy_man",
-      "man_fairy"
+    "unicode": [
+      "U+1F9DA",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DA U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129498;&#8205;&#9794;&#65039;",
       "&#x1F9DA;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧚‍♂️",
     "name": "man fairy",
     "tags": [
+      "fantasy",
       "oberon",
       "puck",
       "fairy",
       "fairytale",
-      "fantasy",
       "man",
       "myth",
       "person",
@@ -5674,26 +5537,25 @@
     "group": "People"
   },
   {
-    "id": 399,
     "slug": "fairy_woman",
-    "shortcodes": [
-      "fairy_woman",
-      "woman_fairy"
+    "unicode": [
+      "U+1F9DA",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DA U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129498;&#8205;&#9792;&#65039;",
       "&#x1F9DA;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧚‍♀️",
     "name": "woman fairy",
     "tags": [
+      "fantasy",
       "titania",
       "fairy",
       "fairytale",
-      "fantasy",
       "myth",
       "person",
       "pixie",
@@ -5714,21 +5576,19 @@
     "group": "People"
   },
   {
-    "id": 400,
     "slug": "vampire",
-    "shortcodes": [
-      "vampire"
+    "unicode": [
+      "U+1F9DB"
     ],
-    "unicode": "U+1F9DB",
     "htmlEntity": [
       "&#129499;",
       "&#x1F9DB;"
     ],
-    "ascii": ":E",
     "emoticon": ":E",
     "emoji": "🧛",
     "name": "vampire",
     "tags": [
+      "fantasy",
       "dracula",
       "blood",
       "fangs",
@@ -5750,22 +5610,22 @@
     "group": "People"
   },
   {
-    "id": 401,
     "slug": "vampire_man",
-    "shortcodes": [
-      "vampire_man",
-      "man_vampire"
+    "unicode": [
+      "U+1F9DB",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DB U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129499;&#8205;&#9794;&#65039;",
       "&#x1F9DB;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧛‍♂️",
     "name": "man vampire",
     "tags": [
+      "fantasy",
       "blood",
       "fangs",
       "halloween",
@@ -5789,22 +5649,22 @@
     "group": "People"
   },
   {
-    "id": 402,
     "slug": "vampire_woman",
-    "shortcodes": [
-      "vampire_woman",
-      "woman_vampire"
+    "unicode": [
+      "U+1F9DB",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DB U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129499;&#8205;&#9792;&#65039;",
       "&#x1F9DB;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧛‍♀️",
     "name": "woman vampire",
     "tags": [
+      "fantasy",
       "blood",
       "fangs",
       "halloween",
@@ -5828,21 +5688,19 @@
     "group": "People"
   },
   {
-    "id": 403,
     "slug": "merperson",
-    "shortcodes": [
-      "merperson"
+    "unicode": [
+      "U+1F9DC"
     ],
-    "unicode": "U+1F9DC",
     "htmlEntity": [
       "&#129500;",
       "&#x1F9DC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧜",
     "name": "merperson",
     "tags": [
+      "fantasy",
       "creature",
       "fairytale",
       "folklore",
@@ -5863,21 +5721,22 @@
     "group": "People"
   },
   {
-    "id": 404,
     "slug": "merman",
-    "shortcodes": [
-      "merman"
+    "unicode": [
+      "U+1F9DC",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DC U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129500;&#8205;&#9794;&#65039;",
       "&#x1F9DC;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧜‍♂️",
     "name": "merman",
     "tags": [
+      "fantasy",
       "neptune",
       "poseidon",
       "triton",
@@ -5901,21 +5760,22 @@
     "group": "People"
   },
   {
-    "id": 405,
     "slug": "mermaid",
-    "shortcodes": [
-      "mermaid"
+    "unicode": [
+      "U+1F9DC",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DC U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129500;&#8205;&#9792;&#65039;",
       "&#x1F9DC;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧜‍♀️",
     "name": "mermaid",
     "tags": [
+      "fantasy",
       "creature",
       "fairytale",
       "folklore",
@@ -5937,24 +5797,21 @@
     "group": "People"
   },
   {
-    "id": 406,
     "slug": "elf",
-    "shortcodes": [
-      "elf"
+    "unicode": [
+      "U+1F9DD"
     ],
-    "unicode": "U+1F9DD",
     "htmlEntity": [
       "&#129501;",
       "&#x1F9DD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧝",
     "name": "elf",
     "tags": [
+      "fantasy",
       "elves",
       "enchantment",
-      "fantasy",
       "folklore",
       "magic",
       "magical",
@@ -5972,26 +5829,25 @@
     "group": "People"
   },
   {
-    "id": 407,
     "slug": "elf_man",
-    "shortcodes": [
-      "elf_man",
-      "man_elf"
+    "unicode": [
+      "U+1F9DD",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DD U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129501;&#8205;&#9794;&#65039;",
       "&#x1F9DD;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧝‍♂️",
     "name": "man elf",
     "tags": [
+      "fantasy",
       "elf",
       "elves",
       "enchantment",
-      "fantasy",
       "folklore",
       "magic",
       "magical",
@@ -6011,26 +5867,25 @@
     "group": "People"
   },
   {
-    "id": 408,
     "slug": "elf_woman",
-    "shortcodes": [
-      "elf_woman",
-      "woman_elf"
+    "unicode": [
+      "U+1F9DD",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DD U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129501;&#8205;&#9792;&#65039;",
       "&#x1F9DD;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧝‍♀️",
     "name": "woman elf",
     "tags": [
+      "fantasy",
       "elf",
       "elves",
       "enchantment",
-      "fantasy",
       "folklore",
       "magic",
       "magical",
@@ -6050,23 +5905,20 @@
     "group": "People"
   },
   {
-    "id": 409,
     "slug": "genie",
-    "shortcodes": [
-      "genie"
+    "unicode": [
+      "U+1F9DE"
     ],
-    "unicode": "U+1F9DE",
     "htmlEntity": [
       "&#129502;",
       "&#x1F9DE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧞",
     "name": "genie",
     "tags": [
-      "djinn",
       "fantasy",
+      "djinn",
       "jinn",
       "lamp",
       "myth",
@@ -6078,24 +5930,23 @@
     "group": "People"
   },
   {
-    "id": 410,
     "slug": "genie_man",
-    "shortcodes": [
-      "genie_man",
-      "man_genie"
+    "unicode": [
+      "U+1F9DE",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DE U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129502;&#8205;&#9794;&#65039;",
       "&#x1F9DE;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧞‍♂️",
     "name": "man genie",
     "tags": [
-      "djinn",
       "fantasy",
+      "djinn",
       "genie",
       "jinn",
       "lamp",
@@ -6110,24 +5961,23 @@
     "group": "People"
   },
   {
-    "id": 411,
     "slug": "genie_woman",
-    "shortcodes": [
-      "genie_woman",
-      "woman_genie"
+    "unicode": [
+      "U+1F9DE",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DE U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129502;&#8205;&#9792;&#65039;",
       "&#x1F9DE;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧞‍♀️",
     "name": "woman genie",
     "tags": [
-      "djinn",
       "fantasy",
+      "djinn",
       "genie",
       "jinn",
       "lamp",
@@ -6142,21 +5992,19 @@
     "group": "People"
   },
   {
-    "id": 412,
     "slug": "zombie",
-    "shortcodes": [
-      "zombie"
+    "unicode": [
+      "U+1F9DF"
     ],
-    "unicode": "U+1F9DF",
     "htmlEntity": [
       "&#129503;",
       "&#x1F9DF;"
     ],
-    "ascii": "8#",
     "emoticon": "8#",
     "emoji": "🧟",
     "name": "zombie",
     "tags": [
+      "fantasy",
       "apocalypse",
       "dead",
       "halloween",
@@ -6170,22 +6018,22 @@
     "group": "People"
   },
   {
-    "id": 413,
     "slug": "zombie_man",
-    "shortcodes": [
-      "zombie_man",
-      "man_zombie"
+    "unicode": [
+      "U+1F9DF",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DF U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129503;&#8205;&#9794;&#65039;",
       "&#x1F9DF;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧟‍♂️",
     "name": "man zombie",
     "tags": [
+      "fantasy",
       "apocalypse",
       "dead",
       "halloween",
@@ -6202,22 +6050,22 @@
     "group": "People"
   },
   {
-    "id": 414,
     "slug": "zombie_woman",
-    "shortcodes": [
-      "zombie_woman",
-      "woman_zombie"
+    "unicode": [
+      "U+1F9DF",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9DF U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129503;&#8205;&#9792;&#65039;",
       "&#x1F9DF;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧟‍♀️",
     "name": "woman zombie",
     "tags": [
+      "fantasy",
       "apocalypse",
       "dead",
       "halloween",
@@ -6234,23 +6082,20 @@
     "group": "People"
   },
   {
-    "id": 415,
     "slug": "troll",
-    "shortcodes": [
-      "troll"
+    "unicode": [
+      "U+1F9CC"
     ],
-    "unicode": "U+1F9CC",
     "htmlEntity": [
       "&#129484;",
       "&#x1F9CC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧌",
     "name": "troll",
     "tags": [
-      "fairy",
       "fantasy",
+      "fairy",
       "monster",
       "tale",
       "trolling",
@@ -6260,21 +6105,19 @@
     "group": "People"
   },
   {
-    "id": 416,
     "slug": "hairy_creature",
-    "shortcodes": [
-      "hairy_creature"
+    "unicode": [
+      "U+1FAC8"
     ],
-    "unicode": "U+1FAC8",
     "htmlEntity": [
       "&#129736;",
       "&#x1FAC8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫈",
     "name": "hairy creature",
     "tags": [
+      "fantasy",
       "bigfoot",
       "cryptid",
       "forest",
@@ -6289,22 +6132,19 @@
     "group": "People"
   },
   {
-    "id": 417,
     "slug": "massage",
-    "shortcodes": [
-      "massage",
-      "person_getting_massage"
+    "unicode": [
+      "U+1F486"
     ],
-    "unicode": "U+1F486",
     "htmlEntity": [
       "&#128134;",
       "&#x1F486;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💆",
     "name": "person getting massage",
     "tags": [
+      "activities",
       "face",
       "getting",
       "headache",
@@ -6331,22 +6171,22 @@
     "group": "People"
   },
   {
-    "id": 418,
     "slug": "massage_man",
-    "shortcodes": [
-      "massage_man",
-      "man_getting_massage"
+    "unicode": [
+      "U+1F486",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F486 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128134;&#8205;&#9794;&#65039;",
       "&#x1F486;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💆‍♂️",
     "name": "man getting massage",
     "tags": [
+      "activities",
       "face",
       "getting",
       "headache",
@@ -6374,22 +6214,22 @@
     "group": "People"
   },
   {
-    "id": 419,
     "slug": "massage_woman",
-    "shortcodes": [
-      "massage_woman",
-      "woman_getting_massage"
+    "unicode": [
+      "U+1F486",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F486 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128134;&#8205;&#9792;&#65039;",
       "&#x1F486;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💆‍♀️",
     "name": "woman getting massage",
     "tags": [
+      "activities",
       "face",
       "getting",
       "headache",
@@ -6417,22 +6257,19 @@
     "group": "People"
   },
   {
-    "id": 420,
     "slug": "haircut",
-    "shortcodes": [
-      "haircut",
-      "person_getting_haircut"
+    "unicode": [
+      "U+1F487"
     ],
-    "unicode": "U+1F487",
     "htmlEntity": [
       "&#128135;",
       "&#x1F487;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💇",
     "name": "person getting haircut",
     "tags": [
+      "activities",
       "barber",
       "beauty",
       "chop",
@@ -6458,22 +6295,22 @@
     "group": "People"
   },
   {
-    "id": 421,
     "slug": "haircut_man",
-    "shortcodes": [
-      "haircut_man",
-      "man_getting_haircut"
+    "unicode": [
+      "U+1F487",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F487 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128135;&#8205;&#9794;&#65039;",
       "&#x1F487;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💇‍♂️",
     "name": "man getting haircut",
     "tags": [
+      "activities",
       "barber",
       "beauty",
       "chop",
@@ -6501,22 +6338,22 @@
     "group": "People"
   },
   {
-    "id": 422,
     "slug": "haircut_woman",
-    "shortcodes": [
-      "haircut_woman",
-      "woman_getting_haircut"
+    "unicode": [
+      "U+1F487",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F487 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128135;&#8205;&#9792;&#65039;",
       "&#x1F487;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💇‍♀️",
     "name": "woman getting haircut",
     "tags": [
+      "activities",
       "barber",
       "beauty",
       "chop",
@@ -6544,22 +6381,19 @@
     "group": "People"
   },
   {
-    "id": 423,
     "slug": "walking",
-    "shortcodes": [
-      "walking",
-      "person_walking"
+    "unicode": [
+      "U+1F6B6"
     ],
-    "unicode": "U+1F6B6",
     "htmlEntity": [
       "&#128694;",
       "&#x1F6B6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶",
     "name": "person walking",
     "tags": [
+      "activities",
       "amble",
       "gait",
       "hike",
@@ -6584,22 +6418,22 @@
     "group": "People"
   },
   {
-    "id": 424,
     "slug": "walking_man",
-    "shortcodes": [
-      "walking_man",
-      "man_walking"
+    "unicode": [
+      "U+1F6B6",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B6 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128694;&#8205;&#9794;&#65039;",
       "&#x1F6B6;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶‍♂️",
     "name": "man walking",
     "tags": [
+      "activities",
       "amble",
       "gait",
       "hike",
@@ -6624,22 +6458,22 @@
     "group": "People"
   },
   {
-    "id": 425,
     "slug": "walking_woman",
-    "shortcodes": [
-      "walking_woman",
-      "woman_walking"
+    "unicode": [
+      "U+1F6B6",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B6 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128694;&#8205;&#9792;&#65039;",
       "&#x1F6B6;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶‍♀️",
     "name": "woman walking",
     "tags": [
+      "activities",
       "amble",
       "gait",
       "hike",
@@ -6665,22 +6499,22 @@
     "group": "People"
   },
   {
-    "id": 426,
     "slug": "person_walking_right",
-    "shortcodes": [
-      "person_walking_right",
-      "person_walking_facing_right"
+    "unicode": [
+      "U+1F6B6",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B6 U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128694;&#8205;&#10145;&#65039;",
       "&#x1F6B6;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶‍➡️",
     "name": "person walking: facing right",
     "tags": [
+      "activities",
       "amble",
       "facing",
       "gait",
@@ -6708,22 +6542,25 @@
     "group": "People"
   },
   {
-    "id": 427,
     "slug": "woman_walking_right",
-    "shortcodes": [
-      "woman_walking_right",
-      "woman_walking_facing_right"
+    "unicode": [
+      "U+1F6B6",
+      "U+200D",
+      "U+2640",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B6 U+200D U+2640 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128694;&#8205;&#9792;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F6B6;&#x200D;&#x2640;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶‍♀️‍➡️",
     "name": "woman walking: facing right",
     "tags": [
+      "activities",
       "amble",
       "facing",
       "gait",
@@ -6751,22 +6588,25 @@
     "group": "People"
   },
   {
-    "id": 428,
     "slug": "man_walking_right",
-    "shortcodes": [
-      "man_walking_right",
-      "man_walking_facing_right"
+    "unicode": [
+      "U+1F6B6",
+      "U+200D",
+      "U+2642",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B6 U+200D U+2642 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128694;&#8205;&#9794;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F6B6;&#x200D;&#x2642;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚶‍♂️‍➡️",
     "name": "man walking: facing right",
     "tags": [
+      "activities",
       "amble",
       "facing",
       "gait",
@@ -6793,23 +6633,19 @@
     "group": "People"
   },
   {
-    "id": 429,
     "slug": "standing_person",
-    "shortcodes": [
-      "standing_person",
-      "person_standing",
-      "standing"
+    "unicode": [
+      "U+1F9CD"
     ],
-    "unicode": "U+1F9CD",
     "htmlEntity": [
       "&#129485;",
       "&#x1F9CD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧍",
     "name": "person standing",
     "tags": [
+      "activities",
       "person",
       "stand",
       "standing",
@@ -6827,22 +6663,22 @@
     "group": "People"
   },
   {
-    "id": 430,
     "slug": "standing_man",
-    "shortcodes": [
-      "standing_man",
-      "man_standing"
+    "unicode": [
+      "U+1F9CD",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CD U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129485;&#8205;&#9794;&#65039;",
       "&#x1F9CD;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧍‍♂️",
     "name": "man standing",
     "tags": [
+      "activities",
       "man",
       "stand",
       "standing",
@@ -6860,22 +6696,22 @@
     "group": "People"
   },
   {
-    "id": 431,
     "slug": "standing_woman",
-    "shortcodes": [
-      "standing_woman",
-      "woman_standing"
+    "unicode": [
+      "U+1F9CD",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CD U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129485;&#8205;&#9792;&#65039;",
       "&#x1F9CD;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧍‍♀️",
     "name": "woman standing",
     "tags": [
+      "activities",
       "stand",
       "standing",
       "woman",
@@ -6893,23 +6729,19 @@
     "group": "People"
   },
   {
-    "id": 432,
     "slug": "kneeling_person",
-    "shortcodes": [
-      "kneeling_person",
-      "kneeling",
-      "person_kneeling"
+    "unicode": [
+      "U+1F9CE"
     ],
-    "unicode": "U+1F9CE",
     "htmlEntity": [
       "&#129486;",
       "&#x1F9CE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎",
     "name": "person kneeling",
     "tags": [
+      "activities",
       "kneel",
       "kneeling",
       "knees",
@@ -6928,22 +6760,22 @@
     "group": "People"
   },
   {
-    "id": 433,
     "slug": "kneeling_man",
-    "shortcodes": [
-      "kneeling_man",
-      "man_kneeling"
+    "unicode": [
+      "U+1F9CE",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CE U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129486;&#8205;&#9794;&#65039;",
       "&#x1F9CE;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎‍♂️",
     "name": "man kneeling",
     "tags": [
+      "activities",
       "kneel",
       "kneeling",
       "knees",
@@ -6962,22 +6794,22 @@
     "group": "People"
   },
   {
-    "id": 434,
     "slug": "kneeling_woman",
-    "shortcodes": [
-      "kneeling_woman",
-      "woman_kneeling"
+    "unicode": [
+      "U+1F9CE",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CE U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129486;&#8205;&#9792;&#65039;",
       "&#x1F9CE;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎‍♀️",
     "name": "woman kneeling",
     "tags": [
+      "activities",
       "kneel",
       "kneeling",
       "knees",
@@ -6996,22 +6828,22 @@
     "group": "People"
   },
   {
-    "id": 435,
     "slug": "person_kneeling_right",
-    "shortcodes": [
-      "person_kneeling_right",
-      "person_kneeling_facing_right"
+    "unicode": [
+      "U+1F9CE",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CE U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129486;&#8205;&#10145;&#65039;",
       "&#x1F9CE;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎‍➡️",
     "name": "person kneeling: facing right",
     "tags": [
+      "activities",
       "facing",
       "kneel",
       "kneeling",
@@ -7032,22 +6864,25 @@
     "group": "People"
   },
   {
-    "id": 436,
     "slug": "woman_kneeling_right",
-    "shortcodes": [
-      "woman_kneeling_right",
-      "woman_kneeling_facing_right"
+    "unicode": [
+      "U+1F9CE",
+      "U+200D",
+      "U+2640",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CE U+200D U+2640 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129486;&#8205;&#9792;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F9CE;&#x200D;&#x2640;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎‍♀️‍➡️",
     "name": "woman kneeling: facing right",
     "tags": [
+      "activities",
       "facing",
       "kneel",
       "kneeling",
@@ -7068,22 +6903,25 @@
     "group": "People"
   },
   {
-    "id": 437,
     "slug": "man_kneeling_right",
-    "shortcodes": [
-      "man_kneeling_right",
-      "man_kneeling_facing_right"
+    "unicode": [
+      "U+1F9CE",
+      "U+200D",
+      "U+2642",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9CE U+200D U+2642 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129486;&#8205;&#9794;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F9CE;&#x200D;&#x2642;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧎‍♂️‍➡️",
     "name": "man kneeling: facing right",
     "tags": [
+      "activities",
       "facing",
       "kneel",
       "kneeling",
@@ -7104,22 +6942,21 @@
     "group": "People"
   },
   {
-    "id": 438,
     "slug": "person_with_probing_cane",
-    "shortcodes": [
-      "person_with_probing_cane",
-      "person_with_white_cane"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9AF"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9AF",
     "htmlEntity": [
       "&#129489;&#8205;&#129455;",
       "&#x1F9D1;&#x200D;&#x1F9AF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦯",
     "name": "person with white cane",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7140,22 +6977,24 @@
     "group": "People"
   },
   {
-    "id": 439,
     "slug": "person_with_white_cane_right",
-    "shortcodes": [
-      "person_with_white_cane_right",
-      "person_with_white_cane_facing_right"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9AF",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9AF U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#129455;&#8205;&#10145;&#65039;",
       "&#x1F9D1;&#x200D;&#x1F9AF;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦯‍➡️",
     "name": "person with white cane: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7178,22 +7017,21 @@
     "group": "People"
   },
   {
-    "id": 440,
     "slug": "man_with_probing_cane",
-    "shortcodes": [
-      "man_with_probing_cane",
-      "man_with_white_cane"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9AF"
     ],
-    "unicode": "U+1F468 U+200D U+1F9AF",
     "htmlEntity": [
       "&#128104;&#8205;&#129455;",
       "&#x1F468;&#x200D;&#x1F9AF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦯",
     "name": "man with white cane",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7214,22 +7052,24 @@
     "group": "People"
   },
   {
-    "id": 441,
     "slug": "man_with_white_cane_right",
-    "shortcodes": [
-      "man_with_white_cane_right",
-      "man_with_white_cane_facing_right"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9AF",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+1F9AF U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#129455;&#8205;&#10145;&#65039;",
       "&#x1F468;&#x200D;&#x1F9AF;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦯‍➡️",
     "name": "man with white cane: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7252,22 +7092,21 @@
     "group": "People"
   },
   {
-    "id": 442,
     "slug": "woman_with_probing_cane",
-    "shortcodes": [
-      "woman_with_probing_cane",
-      "woman_with_white_cane"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9AF"
     ],
-    "unicode": "U+1F469 U+200D U+1F9AF",
     "htmlEntity": [
       "&#128105;&#8205;&#129455;",
       "&#x1F469;&#x200D;&#x1F9AF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦯",
     "name": "woman with white cane",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7288,22 +7127,24 @@
     "group": "People"
   },
   {
-    "id": 443,
     "slug": "woman_with_white_cane_right",
-    "shortcodes": [
-      "woman_with_white_cane_right",
-      "woman_with_white_cane_facing_right"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9AF",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+1F9AF U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#129455;&#8205;&#10145;&#65039;",
       "&#x1F469;&#x200D;&#x1F9AF;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦯‍➡️",
     "name": "woman with white cane: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "blind",
       "cane",
@@ -7326,21 +7167,21 @@
     "group": "People"
   },
   {
-    "id": 444,
     "slug": "person_in_motorized_wheelchair",
-    "shortcodes": [
-      "person_in_motorized_wheelchair"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9BC"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9BC",
     "htmlEntity": [
       "&#129489;&#8205;&#129468;",
       "&#x1F9D1;&#x200D;&#x1F9BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦼",
     "name": "person in motorized wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "motorized",
       "person",
@@ -7358,22 +7199,24 @@
     "group": "People"
   },
   {
-    "id": 445,
     "slug": "person_in_motorized_wheelchair_right",
-    "shortcodes": [
-      "person_in_motorized_wheelchair_right",
-      "person_in_motorized_wheelchair_facing_right"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9BC",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9BC U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#129468;&#8205;&#10145;&#65039;",
       "&#x1F9D1;&#x200D;&#x1F9BC;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦼‍➡️",
     "name": "person in motorized wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "motorized",
@@ -7394,21 +7237,21 @@
     "group": "People"
   },
   {
-    "id": 446,
     "slug": "man_in_motorized_wheelchair",
-    "shortcodes": [
-      "man_in_motorized_wheelchair"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9BC"
     ],
-    "unicode": "U+1F468 U+200D U+1F9BC",
     "htmlEntity": [
       "&#128104;&#8205;&#129468;",
       "&#x1F468;&#x200D;&#x1F9BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦼",
     "name": "man in motorized wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "man",
       "motorized",
@@ -7426,22 +7269,24 @@
     "group": "People"
   },
   {
-    "id": 447,
     "slug": "man_in_motorized_wheelchair_right",
-    "shortcodes": [
-      "man_in_motorized_wheelchair_right",
-      "man_in_motorized_wheelchair_facing_right"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9BC",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+1F9BC U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#129468;&#8205;&#10145;&#65039;",
       "&#x1F468;&#x200D;&#x1F9BC;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦼‍➡️",
     "name": "man in motorized wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "man",
@@ -7462,21 +7307,21 @@
     "group": "People"
   },
   {
-    "id": 448,
     "slug": "woman_in_motorized_wheelchair",
-    "shortcodes": [
-      "woman_in_motorized_wheelchair"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9BC"
     ],
-    "unicode": "U+1F469 U+200D U+1F9BC",
     "htmlEntity": [
       "&#128105;&#8205;&#129468;",
       "&#x1F469;&#x200D;&#x1F9BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦼",
     "name": "woman in motorized wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "motorized",
       "wheelchair",
@@ -7494,22 +7339,24 @@
     "group": "People"
   },
   {
-    "id": 449,
     "slug": "woman_in_motorized_wheelchair_right",
-    "shortcodes": [
-      "woman_in_motorized_wheelchair_right",
-      "woman_in_motorized_wheelchair_facing_right"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9BC",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+1F9BC U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#129468;&#8205;&#10145;&#65039;",
       "&#x1F469;&#x200D;&#x1F9BC;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦼‍➡️",
     "name": "woman in motorized wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "motorized",
@@ -7530,21 +7377,21 @@
     "group": "People"
   },
   {
-    "id": 450,
     "slug": "person_in_manual_wheelchair",
-    "shortcodes": [
-      "person_in_manual_wheelchair"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9BD"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9BD",
     "htmlEntity": [
       "&#129489;&#8205;&#129469;",
       "&#x1F9D1;&#x200D;&#x1F9BD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦽",
     "name": "person in manual wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "manual",
       "person",
@@ -7562,22 +7409,24 @@
     "group": "People"
   },
   {
-    "id": 451,
     "slug": "person_in_manual_wheelchair_right",
-    "shortcodes": [
-      "person_in_manual_wheelchair_right",
-      "person_in_manual_wheelchair_facing_right"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9BD",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9BD U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#129489;&#8205;&#129469;&#8205;&#10145;&#65039;",
       "&#x1F9D1;&#x200D;&#x1F9BD;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🦽‍➡️",
     "name": "person in manual wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "manual",
@@ -7598,21 +7447,21 @@
     "group": "People"
   },
   {
-    "id": 452,
     "slug": "man_in_manual_wheelchair",
-    "shortcodes": [
-      "man_in_manual_wheelchair"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9BD"
     ],
-    "unicode": "U+1F468 U+200D U+1F9BD",
     "htmlEntity": [
       "&#128104;&#8205;&#129469;",
       "&#x1F468;&#x200D;&#x1F9BD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦽",
     "name": "man in manual wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "man",
       "manual",
@@ -7630,22 +7479,24 @@
     "group": "People"
   },
   {
-    "id": 453,
     "slug": "man_in_manual_wheelchair_right",
-    "shortcodes": [
-      "man_in_manual_wheelchair_right",
-      "man_in_manual_wheelchair_facing_right"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F9BD",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F468 U+200D U+1F9BD U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128104;&#8205;&#129469;&#8205;&#10145;&#65039;",
       "&#x1F468;&#x200D;&#x1F9BD;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍🦽‍➡️",
     "name": "man in manual wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "man",
@@ -7666,21 +7517,21 @@
     "group": "People"
   },
   {
-    "id": 454,
     "slug": "woman_in_manual_wheelchair",
-    "shortcodes": [
-      "woman_in_manual_wheelchair"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9BD"
     ],
-    "unicode": "U+1F469 U+200D U+1F9BD",
     "htmlEntity": [
       "&#128105;&#8205;&#129469;",
       "&#x1F469;&#x200D;&#x1F9BD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦽",
     "name": "woman in manual wheelchair",
     "tags": [
+      "activities",
       "accessibility",
       "manual",
       "wheelchair",
@@ -7698,22 +7549,24 @@
     "group": "People"
   },
   {
-    "id": 455,
     "slug": "woman_in_manual_wheelchair_right",
-    "shortcodes": [
-      "woman_in_manual_wheelchair_right",
-      "woman_in_manual_wheelchair_facing_right"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F9BD",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F469 U+200D U+1F9BD U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#128105;&#8205;&#129469;&#8205;&#10145;&#65039;",
       "&#x1F469;&#x200D;&#x1F9BD;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍🦽‍➡️",
     "name": "woman in manual wheelchair: facing right",
     "tags": [
+      "activities",
       "accessibility",
       "facing",
       "manual",
@@ -7734,23 +7587,19 @@
     "group": "People"
   },
   {
-    "id": 456,
     "slug": "runner",
-    "shortcodes": [
-      "runner",
-      "running",
-      "person_running"
+    "unicode": [
+      "U+1F3C3"
     ],
-    "unicode": "U+1F3C3",
     "htmlEntity": [
       "&#127939;",
       "&#x1F3C3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃",
     "name": "person running",
     "tags": [
+      "activities",
       "fast",
       "hurry",
       "marathon",
@@ -7777,22 +7626,22 @@
     "group": "People"
   },
   {
-    "id": 457,
     "slug": "running_man",
-    "shortcodes": [
-      "running_man",
-      "man_running"
+    "unicode": [
+      "U+1F3C3",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C3 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#127939;&#8205;&#9794;&#65039;",
       "&#x1F3C3;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃‍♂️",
     "name": "man running",
     "tags": [
+      "activities",
       "fast",
       "hurry",
       "man",
@@ -7818,22 +7667,22 @@
     "group": "People"
   },
   {
-    "id": 458,
     "slug": "running_woman",
-    "shortcodes": [
-      "running_woman",
-      "woman_running"
+    "unicode": [
+      "U+1F3C3",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C3 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#127939;&#8205;&#9792;&#65039;",
       "&#x1F3C3;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃‍♀️",
     "name": "woman running",
     "tags": [
+      "activities",
       "fast",
       "hurry",
       "marathon",
@@ -7859,22 +7708,22 @@
     "group": "People"
   },
   {
-    "id": 459,
     "slug": "person_running_right",
-    "shortcodes": [
-      "person_running_right",
-      "person_running_facing_right"
+    "unicode": [
+      "U+1F3C3",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C3 U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#127939;&#8205;&#10145;&#65039;",
       "&#x1F3C3;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃‍➡️",
     "name": "person running: facing right",
     "tags": [
+      "activities",
       "facing",
       "fast",
       "hurry",
@@ -7902,22 +7751,25 @@
     "group": "People"
   },
   {
-    "id": 460,
     "slug": "woman_running_right",
-    "shortcodes": [
-      "woman_running_right",
-      "woman_running_facing_right"
+    "unicode": [
+      "U+1F3C3",
+      "U+200D",
+      "U+2640",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C3 U+200D U+2640 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#127939;&#8205;&#9792;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F3C3;&#x200D;&#x2640;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃‍♀️‍➡️",
     "name": "woman running: facing right",
     "tags": [
+      "activities",
       "facing",
       "fast",
       "hurry",
@@ -7945,22 +7797,25 @@
     "group": "People"
   },
   {
-    "id": 461,
     "slug": "man_running_right",
-    "shortcodes": [
-      "man_running_right",
-      "man_running_facing_right"
+    "unicode": [
+      "U+1F3C3",
+      "U+200D",
+      "U+2642",
+      "U+FE0F",
+      "U+200D",
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C3 U+200D U+2642 U+FE0F U+200D U+27A1 U+FE0F",
     "htmlEntity": [
       "&#127939;&#8205;&#9794;&#65039;&#8205;&#10145;&#65039;",
       "&#x1F3C3;&#x200D;&#x2642;&#xFE0F;&#x200D;&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏃‍♂️‍➡️",
     "name": "man running: facing right",
     "tags": [
+      "activities",
       "facing",
       "fast",
       "hurry",
@@ -7988,21 +7843,21 @@
     "group": "People"
   },
   {
-    "id": 462,
     "slug": "ballet_dancer",
-    "shortcodes": [
-      "ballet_dancer"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1FA70"
     ],
-    "unicode": "U+1F9D1 U+200D U+1FA70",
     "htmlEntity": [
       "&#129489;&#8205;&#129648;",
       "&#x1F9D1;&#x200D;&#x1FA70;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🩰",
     "name": "ballet dancer",
     "tags": [
+      "activities",
       "ballet",
       "dancer",
       "ballet dancer"
@@ -8018,22 +7873,19 @@
     "group": "People"
   },
   {
-    "id": 463,
     "slug": "dancer",
-    "shortcodes": [
-      "dancer",
-      "woman_dancing"
+    "unicode": [
+      "U+1F483"
     ],
-    "unicode": "U+1F483",
     "htmlEntity": [
       "&#128131;",
       "&#x1F483;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💃",
     "name": "woman dancing",
     "tags": [
+      "activities",
       "dance",
       "dancer",
       "dancing",
@@ -8059,21 +7911,19 @@
     "group": "People"
   },
   {
-    "id": 464,
     "slug": "man_dancing",
-    "shortcodes": [
-      "man_dancing"
+    "unicode": [
+      "U+1F57A"
     ],
-    "unicode": "U+1F57A",
     "htmlEntity": [
       "&#128378;",
       "&#x1F57A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕺",
     "name": "man dancing",
     "tags": [
+      "activities",
       "dance",
       "dancer",
       "dancing",
@@ -8099,24 +7949,20 @@
     "group": "People"
   },
   {
-    "id": 465,
     "slug": "business_suit_levitating",
-    "shortcodes": [
-      "business_suit_levitating",
-      "levitate",
-      "levitating",
-      "person_in_suit_levitating"
+    "unicode": [
+      "U+1F574",
+      "U+FE0F"
     ],
-    "unicode": "U+1F574 U+FE0F",
     "htmlEntity": [
       "&#128372;&#65039;",
       "&#x1F574;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕴️",
     "name": "person in suit levitating",
     "tags": [
+      "activities",
       "business",
       "levitating",
       "person",
@@ -8136,23 +7982,19 @@
     "group": "People"
   },
   {
-    "id": 466,
     "slug": "dancers",
-    "shortcodes": [
-      "dancers",
-      "people_with_bunny_ears_partying",
-      "people_with_bunny_ears"
+    "unicode": [
+      "U+1F46F"
     ],
-    "unicode": "U+1F46F",
     "htmlEntity": [
       "&#128111;",
       "&#x1F46F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👯",
     "name": "people with bunny ears",
     "tags": [
+      "activities",
       "bestie",
       "bff",
       "bunny",
@@ -8183,23 +8025,22 @@
     "group": "People"
   },
   {
-    "id": 467,
     "slug": "dancing_men",
-    "shortcodes": [
-      "dancing_men",
-      "men_with_bunny_ears_partying",
-      "men_with_bunny_ears"
+    "unicode": [
+      "U+1F46F",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F46F U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128111;&#8205;&#9794;&#65039;",
       "&#x1F46F;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👯‍♂️",
     "name": "men with bunny ears",
     "tags": [
+      "activities",
       "bestie",
       "bff",
       "bunny",
@@ -8231,23 +8072,22 @@
     "group": "People"
   },
   {
-    "id": 468,
     "slug": "dancing_women",
-    "shortcodes": [
-      "dancing_women",
-      "women_with_bunny_ears_partying",
-      "women_with_bunny_ears"
+    "unicode": [
+      "U+1F46F",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F46F U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128111;&#8205;&#9792;&#65039;",
       "&#x1F46F;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👯‍♀️",
     "name": "women with bunny ears",
     "tags": [
+      "activities",
       "bestie",
       "bff",
       "bunny",
@@ -8279,22 +8119,19 @@
     "group": "People"
   },
   {
-    "id": 469,
     "slug": "sauna_person",
-    "shortcodes": [
-      "sauna_person",
-      "person_in_steamy_room"
+    "unicode": [
+      "U+1F9D6"
     ],
-    "unicode": "U+1F9D6",
     "htmlEntity": [
       "&#129494;",
       "&#x1F9D6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧖",
     "name": "person in steamy room",
     "tags": [
+      "activities",
       "day",
       "luxurious",
       "pamper",
@@ -8320,22 +8157,22 @@
     "group": "People"
   },
   {
-    "id": 470,
     "slug": "sauna_man",
-    "shortcodes": [
-      "sauna_man",
-      "man_in_steamy_room"
+    "unicode": [
+      "U+1F9D6",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D6 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129494;&#8205;&#9794;&#65039;",
       "&#x1F9D6;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧖‍♂️",
     "name": "man in steamy room",
     "tags": [
+      "activities",
       "day",
       "luxurious",
       "man",
@@ -8361,22 +8198,22 @@
     "group": "People"
   },
   {
-    "id": 471,
     "slug": "sauna_woman",
-    "shortcodes": [
-      "sauna_woman",
-      "woman_in_steamy_room"
+    "unicode": [
+      "U+1F9D6",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D6 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129494;&#8205;&#9792;&#65039;",
       "&#x1F9D6;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧖‍♀️",
     "name": "woman in steamy room",
     "tags": [
+      "activities",
       "day",
       "luxurious",
       "pamper",
@@ -8402,22 +8239,19 @@
     "group": "People"
   },
   {
-    "id": 472,
     "slug": "climbing",
-    "shortcodes": [
-      "climbing",
-      "person_climbing"
+    "unicode": [
+      "U+1F9D7"
     ],
-    "unicode": "U+1F9D7",
     "htmlEntity": [
       "&#129495;",
       "&#x1F9D7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧗",
     "name": "person climbing",
     "tags": [
+      "activities",
       "climb",
       "climber",
       "climbing",
@@ -8439,22 +8273,22 @@
     "group": "People"
   },
   {
-    "id": 473,
     "slug": "climbing_man",
-    "shortcodes": [
-      "climbing_man",
-      "man_climbing"
+    "unicode": [
+      "U+1F9D7",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D7 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129495;&#8205;&#9794;&#65039;",
       "&#x1F9D7;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧗‍♂️",
     "name": "man climbing",
     "tags": [
+      "activities",
       "climb",
       "climber",
       "climbing",
@@ -8477,22 +8311,22 @@
     "group": "People"
   },
   {
-    "id": 474,
     "slug": "climbing_woman",
-    "shortcodes": [
-      "climbing_woman",
-      "woman_climbing"
+    "unicode": [
+      "U+1F9D7",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D7 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129495;&#8205;&#9792;&#65039;",
       "&#x1F9D7;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧗‍♀️",
     "name": "woman climbing",
     "tags": [
+      "activities",
       "climb",
       "climber",
       "climbing",
@@ -8515,23 +8349,19 @@
     "group": "People"
   },
   {
-    "id": 475,
     "slug": "person_fencing",
-    "shortcodes": [
-      "person_fencing",
-      "fencer",
-      "fencing"
+    "unicode": [
+      "U+1F93A"
     ],
-    "unicode": "U+1F93A",
     "htmlEntity": [
       "&#129338;",
       "&#x1F93A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤺",
     "name": "person fencing",
     "tags": [
+      "athletics",
       "fencer",
       "fencing",
       "person",
@@ -8542,21 +8372,19 @@
     "group": "People"
   },
   {
-    "id": 476,
     "slug": "horse_racing",
-    "shortcodes": [
-      "horse_racing"
+    "unicode": [
+      "U+1F3C7"
     ],
-    "unicode": "U+1F3C7",
     "htmlEntity": [
       "&#127943;",
       "&#x1F3C7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏇",
     "name": "horse racing",
     "tags": [
+      "athletics",
       "horse",
       "jockey",
       "racehorse",
@@ -8576,23 +8404,20 @@
     "group": "People"
   },
   {
-    "id": 477,
     "slug": "skier",
-    "shortcodes": [
-      "skier",
-      "person_skiing",
-      "skiing"
+    "unicode": [
+      "U+26F7",
+      "U+FE0F"
     ],
-    "unicode": "U+26F7 U+FE0F",
     "htmlEntity": [
       "&#9975;&#65039;",
       "&#x26F7;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛷️",
     "name": "skier",
     "tags": [
+      "athletics",
       "ski",
       "snow",
       "skier",
@@ -8603,23 +8428,19 @@
     "group": "People"
   },
   {
-    "id": 478,
     "slug": "snowboarder",
-    "shortcodes": [
-      "snowboarder",
-      "person_snowboarding",
-      "snowboarding"
+    "unicode": [
+      "U+1F3C2"
     ],
-    "unicode": "U+1F3C2",
     "htmlEntity": [
       "&#127938;",
       "&#x1F3C2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏂",
     "name": "snowboarder",
     "tags": [
+      "athletics",
       "ski",
       "snow",
       "snowboard",
@@ -8639,23 +8460,20 @@
     "group": "People"
   },
   {
-    "id": 479,
     "slug": "golfing",
-    "shortcodes": [
-      "golfing",
-      "golfer",
-      "person_golfing"
+    "unicode": [
+      "U+1F3CC",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CC U+FE0F",
     "htmlEntity": [
       "&#127948;&#65039;",
       "&#x1F3CC;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏌️",
     "name": "person golfing",
     "tags": [
+      "athletics",
       "ball",
       "birdie",
       "caddy",
@@ -8682,22 +8500,23 @@
     "group": "People"
   },
   {
-    "id": 480,
     "slug": "golfing_man",
-    "shortcodes": [
-      "golfing_man",
-      "man_golfing"
+    "unicode": [
+      "U+1F3CC",
+      "U+FE0F",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CC U+FE0F U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#127948;&#65039;&#8205;&#9794;&#65039;",
       "&#x1F3CC;&#xFE0F;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏌️‍♂️",
     "name": "man golfing",
     "tags": [
+      "athletics",
       "ball",
       "birdie",
       "caddy",
@@ -8724,22 +8543,23 @@
     "group": "People"
   },
   {
-    "id": 481,
     "slug": "golfing_woman",
-    "shortcodes": [
-      "golfing_woman",
-      "woman_golfing"
+    "unicode": [
+      "U+1F3CC",
+      "U+FE0F",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CC U+FE0F U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#127948;&#65039;&#8205;&#9792;&#65039;",
       "&#x1F3CC;&#xFE0F;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏌️‍♀️",
     "name": "woman golfing",
     "tags": [
+      "athletics",
       "ball",
       "birdie",
       "caddy",
@@ -8766,23 +8586,19 @@
     "group": "People"
   },
   {
-    "id": 482,
     "slug": "surfer",
-    "shortcodes": [
-      "surfer",
-      "person_surfing",
-      "surfing"
+    "unicode": [
+      "U+1F3C4"
     ],
-    "unicode": "U+1F3C4",
     "htmlEntity": [
       "&#127940;",
       "&#x1F3C4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏄",
     "name": "person surfing",
     "tags": [
+      "athletics",
       "beach",
       "ocean",
       "person",
@@ -8805,22 +8621,22 @@
     "group": "People"
   },
   {
-    "id": 483,
     "slug": "surfing_man",
-    "shortcodes": [
-      "surfing_man",
-      "man_surfing"
+    "unicode": [
+      "U+1F3C4",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C4 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#127940;&#8205;&#9794;&#65039;",
       "&#x1F3C4;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏄‍♂️",
     "name": "man surfing",
     "tags": [
+      "athletics",
       "beach",
       "man",
       "ocean",
@@ -8844,22 +8660,22 @@
     "group": "People"
   },
   {
-    "id": 484,
     "slug": "surfing_woman",
-    "shortcodes": [
-      "surfing_woman",
-      "woman_surfing"
+    "unicode": [
+      "U+1F3C4",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3C4 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#127940;&#8205;&#9792;&#65039;",
       "&#x1F3C4;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏄‍♀️",
     "name": "woman surfing",
     "tags": [
+      "athletics",
       "beach",
       "ocean",
       "person",
@@ -8883,22 +8699,19 @@
     "group": "People"
   },
   {
-    "id": 485,
     "slug": "rowboat",
-    "shortcodes": [
-      "rowboat",
-      "person_rowing_boat"
+    "unicode": [
+      "U+1F6A3"
     ],
-    "unicode": "U+1F6A3",
     "htmlEntity": [
       "&#128675;",
       "&#x1F6A3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚣",
     "name": "person rowing boat",
     "tags": [
+      "athletics",
       "boat",
       "canoe",
       "cruise",
@@ -8925,22 +8738,22 @@
     "group": "People"
   },
   {
-    "id": 486,
     "slug": "rowing_man",
-    "shortcodes": [
-      "rowing_man",
-      "man_rowing_boat"
+    "unicode": [
+      "U+1F6A3",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6A3 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128675;&#8205;&#9794;&#65039;",
       "&#x1F6A3;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚣‍♂️",
     "name": "man rowing boat",
     "tags": [
+      "athletics",
       "boat",
       "canoe",
       "cruise",
@@ -8968,22 +8781,22 @@
     "group": "People"
   },
   {
-    "id": 487,
     "slug": "rowing_woman",
-    "shortcodes": [
-      "rowing_woman",
-      "woman_rowing_boat"
+    "unicode": [
+      "U+1F6A3",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6A3 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128675;&#8205;&#9792;&#65039;",
       "&#x1F6A3;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚣‍♀️",
     "name": "woman rowing boat",
     "tags": [
+      "athletics",
       "boat",
       "canoe",
       "cruise",
@@ -9011,23 +8824,19 @@
     "group": "People"
   },
   {
-    "id": 488,
     "slug": "swimmer",
-    "shortcodes": [
-      "swimmer",
-      "person_swimming",
-      "swimming"
+    "unicode": [
+      "U+1F3CA"
     ],
-    "unicode": "U+1F3CA",
     "htmlEntity": [
       "&#127946;",
       "&#x1F3CA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏊",
     "name": "person swimming",
     "tags": [
+      "athletics",
       "freestyle",
       "person",
       "sport",
@@ -9048,22 +8857,22 @@
     "group": "People"
   },
   {
-    "id": 489,
     "slug": "swimming_man",
-    "shortcodes": [
-      "swimming_man",
-      "man_swimming"
+    "unicode": [
+      "U+1F3CA",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CA U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#127946;&#8205;&#9794;&#65039;",
       "&#x1F3CA;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏊‍♂️",
     "name": "man swimming",
     "tags": [
+      "athletics",
       "freestyle",
       "man",
       "sport",
@@ -9085,22 +8894,22 @@
     "group": "People"
   },
   {
-    "id": 490,
     "slug": "swimming_woman",
-    "shortcodes": [
-      "swimming_woman",
-      "woman_swimming"
+    "unicode": [
+      "U+1F3CA",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CA U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#127946;&#8205;&#9792;&#65039;",
       "&#x1F3CA;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏊‍♀️",
     "name": "woman swimming",
     "tags": [
+      "athletics",
       "freestyle",
       "man",
       "sport",
@@ -9122,22 +8931,20 @@
     "group": "People"
   },
   {
-    "id": 491,
     "slug": "bouncing_ball_person",
-    "shortcodes": [
-      "bouncing_ball_person",
-      "person_bouncing_ball"
+    "unicode": [
+      "U+26F9",
+      "U+FE0F"
     ],
-    "unicode": "U+26F9 U+FE0F",
     "htmlEntity": [
       "&#9977;&#65039;",
       "&#x26F9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛹️",
     "name": "person bouncing ball",
     "tags": [
+      "athletics",
       "athletic",
       "ball",
       "basketball",
@@ -9162,23 +8969,23 @@
     "group": "People"
   },
   {
-    "id": 492,
     "slug": "basketball_man",
-    "shortcodes": [
-      "basketball_man",
-      "bouncing_ball_man",
-      "man_bouncing_ball"
+    "unicode": [
+      "U+26F9",
+      "U+FE0F",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+26F9 U+FE0F U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#9977;&#65039;&#8205;&#9794;&#65039;",
       "&#x26F9;&#xFE0F;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛹️‍♂️",
     "name": "man bouncing ball",
     "tags": [
+      "athletics",
       "athletic",
       "ball",
       "basketball",
@@ -9204,23 +9011,23 @@
     "group": "People"
   },
   {
-    "id": 493,
     "slug": "basketball_woman",
-    "shortcodes": [
-      "basketball_woman",
-      "bouncing_ball_woman",
-      "woman_bouncing_ball"
+    "unicode": [
+      "U+26F9",
+      "U+FE0F",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+26F9 U+FE0F U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#9977;&#65039;&#8205;&#9792;&#65039;",
       "&#x26F9;&#xFE0F;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛹️‍♀️",
     "name": "woman bouncing ball",
     "tags": [
+      "athletics",
       "athletic",
       "ball",
       "basketball",
@@ -9246,23 +9053,20 @@
     "group": "People"
   },
   {
-    "id": 494,
     "slug": "weight_lifting",
-    "shortcodes": [
-      "weight_lifting",
-      "person_lifting_weights",
-      "weight_lifter"
+    "unicode": [
+      "U+1F3CB",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CB U+FE0F",
     "htmlEntity": [
       "&#127947;&#65039;",
       "&#x1F3CB;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏋️",
     "name": "person lifting weights",
     "tags": [
+      "athletics",
       "barbell",
       "bodybuilder",
       "deadlift",
@@ -9289,22 +9093,23 @@
     "group": "People"
   },
   {
-    "id": 495,
     "slug": "weight_lifting_man",
-    "shortcodes": [
-      "weight_lifting_man",
-      "man_lifting_weights"
+    "unicode": [
+      "U+1F3CB",
+      "U+FE0F",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CB U+FE0F U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#127947;&#65039;&#8205;&#9794;&#65039;",
       "&#x1F3CB;&#xFE0F;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏋️‍♂️",
     "name": "man lifting weights",
     "tags": [
+      "athletics",
       "barbell",
       "bodybuilder",
       "deadlift",
@@ -9330,22 +9135,23 @@
     "group": "People"
   },
   {
-    "id": 496,
     "slug": "weight_lifting_woman",
-    "shortcodes": [
-      "weight_lifting_woman",
-      "woman_lifting_weights"
+    "unicode": [
+      "U+1F3CB",
+      "U+FE0F",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3CB U+FE0F U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#127947;&#65039;&#8205;&#9792;&#65039;",
       "&#x1F3CB;&#xFE0F;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏋️‍♀️",
     "name": "woman lifting weights",
     "tags": [
+      "athletics",
       "barbell",
       "bodybuilder",
       "deadlift",
@@ -9371,23 +9177,19 @@
     "group": "People"
   },
   {
-    "id": 497,
     "slug": "bicyclist",
-    "shortcodes": [
-      "bicyclist",
-      "biking",
-      "person_biking"
+    "unicode": [
+      "U+1F6B4"
     ],
-    "unicode": "U+1F6B4",
     "htmlEntity": [
       "&#128692;",
       "&#x1F6B4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚴",
     "name": "person biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9410,22 +9212,22 @@
     "group": "People"
   },
   {
-    "id": 498,
     "slug": "biking_man",
-    "shortcodes": [
-      "biking_man",
-      "man_biking"
+    "unicode": [
+      "U+1F6B4",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B4 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128692;&#8205;&#9794;&#65039;",
       "&#x1F6B4;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚴‍♂️",
     "name": "man biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9449,22 +9251,22 @@
     "group": "People"
   },
   {
-    "id": 499,
     "slug": "biking_woman",
-    "shortcodes": [
-      "biking_woman",
-      "woman_biking"
+    "unicode": [
+      "U+1F6B4",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B4 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128692;&#8205;&#9792;&#65039;",
       "&#x1F6B4;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚴‍♀️",
     "name": "woman biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9488,23 +9290,19 @@
     "group": "People"
   },
   {
-    "id": 500,
     "slug": "mountain_bicyclist",
-    "shortcodes": [
-      "mountain_bicyclist",
-      "mountain_biking",
-      "person_mountain_biking"
+    "unicode": [
+      "U+1F6B5"
     ],
-    "unicode": "U+1F6B5",
     "htmlEntity": [
       "&#128693;",
       "&#x1F6B5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚵",
     "name": "person mountain biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9530,22 +9328,22 @@
     "group": "People"
   },
   {
-    "id": 501,
     "slug": "mountain_biking_man",
-    "shortcodes": [
-      "mountain_biking_man",
-      "man_mountain_biking"
+    "unicode": [
+      "U+1F6B5",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B5 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#128693;&#8205;&#9794;&#65039;",
       "&#x1F6B5;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚵‍♂️",
     "name": "man mountain biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9570,22 +9368,22 @@
     "group": "People"
   },
   {
-    "id": 502,
     "slug": "mountain_biking_woman",
-    "shortcodes": [
-      "mountain_biking_woman",
-      "woman_mountain_biking"
+    "unicode": [
+      "U+1F6B5",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F6B5 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#128693;&#8205;&#9792;&#65039;",
       "&#x1F6B5;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚵‍♀️",
     "name": "woman mountain biking",
     "tags": [
+      "athletics",
       "bicycle",
       "bicyclist",
       "bike",
@@ -9610,23 +9408,19 @@
     "group": "People"
   },
   {
-    "id": 503,
     "slug": "cartwheeling",
-    "shortcodes": [
-      "cartwheeling",
-      "person_cartwheel",
-      "person_cartwheeling"
+    "unicode": [
+      "U+1F938"
     ],
-    "unicode": "U+1F938",
     "htmlEntity": [
       "&#129336;",
       "&#x1F938;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤸",
     "name": "person cartwheeling",
     "tags": [
+      "athletics",
       "active",
       "cartwheel",
       "cartwheeling",
@@ -9650,21 +9444,22 @@
     "group": "People"
   },
   {
-    "id": 504,
     "slug": "man_cartwheeling",
-    "shortcodes": [
-      "man_cartwheeling"
+    "unicode": [
+      "U+1F938",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F938 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129336;&#8205;&#9794;&#65039;",
       "&#x1F938;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤸‍♂️",
     "name": "man cartwheeling",
     "tags": [
+      "athletics",
       "active",
       "cartwheel",
       "cartwheeling",
@@ -9687,21 +9482,22 @@
     "group": "People"
   },
   {
-    "id": 505,
     "slug": "woman_cartwheeling",
-    "shortcodes": [
-      "woman_cartwheeling"
+    "unicode": [
+      "U+1F938",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F938 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129336;&#8205;&#9792;&#65039;",
       "&#x1F938;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤸‍♀️",
     "name": "woman cartwheeling",
     "tags": [
+      "athletics",
       "active",
       "cartwheel",
       "cartwheeling",
@@ -9724,23 +9520,19 @@
     "group": "People"
   },
   {
-    "id": 506,
     "slug": "wrestling",
-    "shortcodes": [
-      "wrestling",
-      "people_wrestling",
-      "wrestlers"
+    "unicode": [
+      "U+1F93C"
     ],
-    "unicode": "U+1F93C",
     "htmlEntity": [
       "&#129340;",
       "&#x1F93C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤼",
     "name": "people wrestling",
     "tags": [
+      "athletics",
       "combat",
       "duel",
       "grapple",
@@ -9763,21 +9555,22 @@
     "group": "People"
   },
   {
-    "id": 507,
     "slug": "men_wrestling",
-    "shortcodes": [
-      "men_wrestling"
+    "unicode": [
+      "U+1F93C",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93C U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129340;&#8205;&#9794;&#65039;",
       "&#x1F93C;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤼‍♂️",
     "name": "men wrestling",
     "tags": [
+      "athletics",
       "combat",
       "duel",
       "grapple",
@@ -9799,21 +9592,22 @@
     "group": "People"
   },
   {
-    "id": 508,
     "slug": "women_wrestling",
-    "shortcodes": [
-      "women_wrestling"
+    "unicode": [
+      "U+1F93C",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93C U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129340;&#8205;&#9792;&#65039;",
       "&#x1F93C;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤼‍♀️",
     "name": "women wrestling",
     "tags": [
+      "athletics",
       "combat",
       "duel",
       "grapple",
@@ -9835,22 +9629,19 @@
     "group": "People"
   },
   {
-    "id": 509,
     "slug": "water_polo",
-    "shortcodes": [
-      "water_polo",
-      "person_playing_water_polo"
+    "unicode": [
+      "U+1F93D"
     ],
-    "unicode": "U+1F93D",
     "htmlEntity": [
       "&#129341;",
       "&#x1F93D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤽",
     "name": "person playing water polo",
     "tags": [
+      "athletics",
       "person",
       "playing",
       "polo",
@@ -9872,21 +9663,22 @@
     "group": "People"
   },
   {
-    "id": 510,
     "slug": "man_playing_water_polo",
-    "shortcodes": [
-      "man_playing_water_polo"
+    "unicode": [
+      "U+1F93D",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93D U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129341;&#8205;&#9794;&#65039;",
       "&#x1F93D;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤽‍♂️",
     "name": "man playing water polo",
     "tags": [
+      "athletics",
       "man",
       "playing",
       "polo",
@@ -9907,21 +9699,22 @@
     "group": "People"
   },
   {
-    "id": 511,
     "slug": "woman_playing_water_polo",
-    "shortcodes": [
-      "woman_playing_water_polo"
+    "unicode": [
+      "U+1F93D",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93D U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129341;&#8205;&#9792;&#65039;",
       "&#x1F93D;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤽‍♀️",
     "name": "woman playing water polo",
     "tags": [
+      "athletics",
       "playing",
       "polo",
       "sport",
@@ -9942,19 +9735,14 @@
     "group": "People"
   },
   {
-    "id": 512,
     "slug": "handball_person",
-    "shortcodes": [
-      "handball_person",
-      "handball",
-      "person_playing_handball"
+    "unicode": [
+      "U+1F93E"
     ],
-    "unicode": "U+1F93E",
     "htmlEntity": [
       "&#129342;",
       "&#x1F93E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤾",
     "name": "person playing handball",
@@ -9986,17 +9774,17 @@
     "group": "People"
   },
   {
-    "id": 513,
     "slug": "man_playing_handball",
-    "shortcodes": [
-      "man_playing_handball"
+    "unicode": [
+      "U+1F93E",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93E U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129342;&#8205;&#9794;&#65039;",
       "&#x1F93E;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤾‍♂️",
     "name": "man playing handball",
@@ -10027,17 +9815,17 @@
     "group": "People"
   },
   {
-    "id": 514,
     "slug": "woman_playing_handball",
-    "shortcodes": [
-      "woman_playing_handball"
+    "unicode": [
+      "U+1F93E",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F93E U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129342;&#8205;&#9792;&#65039;",
       "&#x1F93E;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤾‍♀️",
     "name": "woman playing handball",
@@ -10068,24 +9856,19 @@
     "group": "People"
   },
   {
-    "id": 515,
     "slug": "juggling_person",
-    "shortcodes": [
-      "juggling_person",
-      "juggler",
-      "juggling",
-      "person_juggling"
+    "unicode": [
+      "U+1F939"
     ],
-    "unicode": "U+1F939",
     "htmlEntity": [
       "&#129337;",
       "&#x1F939;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤹",
     "name": "person juggling",
     "tags": [
+      "athletics",
       "act",
       "balance",
       "balancing",
@@ -10111,21 +9894,22 @@
     "group": "People"
   },
   {
-    "id": 516,
     "slug": "man_juggling",
-    "shortcodes": [
-      "man_juggling"
+    "unicode": [
+      "U+1F939",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F939 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129337;&#8205;&#9794;&#65039;",
       "&#x1F939;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤹‍♂️",
     "name": "man juggling",
     "tags": [
+      "athletics",
       "act",
       "balance",
       "balancing",
@@ -10149,21 +9933,22 @@
     "group": "People"
   },
   {
-    "id": 517,
     "slug": "woman_juggling",
-    "shortcodes": [
-      "woman_juggling"
+    "unicode": [
+      "U+1F939",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F939 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129337;&#8205;&#9792;&#65039;",
       "&#x1F939;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤹‍♀️",
     "name": "woman juggling",
     "tags": [
+      "athletics",
       "act",
       "balance",
       "balancing",
@@ -10187,22 +9972,19 @@
     "group": "People"
   },
   {
-    "id": 518,
     "slug": "lotus_position",
-    "shortcodes": [
-      "lotus_position",
-      "person_in_lotus_position"
+    "unicode": [
+      "U+1F9D8"
     ],
-    "unicode": "U+1F9D8",
     "htmlEntity": [
       "&#129496;",
       "&#x1F9D8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧘",
     "name": "person in lotus position",
     "tags": [
+      "resting",
       "cross",
       "legged",
       "legs",
@@ -10230,22 +10012,22 @@
     "group": "People"
   },
   {
-    "id": 519,
     "slug": "lotus_position_man",
-    "shortcodes": [
-      "lotus_position_man",
-      "man_in_lotus_position"
+    "unicode": [
+      "U+1F9D8",
+      "U+200D",
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D8 U+200D U+2642 U+FE0F",
     "htmlEntity": [
       "&#129496;&#8205;&#9794;&#65039;",
       "&#x1F9D8;&#x200D;&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧘‍♂️",
     "name": "man in lotus position",
     "tags": [
+      "resting",
       "cross",
       "legged",
       "legs",
@@ -10273,22 +10055,22 @@
     "group": "People"
   },
   {
-    "id": 520,
     "slug": "lotus_position_woman",
-    "shortcodes": [
-      "lotus_position_woman",
-      "woman_in_lotus_position"
+    "unicode": [
+      "U+1F9D8",
+      "U+200D",
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+1F9D8 U+200D U+2640 U+FE0F",
     "htmlEntity": [
       "&#129496;&#8205;&#9792;&#65039;",
       "&#x1F9D8;&#x200D;&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧘‍♀️",
     "name": "woman in lotus position",
     "tags": [
+      "resting",
       "cross",
       "legged",
       "legs",
@@ -10316,22 +10098,19 @@
     "group": "People"
   },
   {
-    "id": 521,
     "slug": "bath",
-    "shortcodes": [
-      "bath",
-      "person_taking_bath"
+    "unicode": [
+      "U+1F6C0"
     ],
-    "unicode": "U+1F6C0",
     "htmlEntity": [
       "&#128704;",
       "&#x1F6C0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛀",
     "name": "person taking bath",
     "tags": [
+      "resting",
       "bath",
       "bathtub",
       "person",
@@ -10350,23 +10129,19 @@
     "group": "People"
   },
   {
-    "id": 522,
     "slug": "sleeping_bed",
-    "shortcodes": [
-      "sleeping_bed",
-      "person_in_bed",
-      "sleeping_accommodation"
+    "unicode": [
+      "U+1F6CC"
     ],
-    "unicode": "U+1F6CC",
     "htmlEntity": [
       "&#128716;",
       "&#x1F6CC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛌",
     "name": "person in bed",
     "tags": [
+      "resting",
       "bed",
       "bedtime",
       "good",
@@ -10393,21 +10168,23 @@
     "group": "People"
   },
   {
-    "id": 523,
     "slug": "people_holding_hands",
-    "shortcodes": [
-      "people_holding_hands"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F91D",
+      "U+200D",
+      "U+1F9D1"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F91D U+200D U+1F9D1",
     "htmlEntity": [
       "&#129489;&#8205;&#129309;&#8205;&#129489;",
       "&#x1F9D1;&#x200D;&#x1F91D;&#x200D;&#x1F9D1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🤝‍🧑",
     "name": "people holding hands",
     "tags": [
+      "family",
       "bae",
       "bestie",
       "bff",
@@ -10432,22 +10209,19 @@
     "group": "People"
   },
   {
-    "id": 524,
     "slug": "two_women_holding_hands",
-    "shortcodes": [
-      "two_women_holding_hands",
-      "women_holding_hands"
+    "unicode": [
+      "U+1F46D"
     ],
-    "unicode": "U+1F46D",
     "htmlEntity": [
       "&#128109;",
       "&#x1F46D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👭",
     "name": "women holding hands",
     "tags": [
+      "family",
       "bae",
       "bestie",
       "bff",
@@ -10475,22 +10249,19 @@
     "group": "People"
   },
   {
-    "id": 525,
     "slug": "couple",
-    "shortcodes": [
-      "couple",
-      "woman_and_man_holding_hands"
+    "unicode": [
+      "U+1F46B"
     ],
-    "unicode": "U+1F46B",
     "htmlEntity": [
       "&#128107;",
       "&#x1F46B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👫",
     "name": "woman and man holding hands",
     "tags": [
+      "family",
       "bae",
       "bestie",
       "bff",
@@ -10516,22 +10287,19 @@
     "group": "People"
   },
   {
-    "id": 526,
     "slug": "two_men_holding_hands",
-    "shortcodes": [
-      "two_men_holding_hands",
-      "men_holding_hands"
+    "unicode": [
+      "U+1F46C"
     ],
-    "unicode": "U+1F46C",
     "htmlEntity": [
       "&#128108;",
       "&#x1F46C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👬",
     "name": "men holding hands",
     "tags": [
+      "family",
       "bae",
       "bestie",
       "bff",
@@ -10559,23 +10327,19 @@
     "group": "People"
   },
   {
-    "id": 527,
     "slug": "couplekiss",
-    "shortcodes": [
-      "couplekiss",
-      "couple_kiss",
-      "kiss"
+    "unicode": [
+      "U+1F48F"
     ],
-    "unicode": "U+1F48F",
     "htmlEntity": [
       "&#128143;",
       "&#x1F48F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💏",
     "name": "kiss",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10604,24 +10368,26 @@
     "group": "People"
   },
   {
-    "id": 528,
     "slug": "couplekiss_man_woman",
-    "shortcodes": [
-      "couplekiss_man_woman",
-      "kiss_mw",
-      "kiss_wm",
-      "kiss_woman_man"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F48B",
+      "U+200D",
+      "U+1F468"
     ],
-    "unicode": "U+1F469 U+200D U+2764 U+FE0F U+200D U+1F48B U+200D U+1F468",
     "htmlEntity": [
       "&#128105;&#8205;&#10084;&#65039;&#8205;&#128139;&#8205;&#128104;",
       "&#x1F469;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F48B;&#x200D;&#x1F468;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍❤️‍💋‍👨",
     "name": "kiss: woman, man",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10654,23 +10420,26 @@
     "group": "People"
   },
   {
-    "id": 529,
     "slug": "couplekiss_man_man",
-    "shortcodes": [
-      "couplekiss_man_man",
-      "kiss_mm",
-      "kiss_man_man"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F48B",
+      "U+200D",
+      "U+1F468"
     ],
-    "unicode": "U+1F468 U+200D U+2764 U+FE0F U+200D U+1F48B U+200D U+1F468",
     "htmlEntity": [
       "&#128104;&#8205;&#10084;&#65039;&#8205;&#128139;&#8205;&#128104;",
       "&#x1F468;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F48B;&#x200D;&#x1F468;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍❤️‍💋‍👨",
     "name": "kiss: man, man",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10701,23 +10470,26 @@
     "group": "People"
   },
   {
-    "id": 530,
     "slug": "couplekiss_woman_woman",
-    "shortcodes": [
-      "couplekiss_woman_woman",
-      "kiss_ww",
-      "kiss_woman_woman"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F48B",
+      "U+200D",
+      "U+1F469"
     ],
-    "unicode": "U+1F469 U+200D U+2764 U+FE0F U+200D U+1F48B U+200D U+1F469",
     "htmlEntity": [
       "&#128105;&#8205;&#10084;&#65039;&#8205;&#128139;&#8205;&#128105;",
       "&#x1F469;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F48B;&#x200D;&#x1F469;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍❤️‍💋‍👩",
     "name": "kiss: woman, woman",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10748,21 +10520,19 @@
     "group": "People"
   },
   {
-    "id": 531,
     "slug": "couple_with_heart",
-    "shortcodes": [
-      "couple_with_heart"
+    "unicode": [
+      "U+1F491"
     ],
-    "unicode": "U+1F491",
     "htmlEntity": [
       "&#128145;",
       "&#x1F491;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💑",
     "name": "couple with heart",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10789,23 +10559,24 @@
     "group": "People"
   },
   {
-    "id": 532,
     "slug": "couple_with_heart_woman_man",
-    "shortcodes": [
-      "couple_with_heart_woman_man",
-      "couple_with_heart_mw",
-      "couple_with_heart_wm"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F468"
     ],
-    "unicode": "U+1F469 U+200D U+2764 U+FE0F U+200D U+1F468",
     "htmlEntity": [
       "&#128105;&#8205;&#10084;&#65039;&#8205;&#128104;",
       "&#x1F469;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F468;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍❤️‍👨",
     "name": "couple with heart: woman, man",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10836,22 +10607,24 @@
     "group": "People"
   },
   {
-    "id": 533,
     "slug": "couple_with_heart_man_man",
-    "shortcodes": [
-      "couple_with_heart_man_man",
-      "couple_with_heart_mm"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F468"
     ],
-    "unicode": "U+1F468 U+200D U+2764 U+FE0F U+200D U+1F468",
     "htmlEntity": [
       "&#128104;&#8205;&#10084;&#65039;&#8205;&#128104;",
       "&#x1F468;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F468;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍❤️‍👨",
     "name": "couple with heart: man, man",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10880,22 +10653,24 @@
     "group": "People"
   },
   {
-    "id": 534,
     "slug": "couple_with_heart_woman_woman",
-    "shortcodes": [
-      "couple_with_heart_woman_woman",
-      "couple_with_heart_ww"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+2764",
+      "U+FE0F",
+      "U+200D",
+      "U+1F469"
     ],
-    "unicode": "U+1F469 U+200D U+2764 U+FE0F U+200D U+1F469",
     "htmlEntity": [
       "&#128105;&#8205;&#10084;&#65039;&#8205;&#128105;",
       "&#x1F469;&#x200D;&#x2764;&#xFE0F;&#x200D;&#x1F469;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍❤️‍👩",
     "name": "couple with heart: woman, woman",
     "tags": [
+      "family",
       "anniversary",
       "babe",
       "bae",
@@ -10924,25 +10699,25 @@
     "group": "People"
   },
   {
-    "id": 535,
     "slug": "family_man_woman_boy",
-    "shortcodes": [
-      "family_man_woman_boy",
-      "family_mwb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F469 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128105;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👩‍👦",
     "name": "family: man, woman, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "woman",
       "family man woman boy",
@@ -10952,24 +10727,24 @@
     "group": "People"
   },
   {
-    "id": 536,
     "slug": "family_man_woman_girl",
-    "shortcodes": [
-      "family_man_woman_girl",
-      "family_mwg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F469 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128105;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👩‍👧",
     "name": "family: man, woman, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "woman",
@@ -10980,25 +10755,27 @@
     "group": "People"
   },
   {
-    "id": 537,
     "slug": "family_man_woman_girl_boy",
-    "shortcodes": [
-      "family_man_woman_girl_boy",
-      "family_mwgb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128105;&#8205;&#128103;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👩‍👧‍👦",
     "name": "family: man, woman, girl, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "girl",
       "man",
       "woman",
@@ -11009,25 +10786,27 @@
     "group": "People"
   },
   {
-    "id": 538,
     "slug": "family_man_woman_boy_boy",
-    "shortcodes": [
-      "family_man_woman_boy_boy",
-      "family_mwbb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F466",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F469 U+200D U+1F466 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128105;&#8205;&#128102;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F466;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👩‍👦‍👦",
     "name": "family: man, woman, boy, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "woman",
       "family man woman boy boy",
@@ -11037,24 +10816,26 @@
     "group": "People"
   },
   {
-    "id": 539,
     "slug": "family_man_woman_girl_girl",
-    "shortcodes": [
-      "family_man_woman_girl_girl",
-      "family_mwgg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128105;&#8205;&#128103;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👩‍👧‍👧",
     "name": "family: man, woman, girl, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "woman",
@@ -11065,25 +10846,25 @@
     "group": "People"
   },
   {
-    "id": 540,
     "slug": "family_man_man_boy",
-    "shortcodes": [
-      "family_man_man_boy",
-      "family_mmb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F468",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F468 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128104;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F468;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👨‍👦",
     "name": "family: man, man, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "family man man boy",
       "family mmb"
@@ -11092,24 +10873,24 @@
     "group": "People"
   },
   {
-    "id": 541,
     "slug": "family_man_man_girl",
-    "shortcodes": [
-      "family_man_man_girl",
-      "family_mmg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F468",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F468 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128104;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F468;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👨‍👧",
     "name": "family: man, man, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "family man man girl",
@@ -11119,25 +10900,27 @@
     "group": "People"
   },
   {
-    "id": 542,
     "slug": "family_man_man_girl_boy",
-    "shortcodes": [
-      "family_man_man_girl_boy",
-      "family_mmgb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F468",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F468 U+200D U+1F467 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128104;&#8205;&#128103;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F468;&#x200D;&#x1F467;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👨‍👧‍👦",
     "name": "family: man, man, girl, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "girl",
       "man",
       "family man man girl boy",
@@ -11147,25 +10930,27 @@
     "group": "People"
   },
   {
-    "id": 543,
     "slug": "family_man_man_boy_boy",
-    "shortcodes": [
-      "family_man_man_boy_boy",
-      "family_mmbb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F468",
+      "U+200D",
+      "U+1F466",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F468 U+200D U+1F466 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128104;&#8205;&#128102;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F468;&#x200D;&#x1F466;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👨‍👦‍👦",
     "name": "family: man, man, boy, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "family man man boy boy",
       "family mmbb"
@@ -11174,24 +10959,26 @@
     "group": "People"
   },
   {
-    "id": 544,
     "slug": "family_man_man_girl_girl",
-    "shortcodes": [
-      "family_man_man_girl_girl",
-      "family_mmgg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F468",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F468 U+200D U+1F467 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128104;&#8205;&#128103;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F468;&#x200D;&#x1F467;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👨‍👧‍👧",
     "name": "family: man, man, girl, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "family man man girl girl",
@@ -11201,25 +10988,25 @@
     "group": "People"
   },
   {
-    "id": 545,
     "slug": "family_woman_woman_boy",
-    "shortcodes": [
-      "family_woman_woman_boy",
-      "family_wwb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128105;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F469;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👩‍👦",
     "name": "family: woman, woman, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "woman",
       "family woman woman boy",
       "family wwb"
@@ -11228,24 +11015,24 @@
     "group": "People"
   },
   {
-    "id": 546,
     "slug": "family_woman_woman_girl",
-    "shortcodes": [
-      "family_woman_woman_girl",
-      "family_wwg"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F467",
     "htmlEntity": [
       "&#128105;&#8205;&#128105;&#8205;&#128103;",
       "&#x1F469;&#x200D;&#x1F469;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👩‍👧",
     "name": "family: woman, woman, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "woman",
       "family woman woman girl",
@@ -11255,25 +11042,27 @@
     "group": "People"
   },
   {
-    "id": 547,
     "slug": "family_woman_woman_girl_boy",
-    "shortcodes": [
-      "family_woman_woman_girl_boy",
-      "family_wwgb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128105;&#8205;&#128103;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👩‍👧‍👦",
     "name": "family: woman, woman, girl, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "girl",
       "woman",
       "family woman woman girl boy",
@@ -11283,25 +11072,27 @@
     "group": "People"
   },
   {
-    "id": 548,
     "slug": "family_woman_woman_boy_boy",
-    "shortcodes": [
-      "family_woman_woman_boy_boy",
-      "family_wwbb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F466",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F466 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128105;&#8205;&#128102;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F469;&#x200D;&#x1F466;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👩‍👦‍👦",
     "name": "family: woman, woman, boy, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "woman",
       "family woman woman boy boy",
       "family wwbb"
@@ -11310,24 +11101,26 @@
     "group": "People"
   },
   {
-    "id": 549,
     "slug": "family_woman_woman_girl_girl",
-    "shortcodes": [
-      "family_woman_woman_girl_girl",
-      "family_wwgg"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F467 U+200D U+1F467",
     "htmlEntity": [
       "&#128105;&#8205;&#128105;&#8205;&#128103;&#8205;&#128103;",
       "&#x1F469;&#x200D;&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👩‍👧‍👧",
     "name": "family: woman, woman, girl, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "woman",
       "family woman woman girl girl",
@@ -11337,25 +11130,23 @@
     "group": "People"
   },
   {
-    "id": 550,
     "slug": "family_man_boy",
-    "shortcodes": [
-      "family_man_boy",
-      "family_mb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👦",
     "name": "family: man, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "family man boy",
       "family mb"
@@ -11364,25 +11155,25 @@
     "group": "People"
   },
   {
-    "id": 551,
     "slug": "family_man_boy_boy",
-    "shortcodes": [
-      "family_man_boy_boy",
-      "family_mbb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F466",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F466 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128102;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F466;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👦‍👦",
     "name": "family: man, boy, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "man",
       "family man boy boy",
       "family mbb"
@@ -11391,24 +11182,22 @@
     "group": "People"
   },
   {
-    "id": 552,
     "slug": "family_man_girl",
-    "shortcodes": [
-      "family_man_girl",
-      "family_mg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👧",
     "name": "family: man, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "family man girl",
@@ -11418,25 +11207,25 @@
     "group": "People"
   },
   {
-    "id": 553,
     "slug": "family_man_girl_boy",
-    "shortcodes": [
-      "family_man_girl_boy",
-      "family_mgb"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F468 U+200D U+1F467 U+200D U+1F466",
     "htmlEntity": [
       "&#128104;&#8205;&#128103;&#8205;&#128102;",
       "&#x1F468;&#x200D;&#x1F467;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👧‍👦",
     "name": "family: man, girl, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "girl",
       "man",
       "family man girl boy",
@@ -11446,24 +11235,24 @@
     "group": "People"
   },
   {
-    "id": 554,
     "slug": "family_man_girl_girl",
-    "shortcodes": [
-      "family_man_girl_girl",
-      "family_mgg"
+    "unicode": [
+      "U+1F468",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F468 U+200D U+1F467 U+200D U+1F467",
     "htmlEntity": [
       "&#128104;&#8205;&#128103;&#8205;&#128103;",
       "&#x1F468;&#x200D;&#x1F467;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👨‍👧‍👧",
     "name": "family: man, girl, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "man",
       "family man girl girl",
@@ -11473,25 +11262,23 @@
     "group": "People"
   },
   {
-    "id": 555,
     "slug": "family_woman_boy",
-    "shortcodes": [
-      "family_woman_boy",
-      "family_wb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👦",
     "name": "family: woman, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "woman",
       "family woman boy",
       "family wb"
@@ -11500,25 +11287,25 @@
     "group": "People"
   },
   {
-    "id": 556,
     "slug": "family_woman_boy_boy",
-    "shortcodes": [
-      "family_woman_boy_boy",
-      "family_wbb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F466",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F466 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128102;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F466;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👦‍👦",
     "name": "family: woman, boy, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "woman",
       "family woman boy boy",
       "family wbb"
@@ -11527,24 +11314,22 @@
     "group": "People"
   },
   {
-    "id": 557,
     "slug": "family_woman_girl",
-    "shortcodes": [
-      "family_woman_girl",
-      "family_wg"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F469 U+200D U+1F467",
     "htmlEntity": [
       "&#128105;&#8205;&#128103;",
       "&#x1F469;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👧",
     "name": "family: woman, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "woman",
       "family woman girl",
@@ -11554,25 +11339,25 @@
     "group": "People"
   },
   {
-    "id": 558,
     "slug": "family_woman_girl_boy",
-    "shortcodes": [
-      "family_woman_girl_boy",
-      "family_wgb"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F466"
     ],
-    "unicode": "U+1F469 U+200D U+1F467 U+200D U+1F466",
     "htmlEntity": [
       "&#128105;&#8205;&#128103;&#8205;&#128102;",
       "&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F466;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👧‍👦",
     "name": "family: woman, girl, boy",
     "tags": [
+      "family",
       "boy",
       "child",
-      "family",
       "girl",
       "woman",
       "family woman girl boy",
@@ -11582,24 +11367,24 @@
     "group": "People"
   },
   {
-    "id": 559,
     "slug": "family_woman_girl_girl",
-    "shortcodes": [
-      "family_woman_girl_girl",
-      "family_wgg"
+    "unicode": [
+      "U+1F469",
+      "U+200D",
+      "U+1F467",
+      "U+200D",
+      "U+1F467"
     ],
-    "unicode": "U+1F469 U+200D U+1F467 U+200D U+1F467",
     "htmlEntity": [
       "&#128105;&#8205;&#128103;&#8205;&#128103;",
       "&#x1F469;&#x200D;&#x1F467;&#x200D;&#x1F467;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👩‍👧‍👧",
     "name": "family: woman, girl, girl",
     "tags": [
-      "child",
       "family",
+      "child",
       "girl",
       "woman",
       "family woman girl girl",
@@ -11609,21 +11394,19 @@
     "group": "People"
   },
   {
-    "id": 560,
     "slug": "family",
-    "shortcodes": [
-      "family"
+    "unicode": [
+      "U+1F46A"
     ],
-    "unicode": "U+1F46A",
     "htmlEntity": [
       "&#128106;",
       "&#x1F46A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👪",
     "name": "family",
     "tags": [
+      "people symbols",
       "child",
       "family"
     ],
@@ -11631,21 +11414,19 @@
     "group": "People"
   },
   {
-    "id": 561,
     "slug": "fingerprint",
-    "shortcodes": [
-      "fingerprint"
+    "unicode": [
+      "U+1FAC6"
     ],
-    "unicode": "U+1FAC6",
     "htmlEntity": [
       "&#129734;",
       "&#x1FAC6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫆",
     "name": "fingerprint",
     "tags": [
+      "people symbols",
       "clue",
       "crime",
       "detective",

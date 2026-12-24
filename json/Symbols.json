@@ -1,20 +1,18 @@
 [
   {
-    "id": 1371,
     "slug": "red_circle",
-    "shortcodes": [
-      "red_circle"
+    "unicode": [
+      "U+1F534"
     ],
-    "unicode": "U+1F534",
     "htmlEntity": [
       "&#128308;",
       "&#x1F534;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔴",
     "name": "red circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "geometric",
       "red",
@@ -24,21 +22,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1372,
     "slug": "orange_circle",
-    "shortcodes": [
-      "orange_circle"
+    "unicode": [
+      "U+1F7E0"
     ],
-    "unicode": "U+1F7E0",
     "htmlEntity": [
       "&#128992;",
       "&#x1F7E0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟠",
     "name": "orange circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "orange",
       "orange circle"
@@ -47,21 +43,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1373,
     "slug": "yellow_circle",
-    "shortcodes": [
-      "yellow_circle"
+    "unicode": [
+      "U+1F7E1"
     ],
-    "unicode": "U+1F7E1",
     "htmlEntity": [
       "&#128993;",
       "&#x1F7E1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟡",
     "name": "yellow circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "yellow",
       "yellow circle"
@@ -70,21 +64,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1374,
     "slug": "green_circle",
-    "shortcodes": [
-      "green_circle"
+    "unicode": [
+      "U+1F7E2"
     ],
-    "unicode": "U+1F7E2",
     "htmlEntity": [
       "&#128994;",
       "&#x1F7E2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟢",
     "name": "green circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "green",
       "green circle"
@@ -93,22 +85,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1375,
     "slug": "large_blue_circle",
-    "shortcodes": [
-      "large_blue_circle",
-      "blue_circle"
+    "unicode": [
+      "U+1F535"
     ],
-    "unicode": "U+1F535",
     "htmlEntity": [
       "&#128309;",
       "&#x1F535;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔵",
     "name": "blue circle",
     "tags": [
+      "shapes & colors",
       "blue",
       "circle",
       "geometric",
@@ -119,21 +108,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1376,
     "slug": "purple_circle",
-    "shortcodes": [
-      "purple_circle"
+    "unicode": [
+      "U+1F7E3"
     ],
-    "unicode": "U+1F7E3",
     "htmlEntity": [
       "&#128995;",
       "&#x1F7E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟣",
     "name": "purple circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "purple",
       "purple circle"
@@ -142,21 +129,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1377,
     "slug": "brown_circle",
-    "shortcodes": [
-      "brown_circle"
+    "unicode": [
+      "U+1F7E4"
     ],
-    "unicode": "U+1F7E4",
     "htmlEntity": [
       "&#128996;",
       "&#x1F7E4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟤",
     "name": "brown circle",
     "tags": [
+      "shapes & colors",
       "brown",
       "circle",
       "brown circle"
@@ -165,21 +150,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1378,
     "slug": "black_circle",
-    "shortcodes": [
-      "black_circle"
+    "unicode": [
+      "U+26AB"
     ],
-    "unicode": "U+26AB",
     "htmlEntity": [
       "&#9899;",
       "&#x26AB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚫",
     "name": "black circle",
     "tags": [
+      "shapes & colors",
       "black",
       "circle",
       "geometric",
@@ -189,21 +172,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1379,
     "slug": "white_circle",
-    "shortcodes": [
-      "white_circle"
+    "unicode": [
+      "U+26AA"
     ],
-    "unicode": "U+26AA",
     "htmlEntity": [
       "&#9898;",
       "&#x26AA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚪",
     "name": "white circle",
     "tags": [
+      "shapes & colors",
       "circle",
       "geometric",
       "white",
@@ -213,21 +194,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1380,
     "slug": "red_square",
-    "shortcodes": [
-      "red_square"
+    "unicode": [
+      "U+1F7E5"
     ],
-    "unicode": "U+1F7E5",
     "htmlEntity": [
       "&#128997;",
       "&#x1F7E5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟥",
     "name": "red square",
     "tags": [
+      "shapes & colors",
       "card",
       "penalty",
       "red",
@@ -238,21 +217,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1381,
     "slug": "orange_square",
-    "shortcodes": [
-      "orange_square"
+    "unicode": [
+      "U+1F7E7"
     ],
-    "unicode": "U+1F7E7",
     "htmlEntity": [
       "&#128999;",
       "&#x1F7E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟧",
     "name": "orange square",
     "tags": [
+      "shapes & colors",
       "orange",
       "square",
       "orange square"
@@ -261,21 +238,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1382,
     "slug": "yellow_square",
-    "shortcodes": [
-      "yellow_square"
+    "unicode": [
+      "U+1F7E8"
     ],
-    "unicode": "U+1F7E8",
     "htmlEntity": [
       "&#129000;",
       "&#x1F7E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟨",
     "name": "yellow square",
     "tags": [
+      "shapes & colors",
       "card",
       "penalty",
       "square",
@@ -286,21 +261,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1383,
     "slug": "green_square",
-    "shortcodes": [
-      "green_square"
+    "unicode": [
+      "U+1F7E9"
     ],
-    "unicode": "U+1F7E9",
     "htmlEntity": [
       "&#129001;",
       "&#x1F7E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟩",
     "name": "green square",
     "tags": [
+      "shapes & colors",
       "green",
       "square",
       "green square"
@@ -309,21 +282,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1384,
     "slug": "blue_square",
-    "shortcodes": [
-      "blue_square"
+    "unicode": [
+      "U+1F7E6"
     ],
-    "unicode": "U+1F7E6",
     "htmlEntity": [
       "&#128998;",
       "&#x1F7E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟦",
     "name": "blue square",
     "tags": [
+      "shapes & colors",
       "blue",
       "square",
       "blue square"
@@ -332,21 +303,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1385,
     "slug": "purple_square",
-    "shortcodes": [
-      "purple_square"
+    "unicode": [
+      "U+1F7EA"
     ],
-    "unicode": "U+1F7EA",
     "htmlEntity": [
       "&#129002;",
       "&#x1F7EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟪",
     "name": "purple square",
     "tags": [
+      "shapes & colors",
       "purple",
       "square",
       "purple square"
@@ -355,21 +324,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1386,
     "slug": "brown_square",
-    "shortcodes": [
-      "brown_square"
+    "unicode": [
+      "U+1F7EB"
     ],
-    "unicode": "U+1F7EB",
     "htmlEntity": [
       "&#129003;",
       "&#x1F7EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟫",
     "name": "brown square",
     "tags": [
+      "shapes & colors",
       "brown",
       "square",
       "brown square"
@@ -378,21 +345,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1387,
     "slug": "black_large_square",
-    "shortcodes": [
-      "black_large_square"
+    "unicode": [
+      "U+2B1B"
     ],
-    "unicode": "U+2B1B",
     "htmlEntity": [
       "&#11035;",
       "&#x2B1B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⬛",
     "name": "black large square",
     "tags": [
+      "shapes & colors",
       "black",
       "geometric",
       "large",
@@ -403,21 +368,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1388,
     "slug": "white_large_square",
-    "shortcodes": [
-      "white_large_square"
+    "unicode": [
+      "U+2B1C"
     ],
-    "unicode": "U+2B1C",
     "htmlEntity": [
       "&#11036;",
       "&#x2B1C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⬜",
     "name": "white large square",
     "tags": [
+      "shapes & colors",
       "geometric",
       "large",
       "square",
@@ -428,75 +391,65 @@
     "group": "Symbols"
   },
   {
-    "id": 1389,
     "slug": "heart",
-    "shortcodes": [
-      "heart",
-      "red_heart"
+    "unicode": [
+      "U+2764",
+      "U+FE0F"
     ],
-    "unicode": "U+2764 U+FE0F",
     "htmlEntity": [
       "&#10084;&#65039;",
       "&#x2764;&#xFE0F;"
     ],
-    "ascii": "<3",
     "emoticon": "<3",
     "emoji": "❤️",
     "name": "red heart",
     "tags": [
+      "hearts",
       "emotion",
       "heart",
       "love",
       "red",
-      "romance",
-      "affection",
       "red heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1390,
     "slug": "orange_heart",
-    "shortcodes": [
-      "orange_heart"
+    "unicode": [
+      "U+1F9E1"
     ],
-    "unicode": "U+1F9E1",
     "htmlEntity": [
       "&#129505;",
       "&#x1F9E1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧡",
     "name": "orange heart",
     "tags": [
+      "hearts",
       "143",
       "heart",
       "orange",
-      "love",
-      "affection",
       "orange heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1391,
     "slug": "yellow_heart",
-    "shortcodes": [
-      "yellow_heart"
+    "unicode": [
+      "U+1F49B"
     ],
-    "unicode": "U+1F49B",
     "htmlEntity": [
       "&#128155;",
       "&#x1F49B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💛",
     "name": "yellow heart",
     "tags": [
+      "hearts",
       "143",
       "cardiac",
       "emotion",
@@ -504,29 +457,25 @@
       "ily",
       "love",
       "yellow",
-      "affection",
-      "friendship",
       "yellow heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1392,
     "slug": "green_heart",
-    "shortcodes": [
-      "green_heart"
+    "unicode": [
+      "U+1F49A"
     ],
-    "unicode": "U+1F49A",
     "htmlEntity": [
       "&#128154;",
       "&#x1F49A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💚",
     "name": "green heart",
     "tags": [
+      "hearts",
       "143",
       "emotion",
       "green",
@@ -534,28 +483,25 @@
       "ily",
       "love",
       "romantic",
-      "nature",
       "green heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1393,
     "slug": "blue_heart",
-    "shortcodes": [
-      "blue_heart"
+    "unicode": [
+      "U+1F499"
     ],
-    "unicode": "U+1F499",
     "htmlEntity": [
       "&#128153;",
       "&#x1F499;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💙",
     "name": "blue heart",
     "tags": [
+      "hearts",
       "143",
       "blue",
       "emotion",
@@ -563,55 +509,47 @@
       "ily",
       "love",
       "romance",
-      "trust",
-      "peace",
       "blue heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1394,
     "slug": "brown_heart",
-    "shortcodes": [
-      "brown_heart"
+    "unicode": [
+      "U+1F90E"
     ],
-    "unicode": "U+1F90E",
     "htmlEntity": [
       "&#129294;",
       "&#x1F90E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤎",
     "name": "brown heart",
     "tags": [
+      "hearts",
       "143",
       "brown",
       "heart",
-      "love",
-      "solidarity",
       "brown heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1395,
     "slug": "purple_heart",
-    "shortcodes": [
-      "purple_heart"
+    "unicode": [
+      "U+1F49C"
     ],
-    "unicode": "U+1F49C",
     "htmlEntity": [
       "&#128156;",
       "&#x1F49C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💜",
     "name": "purple heart",
     "tags": [
+      "hearts",
       "143",
       "bestest",
       "emotion",
@@ -619,82 +557,71 @@
       "ily",
       "love",
       "purple",
-      "luxury",
       "purple heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1396,
     "slug": "black_heart",
-    "shortcodes": [
-      "black_heart"
+    "unicode": [
+      "U+1F5A4"
     ],
-    "unicode": "U+1F5A4",
     "htmlEntity": [
       "&#128420;",
       "&#x1F5A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🖤",
     "name": "black heart",
     "tags": [
+      "hearts",
       "black",
       "evil",
       "heart",
       "wicked",
-      "love",
-      "dark",
       "black heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1397,
     "slug": "white_heart",
-    "shortcodes": [
-      "white_heart"
+    "unicode": [
+      "U+1F90D"
     ],
-    "unicode": "U+1F90D",
     "htmlEntity": [
       "&#129293;",
       "&#x1F90D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🤍",
     "name": "white heart",
     "tags": [
+      "hearts",
       "143",
       "heart",
       "white",
-      "love",
-      "pure",
       "white heart"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1398,
     "slug": "diamonds",
-    "shortcodes": [
-      "diamonds",
-      "diamond_suit"
+    "unicode": [
+      "U+2666",
+      "U+FE0F"
     ],
-    "unicode": "U+2666 U+FE0F",
     "htmlEntity": [
       "&#9830;&#65039;",
       "&#x2666;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♦️",
     "name": "diamond suit",
     "tags": [
+      "games & hobbies",
       "card",
       "diamond",
       "game",
@@ -706,22 +633,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1399,
     "slug": "clubs",
-    "shortcodes": [
-      "clubs",
-      "club_suit"
+    "unicode": [
+      "U+2663",
+      "U+FE0F"
     ],
-    "unicode": "U+2663 U+FE0F",
     "htmlEntity": [
       "&#9827;&#65039;",
       "&#x2663;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♣️",
     "name": "club suit",
     "tags": [
+      "games & hobbies",
       "card",
       "club",
       "clubs",
@@ -733,22 +658,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1400,
     "slug": "spades",
-    "shortcodes": [
-      "spades",
-      "spade_suit"
+    "unicode": [
+      "U+2660",
+      "U+FE0F"
     ],
-    "unicode": "U+2660 U+FE0F",
     "htmlEntity": [
       "&#9824;&#65039;",
       "&#x2660;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♠️",
     "name": "spade suit",
     "tags": [
+      "games & hobbies",
       "card",
       "game",
       "spade",
@@ -760,21 +683,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1401,
     "slug": "aries",
-    "shortcodes": [
-      "aries"
+    "unicode": [
+      "U+2648"
     ],
-    "unicode": "U+2648",
     "htmlEntity": [
       "&#9800;",
       "&#x2648;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♈",
     "name": "Aries",
     "tags": [
+      "zodiac signs",
       "horoscope",
       "ram",
       "zodiac",
@@ -784,21 +705,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1402,
     "slug": "taurus",
-    "shortcodes": [
-      "taurus"
+    "unicode": [
+      "U+2649"
     ],
-    "unicode": "U+2649",
     "htmlEntity": [
       "&#9801;",
       "&#x2649;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♉",
     "name": "Taurus",
     "tags": [
+      "zodiac signs",
       "bull",
       "horoscope",
       "ox",
@@ -809,21 +728,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1403,
     "slug": "gemini",
-    "shortcodes": [
-      "gemini"
+    "unicode": [
+      "U+264A"
     ],
-    "unicode": "U+264A",
     "htmlEntity": [
       "&#9802;",
       "&#x264A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♊",
     "name": "Gemini",
     "tags": [
+      "zodiac signs",
       "horoscope",
       "twins",
       "zodiac",
@@ -833,21 +750,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1404,
     "slug": "cancer",
-    "shortcodes": [
-      "cancer"
+    "unicode": [
+      "U+264B"
     ],
-    "unicode": "U+264B",
     "htmlEntity": [
       "&#9803;",
       "&#x264B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♋",
     "name": "Cancer",
     "tags": [
+      "zodiac signs",
       "crab",
       "horoscope",
       "zodiac",
@@ -857,21 +772,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1405,
     "slug": "leo",
-    "shortcodes": [
-      "leo"
+    "unicode": [
+      "U+264C"
     ],
-    "unicode": "U+264C",
     "htmlEntity": [
       "&#9804;",
       "&#x264C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♌",
     "name": "Leo",
     "tags": [
+      "zodiac signs",
       "horoscope",
       "lion",
       "zodiac",
@@ -881,21 +794,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1406,
     "slug": "virgo",
-    "shortcodes": [
-      "virgo"
+    "unicode": [
+      "U+264D"
     ],
-    "unicode": "U+264D",
     "htmlEntity": [
       "&#9805;",
       "&#x264D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♍",
     "name": "Virgo",
     "tags": [
+      "zodiac signs",
       "horoscope",
       "zodiac",
       "virgo"
@@ -904,21 +815,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1407,
     "slug": "libra",
-    "shortcodes": [
-      "libra"
+    "unicode": [
+      "U+264E"
     ],
-    "unicode": "U+264E",
     "htmlEntity": [
       "&#9806;",
       "&#x264E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♎",
     "name": "Libra",
     "tags": [
+      "zodiac signs",
       "balance",
       "horoscope",
       "justice",
@@ -930,22 +839,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1408,
     "slug": "scorpius",
-    "shortcodes": [
-      "scorpius",
-      "scorpio"
+    "unicode": [
+      "U+264F"
     ],
-    "unicode": "U+264F",
     "htmlEntity": [
       "&#9807;",
       "&#x264F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♏",
     "name": "Scorpio",
     "tags": [
+      "zodiac signs",
       "scorpius",
       "horoscope",
       "scorpion",
@@ -956,21 +862,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1409,
     "slug": "sagittarius",
-    "shortcodes": [
-      "sagittarius"
+    "unicode": [
+      "U+2650"
     ],
-    "unicode": "U+2650",
     "htmlEntity": [
       "&#9808;",
       "&#x2650;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♐",
     "name": "Sagittarius",
     "tags": [
+      "zodiac signs",
       "archer",
       "horoscope",
       "zodiac",
@@ -980,21 +884,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1410,
     "slug": "capricorn",
-    "shortcodes": [
-      "capricorn"
+    "unicode": [
+      "U+2651"
     ],
-    "unicode": "U+2651",
     "htmlEntity": [
       "&#9809;",
       "&#x2651;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♑",
     "name": "Capricorn",
     "tags": [
+      "zodiac signs",
       "goat",
       "horoscope",
       "zodiac",
@@ -1004,21 +906,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1411,
     "slug": "aquarius",
-    "shortcodes": [
-      "aquarius"
+    "unicode": [
+      "U+2652"
     ],
-    "unicode": "U+2652",
     "htmlEntity": [
       "&#9810;",
       "&#x2652;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♒",
     "name": "Aquarius",
     "tags": [
+      "zodiac signs",
       "bearer",
       "horoscope",
       "water",
@@ -1029,21 +929,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1412,
     "slug": "pisces",
-    "shortcodes": [
-      "pisces"
+    "unicode": [
+      "U+2653"
     ],
-    "unicode": "U+2653",
     "htmlEntity": [
       "&#9811;",
       "&#x2653;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♓",
     "name": "Pisces",
     "tags": [
+      "zodiac signs",
       "fish",
       "horoscope",
       "zodiac",
@@ -1053,21 +951,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1413,
     "slug": "ophiuchus",
-    "shortcodes": [
-      "ophiuchus"
+    "unicode": [
+      "U+26CE"
     ],
-    "unicode": "U+26CE",
     "htmlEntity": [
       "&#9934;",
       "&#x26CE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛎",
     "name": "Ophiuchus",
     "tags": [
+      "zodiac signs",
       "bearer",
       "serpent",
       "snake",
@@ -1078,22 +974,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1414,
     "slug": "female_sign",
-    "shortcodes": [
-      "female_sign",
-      "female"
+    "unicode": [
+      "U+2640",
+      "U+FE0F"
     ],
-    "unicode": "U+2640 U+FE0F",
     "htmlEntity": [
       "&#9792;&#65039;",
       "&#x2640;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♀️",
     "name": "female sign",
     "tags": [
+      "gender signs",
       "female",
       "sign",
       "woman",
@@ -1103,22 +997,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1415,
     "slug": "male_sign",
-    "shortcodes": [
-      "male_sign",
-      "male"
+    "unicode": [
+      "U+2642",
+      "U+FE0F"
     ],
-    "unicode": "U+2642 U+FE0F",
     "htmlEntity": [
       "&#9794;&#65039;",
       "&#x2642;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♂️",
     "name": "male sign",
     "tags": [
+      "gender signs",
       "male",
       "man",
       "sign",
@@ -1128,21 +1020,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1416,
     "slug": "transgender_symbol",
-    "shortcodes": [
-      "transgender_symbol"
+    "unicode": [
+      "U+26A7",
+      "U+FE0F"
     ],
-    "unicode": "U+26A7 U+FE0F",
     "htmlEntity": [
       "&#9895;&#65039;",
       "&#x26A7;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚧️",
     "name": "transgender symbol",
     "tags": [
+      "gender signs",
       "symbol",
       "transgender",
       "transgender symbol"
@@ -1151,21 +1042,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1417,
     "slug": "thought_balloon",
-    "shortcodes": [
-      "thought_balloon"
+    "unicode": [
+      "U+1F4AD"
     ],
-    "unicode": "U+1F4AD",
     "htmlEntity": [
       "&#128173;",
       "&#x1F4AD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💭",
     "name": "thought balloon",
     "tags": [
+      "emotions",
       "balloon",
       "bubble",
       "cartoon",
@@ -1187,21 +1076,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1418,
     "slug": "right_anger_bubble",
-    "shortcodes": [
-      "right_anger_bubble"
+    "unicode": [
+      "U+1F5EF",
+      "U+FE0F"
     ],
-    "unicode": "U+1F5EF U+FE0F",
     "htmlEntity": [
       "&#128495;&#65039;",
       "&#x1F5EF;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗯️",
     "name": "right anger bubble",
     "tags": [
+      "emotions",
       "anger",
       "angry",
       "balloon",
@@ -1214,21 +1102,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1419,
     "slug": "speech_balloon",
-    "shortcodes": [
-      "speech_balloon"
+    "unicode": [
+      "U+1F4AC"
     ],
-    "unicode": "U+1F4AC",
     "htmlEntity": [
       "&#128172;",
       "&#x1F4AC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💬",
     "name": "speech balloon",
     "tags": [
+      "emotions",
       "balloon",
       "bubble",
       "comic",
@@ -1245,21 +1131,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1420,
     "slug": "left_speech_bubble",
-    "shortcodes": [
-      "left_speech_bubble"
+    "unicode": [
+      "U+1F5E8",
+      "U+FE0F"
     ],
-    "unicode": "U+1F5E8 U+FE0F",
     "htmlEntity": [
       "&#128488;&#65039;",
       "&#x1F5E8;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🗨️",
     "name": "left speech bubble",
     "tags": [
+      "emotions",
       "balloon",
       "bubble",
       "dialog",
@@ -1271,29 +1156,24 @@
     "group": "Symbols"
   },
   {
-    "id": 1421,
     "slug": "grey_exclamation",
-    "shortcodes": [
-      "grey_exclamation",
-      "white_exclamation",
-      "white_exclamation_mark"
+    "unicode": [
+      "U+2755"
     ],
-    "unicode": "U+2755",
     "htmlEntity": [
       "&#10069;",
       "&#x2755;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❕",
     "name": "white exclamation mark",
     "tags": [
+      "punctuation",
       "!",
       "bang",
       "exclamation",
       "mark",
       "outlined",
-      "punctuation",
       "white",
       "grey exclamation",
       "white exclamation",
@@ -1303,27 +1183,22 @@
     "group": "Symbols"
   },
   {
-    "id": 1422,
     "slug": "grey_question",
-    "shortcodes": [
-      "grey_question",
-      "white_question",
-      "white_question_mark"
+    "unicode": [
+      "U+2754"
     ],
-    "unicode": "U+2754",
     "htmlEntity": [
       "&#10068;",
       "&#x2754;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❔",
     "name": "white question mark",
     "tags": [
+      "punctuation",
       "?",
       "mark",
       "outlined",
-      "punctuation",
       "question",
       "white",
       "grey question",
@@ -1334,28 +1209,23 @@
     "group": "Symbols"
   },
   {
-    "id": 1423,
     "slug": "exclamation",
-    "shortcodes": [
-      "exclamation",
-      "heavy_exclamation_mark",
-      "red_exclamation_mark"
+    "unicode": [
+      "U+2757"
     ],
-    "unicode": "U+2757",
     "htmlEntity": [
       "&#10071;",
       "&#x2757;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❗",
     "name": "red exclamation mark",
     "tags": [
+      "punctuation",
       "!",
       "bang",
       "exclamation",
       "mark",
-      "punctuation",
       "red",
       "heavy exclamation mark",
       "red exclamation mark"
@@ -1364,25 +1234,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1424,
     "slug": "question",
-    "shortcodes": [
-      "question",
-      "red_question_mark"
+    "unicode": [
+      "U+2753"
     ],
-    "unicode": "U+2753",
     "htmlEntity": [
       "&#10067;",
       "&#x2753;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❓",
     "name": "red question mark",
     "tags": [
+      "punctuation",
       "?",
       "mark",
-      "punctuation",
       "question",
       "red",
       "red question mark"
@@ -1391,30 +1257,26 @@
     "group": "Symbols"
   },
   {
-    "id": 1425,
     "slug": "interrobang",
-    "shortcodes": [
-      "interrobang",
-      "exclamation_question",
-      "exclamation_question_mark"
+    "unicode": [
+      "U+2049",
+      "U+FE0F"
     ],
-    "unicode": "U+2049 U+FE0F",
     "htmlEntity": [
       "&#8265;&#65039;",
       "&#x2049;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⁉️",
     "name": "exclamation question mark",
     "tags": [
+      "punctuation",
       "!",
       "!?",
       "?",
       "exclamation",
       "interrobang",
       "mark",
-      "punctuation",
       "question",
       "exclamation question",
       "exclamation question mark"
@@ -1423,30 +1285,26 @@
     "group": "Symbols"
   },
   {
-    "id": 1426,
     "slug": "bangbang",
-    "shortcodes": [
-      "bangbang",
-      "double_exclamation",
-      "double_exclamation_mark"
+    "unicode": [
+      "U+203C",
+      "U+FE0F"
     ],
-    "unicode": "U+203C U+FE0F",
     "htmlEntity": [
       "&#8252;&#65039;",
       "&#x203C;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "‼️",
     "name": "double exclamation mark",
     "tags": [
+      "punctuation",
       "!",
       "!!",
       "bangbang",
       "double",
       "exclamation",
       "mark",
-      "punctuation",
       "double exclamation",
       "double exclamation mark"
     ],
@@ -1454,23 +1312,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1427,
     "slug": "o",
-    "shortcodes": [
-      "o",
-      "hollow_red_circle",
-      "red_o"
+    "unicode": [
+      "U+2B55"
     ],
-    "unicode": "U+2B55",
     "htmlEntity": [
       "&#11093;",
       "&#x2B55;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⭕",
     "name": "hollow red circle",
     "tags": [
+      "other symbols",
       "circle",
       "heavy",
       "hollow",
@@ -1484,22 +1338,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1428,
     "slug": "x",
-    "shortcodes": [
-      "x",
-      "cross_mark"
+    "unicode": [
+      "U+274C"
     ],
-    "unicode": "U+274C",
     "htmlEntity": [
       "&#10060;",
       "&#x274C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❌",
     "name": "cross mark",
     "tags": [
+      "other symbols",
       "cancel",
       "cross",
       "mark",
@@ -1513,22 +1364,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1429,
     "slug": "no_entry_sign",
-    "shortcodes": [
-      "no_entry_sign",
-      "prohibited"
+    "unicode": [
+      "U+1F6AB"
     ],
-    "unicode": "U+1F6AB",
     "htmlEntity": [
       "&#128683;",
       "&#x1F6AB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚫",
     "name": "prohibited",
     "tags": [
+      "warning symbols",
       "entry",
       "forbidden",
       "no",
@@ -1541,21 +1389,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1430,
     "slug": "no_bicycles",
-    "shortcodes": [
-      "no_bicycles"
+    "unicode": [
+      "U+1F6B3"
     ],
-    "unicode": "U+1F6B3",
     "htmlEntity": [
       "&#128691;",
       "&#x1F6B3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚳",
     "name": "no bicycles",
     "tags": [
+      "warning symbols",
       "bicycle",
       "bicycles",
       "bike",
@@ -1569,21 +1415,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1431,
     "slug": "no_smoking",
-    "shortcodes": [
-      "no_smoking"
+    "unicode": [
+      "U+1F6AD"
     ],
-    "unicode": "U+1F6AD",
     "htmlEntity": [
       "&#128685;",
       "&#x1F6AD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚭",
     "name": "no smoking",
     "tags": [
+      "warning symbols",
       "forbidden",
       "no",
       "not",
@@ -1596,22 +1440,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1432,
     "slug": "do_not_litter",
-    "shortcodes": [
-      "do_not_litter",
-      "no_littering"
+    "unicode": [
+      "U+1F6AF"
     ],
-    "unicode": "U+1F6AF",
     "htmlEntity": [
       "&#128687;",
       "&#x1F6AF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚯",
     "name": "no littering",
     "tags": [
+      "warning symbols",
       "forbidden",
       "litter",
       "littering",
@@ -1625,22 +1466,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1433,
     "slug": "non-potable_water",
-    "shortcodes": [
-      "non-potable_water",
-      "non_potable_water"
+    "unicode": [
+      "U+1F6B1"
     ],
-    "unicode": "U+1F6B1",
     "htmlEntity": [
       "&#128689;",
       "&#x1F6B1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚱",
     "name": "non-potable water",
     "tags": [
+      "warning symbols",
       "dry",
       "non-drinking",
       "non-potable",
@@ -1653,21 +1491,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1434,
     "slug": "no_pedestrians",
-    "shortcodes": [
-      "no_pedestrians"
+    "unicode": [
+      "U+1F6B7"
     ],
-    "unicode": "U+1F6B7",
     "htmlEntity": [
       "&#128695;",
       "&#x1F6B7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚷",
     "name": "no pedestrians",
     "tags": [
+      "warning symbols",
       "forbidden",
       "no",
       "not",
@@ -1680,21 +1516,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1435,
     "slug": "no_mobile_phones",
-    "shortcodes": [
-      "no_mobile_phones"
+    "unicode": [
+      "U+1F4F5"
     ],
-    "unicode": "U+1F4F5",
     "htmlEntity": [
       "&#128245;",
       "&#x1F4F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📵",
     "name": "no mobile phones",
     "tags": [
+      "warning symbols",
       "cell",
       "forbidden",
       "mobile",
@@ -1710,23 +1544,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1436,
     "slug": "underage",
-    "shortcodes": [
-      "underage",
-      "no_one_under_18",
-      "no_one_under_eighteen"
+    "unicode": [
+      "U+1F51E"
     ],
-    "unicode": "U+1F51E",
     "htmlEntity": [
       "&#128286;",
       "&#x1F51E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔞",
     "name": "no one under eighteen",
     "tags": [
+      "warning symbols",
       "18",
       "age",
       "eighteen",
@@ -1744,22 +1574,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1437,
     "slug": "no_bell",
-    "shortcodes": [
-      "no_bell",
-      "bell_with_slash"
+    "unicode": [
+      "U+1F515"
     ],
-    "unicode": "U+1F515",
     "htmlEntity": [
       "&#128277;",
       "&#x1F515;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔕",
     "name": "bell with slash",
     "tags": [
+      "sound",
       "bell",
       "forbidden",
       "mute",
@@ -1769,7 +1596,6 @@
       "quiet",
       "silent",
       "slash",
-      "sound",
       "no bell",
       "bell with slash"
     ],
@@ -1777,28 +1603,23 @@
     "group": "Symbols"
   },
   {
-    "id": 1438,
     "slug": "mute",
-    "shortcodes": [
-      "mute",
-      "no_sound",
-      "muted_speaker"
+    "unicode": [
+      "U+1F507"
     ],
-    "unicode": "U+1F507",
     "htmlEntity": [
       "&#128263;",
       "&#x1F507;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔇",
     "name": "muted speaker",
     "tags": [
+      "sound",
       "mute",
       "muted",
       "quiet",
       "silent",
-      "sound",
       "speaker",
       "no sound",
       "muted speaker"
@@ -1807,23 +1628,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1439,
     "slug": "a",
-    "shortcodes": [
-      "a",
-      "a_blood",
-      "a_button_blood_type"
+    "unicode": [
+      "U+1F170",
+      "U+FE0F"
     ],
-    "unicode": "U+1F170 U+FE0F",
     "htmlEntity": [
       "&#127344;&#65039;",
       "&#x1F170;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🅰️",
     "name": "A button (blood type)",
     "tags": [
+      "alphanumeric symbols",
       "blood",
       "button",
       "type",
@@ -1835,23 +1653,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1440,
     "slug": "ab",
-    "shortcodes": [
-      "ab",
-      "ab_blood",
-      "ab_button_blood_type"
+    "unicode": [
+      "U+1F18E"
     ],
-    "unicode": "U+1F18E",
     "htmlEntity": [
       "&#127374;",
       "&#x1F18E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆎",
     "name": "AB button (blood type)",
     "tags": [
+      "alphanumeric symbols",
       "ab",
       "blood",
       "button",
@@ -1863,23 +1677,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1441,
     "slug": "b",
-    "shortcodes": [
-      "b",
-      "b_blood",
-      "b_button_blood_type"
+    "unicode": [
+      "U+1F171",
+      "U+FE0F"
     ],
-    "unicode": "U+1F171 U+FE0F",
     "htmlEntity": [
       "&#127345;&#65039;",
       "&#x1F171;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🅱️",
     "name": "B button (blood type)",
     "tags": [
+      "alphanumeric symbols",
       "b",
       "blood",
       "button",
@@ -1891,24 +1702,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1442,
     "slug": "o2",
-    "shortcodes": [
-      "o2",
-      "o",
-      "o_blood",
-      "o_button_blood_type"
+    "unicode": [
+      "U+1F17E",
+      "U+FE0F"
     ],
-    "unicode": "U+1F17E U+FE0F",
     "htmlEntity": [
       "&#127358;&#65039;",
       "&#x1F17E;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🅾️",
     "name": "O button (blood type)",
     "tags": [
+      "alphanumeric symbols",
       "o",
       "blood",
       "button",
@@ -1921,22 +1728,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1443,
     "slug": "cl",
-    "shortcodes": [
-      "cl",
-      "cl_button"
+    "unicode": [
+      "U+1F191"
     ],
-    "unicode": "U+1F191",
     "htmlEntity": [
       "&#127377;",
       "&#x1F191;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆑",
     "name": "CL button",
     "tags": [
+      "alphanumeric symbols",
       "cl",
       "button",
       "cl button"
@@ -1945,22 +1749,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1444,
     "slug": "sos",
-    "shortcodes": [
-      "sos",
-      "sos_button"
+    "unicode": [
+      "U+1F198"
     ],
-    "unicode": "U+1F198",
     "htmlEntity": [
       "&#127384;",
       "&#x1F198;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆘",
     "name": "SOS button",
     "tags": [
+      "alphanumeric symbols",
       "sos",
       "button",
       "help",
@@ -1970,27 +1771,22 @@
     "group": "Symbols"
   },
   {
-    "id": 1445,
     "slug": "stop_sign",
-    "shortcodes": [
-      "stop_sign",
-      "octagonal_sign"
+    "unicode": [
+      "U+1F6D1"
     ],
-    "unicode": "U+1F6D1",
     "htmlEntity": [
       "&#128721;",
       "&#x1F6D1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛑",
     "name": "stop sign",
     "tags": [
+      "ground transportation",
       "octagonal",
       "sign",
       "stop",
-      "traffic",
-      "warning",
       "stop sign",
       "octagonal sign"
     ],
@@ -1998,21 +1794,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1446,
     "slug": "no_entry",
-    "shortcodes": [
-      "no_entry"
+    "unicode": [
+      "U+26D4"
     ],
-    "unicode": "U+26D4",
     "htmlEntity": [
       "&#9940;",
       "&#x26D4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛔",
     "name": "no entry",
     "tags": [
+      "warning symbols",
       "do",
       "entry",
       "fail",
@@ -2028,21 +1822,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1447,
     "slug": "name_badge",
-    "shortcodes": [
-      "name_badge"
+    "unicode": [
+      "U+1F4DB"
     ],
-    "unicode": "U+1F4DB",
     "htmlEntity": [
       "&#128219;",
       "&#x1F4DB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📛",
     "name": "name badge",
     "tags": [
+      "other symbols",
       "badge",
       "name",
       "name badge"
@@ -2051,22 +1843,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1448,
     "slug": "hotsprings",
-    "shortcodes": [
-      "hotsprings",
-      "hot_springs"
+    "unicode": [
+      "U+2668",
+      "U+FE0F"
     ],
-    "unicode": "U+2668 U+FE0F",
     "htmlEntity": [
       "&#9832;&#65039;",
       "&#x2668;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♨️",
     "name": "hot springs",
     "tags": [
+      "other places",
       "hot",
       "hotsprings",
       "springs",
@@ -2077,22 +1867,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1449,
     "slug": "anger",
-    "shortcodes": [
-      "anger",
-      "anger_symbol"
+    "unicode": [
+      "U+1F4A2"
     ],
-    "unicode": "U+1F4A2",
     "htmlEntity": [
       "&#128162;",
       "&#x1F4A2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💢",
     "name": "anger symbol",
     "tags": [
+      "emotions",
       "anger",
       "angry",
       "comic",
@@ -2105,22 +1892,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1450,
     "slug": "small_red_triangle_down",
-    "shortcodes": [
-      "small_red_triangle_down",
-      "red_triangle_pointed_down"
+    "unicode": [
+      "U+1F53B"
     ],
-    "unicode": "U+1F53B",
     "htmlEntity": [
       "&#128315;",
       "&#x1F53B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔻",
     "name": "red triangle pointed down",
     "tags": [
+      "shapes & colors",
       "down",
       "geometric",
       "pointed",
@@ -2133,22 +1917,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1451,
     "slug": "small_red_triangle",
-    "shortcodes": [
-      "small_red_triangle",
-      "red_triangle_pointed_up"
+    "unicode": [
+      "U+1F53A"
     ],
-    "unicode": "U+1F53A",
     "htmlEntity": [
       "&#128314;",
       "&#x1F53A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔺",
     "name": "red triangle pointed up",
     "tags": [
+      "shapes & colors",
       "geometric",
       "pointed",
       "red",
@@ -2161,23 +1942,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1452,
     "slug": "ideograph_advantage",
-    "shortcodes": [
-      "ideograph_advantage",
-      "ja_bargain",
-      "japanese_bargain_button"
+    "unicode": [
+      "U+1F250"
     ],
-    "unicode": "U+1F250",
     "htmlEntity": [
       "&#127568;",
       "&#x1F250;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🉐",
     "name": "Japanese “bargain” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "bargain",
       "button",
@@ -2190,23 +1967,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1453,
     "slug": "secret",
-    "shortcodes": [
-      "secret",
-      "ja_secret",
-      "japanese_secret_button"
+    "unicode": [
+      "U+3299",
+      "U+FE0F"
     ],
-    "unicode": "U+3299 U+FE0F",
     "htmlEntity": [
       "&#12953;&#65039;",
       "&#x3299;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "㊙️",
     "name": "Japanese “secret” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "ideograph",
@@ -2218,23 +1992,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1454,
     "slug": "congratulations",
-    "shortcodes": [
-      "congratulations",
-      "ja_congratulations",
-      "japanese_congratulations_button"
+    "unicode": [
+      "U+3297",
+      "U+FE0F"
     ],
-    "unicode": "U+3297 U+FE0F",
     "htmlEntity": [
       "&#12951;&#65039;",
       "&#x3297;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "㊗️",
     "name": "Japanese “congratulations” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "congratulations",
@@ -2246,23 +2017,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1455,
     "slug": "u5408",
-    "shortcodes": [
-      "u5408",
-      "ja_passing_grade",
-      "japanese_passing_grade_button"
+    "unicode": [
+      "U+1F234"
     ],
-    "unicode": "U+1F234",
     "htmlEntity": [
       "&#127540;",
       "&#x1F234;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈴",
     "name": "Japanese “passing grade” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "grade",
@@ -2276,23 +2043,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1456,
     "slug": "u6e80",
-    "shortcodes": [
-      "u6e80",
-      "ja_no_vacancy",
-      "japanese_no_vacancy_button"
+    "unicode": [
+      "U+1F235"
     ],
-    "unicode": "U+1F235",
     "htmlEntity": [
       "&#127541;",
       "&#x1F235;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈵",
     "name": "Japanese “no vacancy” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "ideograph",
@@ -2306,23 +2069,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1457,
     "slug": "u5272",
-    "shortcodes": [
-      "u5272",
-      "ja_discount",
-      "japanese_discount_button"
+    "unicode": [
+      "U+1F239"
     ],
-    "unicode": "U+1F239",
     "htmlEntity": [
       "&#127545;",
       "&#x1F239;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈹",
     "name": "Japanese “discount” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "discount",
@@ -2335,23 +2094,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1458,
     "slug": "u7981",
-    "shortcodes": [
-      "u7981",
-      "ja_prohibited",
-      "japanese_prohibited_button"
+    "unicode": [
+      "U+1F232"
     ],
-    "unicode": "U+1F232",
     "htmlEntity": [
       "&#127538;",
       "&#x1F232;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈲",
     "name": "Japanese “prohibited” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "ideograph",
@@ -2364,23 +2119,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1459,
     "slug": "accept",
-    "shortcodes": [
-      "accept",
-      "ja_acceptable",
-      "japanese_acceptable_button"
+    "unicode": [
+      "U+1F251"
     ],
-    "unicode": "U+1F251",
     "htmlEntity": [
       "&#127569;",
       "&#x1F251;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🉑",
     "name": "Japanese “acceptable” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "acceptable",
       "button",
@@ -2393,23 +2144,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1460,
     "slug": "u6709",
-    "shortcodes": [
-      "u6709",
-      "ja_not_free_of_carge",
-      "japanese_not_free_of_charge_button"
+    "unicode": [
+      "U+1F236"
     ],
-    "unicode": "U+1F236",
     "htmlEntity": [
       "&#127542;",
       "&#x1F236;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈶",
     "name": "Japanese “not free of charge” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "charge",
@@ -2424,23 +2171,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1461,
     "slug": "u7121",
-    "shortcodes": [
-      "u7121",
-      "ja_free_of_charge",
-      "japanese_free_of_charge_button"
+    "unicode": [
+      "U+1F21A"
     ],
-    "unicode": "U+1F21A",
     "htmlEntity": [
       "&#127514;",
       "&#x1F21A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈚",
     "name": "Japanese “free of charge” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "charge",
@@ -2454,23 +2197,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1462,
     "slug": "u7533",
-    "shortcodes": [
-      "u7533",
-      "ja_application",
-      "japanese_application_button"
+    "unicode": [
+      "U+1F238"
     ],
-    "unicode": "U+1F238",
     "htmlEntity": [
       "&#127544;",
       "&#x1F238;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈸",
     "name": "Japanese “application” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "application",
       "button",
@@ -2483,23 +2222,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1463,
     "slug": "u55b6",
-    "shortcodes": [
-      "u55b6",
-      "ja_open_for_business",
-      "japanese_open_for_business_button"
+    "unicode": [
+      "U+1F23A"
     ],
-    "unicode": "U+1F23A",
     "htmlEntity": [
       "&#127546;",
       "&#x1F23A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈺",
     "name": "Japanese “open for business” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "business",
       "button",
@@ -2513,23 +2248,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1464,
     "slug": "u6708",
-    "shortcodes": [
-      "u6708",
-      "ja_monthly_amount",
-      "japanese_monthly_amount_button"
+    "unicode": [
+      "U+1F237",
+      "U+FE0F"
     ],
-    "unicode": "U+1F237 U+FE0F",
     "htmlEntity": [
       "&#127543;&#65039;",
       "&#x1F237;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈷️",
     "name": "Japanese “monthly amount” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "amount",
       "button",
@@ -2543,22 +2275,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1465,
     "slug": "eight_pointed_black_star",
-    "shortcodes": [
-      "eight_pointed_black_star",
-      "eight_pointed_star"
+    "unicode": [
+      "U+2734",
+      "U+FE0F"
     ],
-    "unicode": "U+2734 U+FE0F",
     "htmlEntity": [
       "&#10036;&#65039;",
       "&#x2734;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✴️",
     "name": "eight-pointed star",
     "tags": [
+      "other symbols",
       "*",
       "eight-pointed",
       "star",
@@ -2569,21 +2299,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1466,
     "slug": "large_orange_diamond",
-    "shortcodes": [
-      "large_orange_diamond"
+    "unicode": [
+      "U+1F536"
     ],
-    "unicode": "U+1F536",
     "htmlEntity": [
       "&#128310;",
       "&#x1F536;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔶",
     "name": "large orange diamond",
     "tags": [
+      "shapes & colors",
       "diamond",
       "geometric",
       "large",
@@ -2594,21 +2322,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1467,
     "slug": "small_orange_diamond",
-    "shortcodes": [
-      "small_orange_diamond"
+    "unicode": [
+      "U+1F538"
     ],
-    "unicode": "U+1F538",
     "htmlEntity": [
       "&#128312;",
       "&#x1F538;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔸",
     "name": "small orange diamond",
     "tags": [
+      "shapes & colors",
       "diamond",
       "geometric",
       "orange",
@@ -2619,22 +2345,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1468,
     "slug": "high_brightness",
-    "shortcodes": [
-      "high_brightness",
-      "bright_button"
+    "unicode": [
+      "U+1F506"
     ],
-    "unicode": "U+1F506",
     "htmlEntity": [
       "&#128262;",
       "&#x1F506;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔆",
     "name": "bright button",
     "tags": [
+      "audio & video symbols",
       "bright",
       "brightness",
       "button",
@@ -2646,22 +2369,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1469,
     "slug": "low_brightness",
-    "shortcodes": [
-      "low_brightness",
-      "dim_button"
+    "unicode": [
+      "U+1F505"
     ],
-    "unicode": "U+1F505",
     "htmlEntity": [
       "&#128261;",
       "&#x1F505;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔅",
     "name": "dim button",
     "tags": [
+      "audio & video symbols",
       "brightness",
       "button",
       "dim",
@@ -2673,22 +2393,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1470,
     "slug": "vs",
-    "shortcodes": [
-      "vs",
-      "vs_button"
+    "unicode": [
+      "U+1F19A"
     ],
-    "unicode": "U+1F19A",
     "htmlEntity": [
       "&#127386;",
       "&#x1F19A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆚",
     "name": "VS button",
     "tags": [
+      "alphanumeric symbols",
       "vs",
       "button",
       "versus",
@@ -2698,21 +2415,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1471,
     "slug": "cinema",
-    "shortcodes": [
-      "cinema"
+    "unicode": [
+      "U+1F3A6"
     ],
-    "unicode": "U+1F3A6",
     "htmlEntity": [
       "&#127910;",
       "&#x1F3A6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎦",
     "name": "cinema",
     "tags": [
+      "audio & video symbols",
       "camera",
       "film",
       "movie",
@@ -2722,22 +2437,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1472,
     "slug": "signal_strength",
-    "shortcodes": [
-      "signal_strength",
-      "antenna_bars"
+    "unicode": [
+      "U+1F4F6"
     ],
-    "unicode": "U+1F4F6",
     "htmlEntity": [
       "&#128246;",
       "&#x1F4F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📶",
     "name": "antenna bars",
     "tags": [
+      "audio & video symbols",
       "antenna",
       "bar",
       "bars",
@@ -2754,22 +2466,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1473,
     "slug": "repeat",
-    "shortcodes": [
-      "repeat",
-      "repeat_button"
+    "unicode": [
+      "U+1F501"
     ],
-    "unicode": "U+1F501",
     "htmlEntity": [
       "&#128257;",
       "&#x1F501;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔁",
     "name": "repeat button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "clockwise",
@@ -2780,22 +2489,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1474,
     "slug": "repeat_one",
-    "shortcodes": [
-      "repeat_one",
-      "repeat_single_button"
+    "unicode": [
+      "U+1F502"
     ],
-    "unicode": "U+1F502",
     "htmlEntity": [
       "&#128258;",
       "&#x1F502;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔂",
     "name": "repeat single button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "clockwise",
@@ -2809,23 +2515,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1475,
     "slug": "twisted_rightwards_arrows",
-    "shortcodes": [
-      "twisted_rightwards_arrows",
-      "shuffle",
-      "shuffle_tracks_button"
+    "unicode": [
+      "U+1F500"
     ],
-    "unicode": "U+1F500",
     "htmlEntity": [
       "&#128256;",
       "&#x1F500;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔀",
     "name": "shuffle tracks button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "crossed",
@@ -2838,23 +2540,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1476,
     "slug": "arrow_forward",
-    "shortcodes": [
-      "arrow_forward",
-      "play",
-      "play_button"
+    "unicode": [
+      "U+25B6",
+      "U+FE0F"
     ],
-    "unicode": "U+25B6 U+FE0F",
     "htmlEntity": [
       "&#9654;&#65039;",
       "&#x25B6;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "▶️",
     "name": "play button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "play",
@@ -2867,22 +2566,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1477,
     "slug": "fast_forward",
-    "shortcodes": [
-      "fast_forward",
-      "fast_forward_button"
+    "unicode": [
+      "U+23E9"
     ],
-    "unicode": "U+23E9",
     "htmlEntity": [
       "&#9193;",
       "&#x23E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏩",
     "name": "fast-forward button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "double",
@@ -2896,22 +2592,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1478,
     "slug": "next_track_button",
-    "shortcodes": [
-      "next_track_button",
-      "next_track"
+    "unicode": [
+      "U+23ED",
+      "U+FE0F"
     ],
-    "unicode": "U+23ED U+FE0F",
     "htmlEntity": [
       "&#9197;&#65039;",
       "&#x23ED;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏭️",
     "name": "next track button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "next",
@@ -2925,22 +2619,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1479,
     "slug": "play_or_pause_button",
-    "shortcodes": [
-      "play_or_pause_button",
-      "play_pause"
+    "unicode": [
+      "U+23EF",
+      "U+FE0F"
     ],
-    "unicode": "U+23EF U+FE0F",
     "htmlEntity": [
       "&#9199;&#65039;",
       "&#x23EF;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏯️",
     "name": "play or pause button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "pause",
@@ -2954,23 +2646,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1480,
     "slug": "arrow_backward",
-    "shortcodes": [
-      "arrow_backward",
-      "reverse",
-      "reverse_button"
+    "unicode": [
+      "U+25C0",
+      "U+FE0F"
     ],
-    "unicode": "U+25C0 U+FE0F",
     "htmlEntity": [
       "&#9664;&#65039;",
       "&#x25C0;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "◀️",
     "name": "reverse button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "left",
@@ -2983,23 +2672,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1481,
     "slug": "rewind",
-    "shortcodes": [
-      "rewind",
-      "fast_reverse",
-      "fast_reverse_button"
+    "unicode": [
+      "U+23EA"
     ],
-    "unicode": "U+23EA",
     "htmlEntity": [
       "&#9194;",
       "&#x23EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏪",
     "name": "fast reverse button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "double",
@@ -3013,23 +2698,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1482,
     "slug": "previous_track_button",
-    "shortcodes": [
-      "previous_track_button",
-      "previous_track",
-      "last_track_button"
+    "unicode": [
+      "U+23EE",
+      "U+FE0F"
     ],
-    "unicode": "U+23EE U+FE0F",
     "htmlEntity": [
       "&#9198;&#65039;",
       "&#x23EE;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏮️",
     "name": "last track button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "last",
@@ -3045,23 +2727,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1483,
     "slug": "arrow_up_small",
-    "shortcodes": [
-      "arrow_up_small",
-      "up",
-      "upwards_button"
+    "unicode": [
+      "U+1F53C"
     ],
-    "unicode": "U+1F53C",
     "htmlEntity": [
       "&#128316;",
       "&#x1F53C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔼",
     "name": "upwards button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "red",
@@ -3074,23 +2752,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1484,
     "slug": "arrow_double_up",
-    "shortcodes": [
-      "arrow_double_up",
-      "fast_up",
-      "fast_up_button"
+    "unicode": [
+      "U+23EB"
     ],
-    "unicode": "U+23EB",
     "htmlEntity": [
       "&#9195;",
       "&#x23EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏫",
     "name": "fast up button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "double",
@@ -3104,23 +2778,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1485,
     "slug": "arrow_down_small",
-    "shortcodes": [
-      "arrow_down_small",
-      "down",
-      "downwards_button"
+    "unicode": [
+      "U+1F53D"
     ],
-    "unicode": "U+1F53D",
     "htmlEntity": [
       "&#128317;",
       "&#x1F53D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔽",
     "name": "downwards button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "down",
@@ -3133,23 +2803,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1486,
     "slug": "arrow_double_down",
-    "shortcodes": [
-      "arrow_double_down",
-      "fast_down",
-      "fast_down_button"
+    "unicode": [
+      "U+23EC"
     ],
-    "unicode": "U+23EC",
     "htmlEntity": [
       "&#9196;",
       "&#x23EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏬",
     "name": "fast down button",
     "tags": [
+      "audio & video symbols",
       "arrow",
       "button",
       "double",
@@ -3163,22 +2829,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1487,
     "slug": "pause_button",
-    "shortcodes": [
-      "pause_button",
-      "pause"
+    "unicode": [
+      "U+23F8",
+      "U+FE0F"
     ],
-    "unicode": "U+23F8 U+FE0F",
     "htmlEntity": [
       "&#9208;&#65039;",
       "&#x23F8;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏸️",
     "name": "pause button",
     "tags": [
+      "audio & video symbols",
       "bar",
       "button",
       "double",
@@ -3190,22 +2854,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1488,
     "slug": "stop_button",
-    "shortcodes": [
-      "stop_button",
-      "stop"
+    "unicode": [
+      "U+23F9",
+      "U+FE0F"
     ],
-    "unicode": "U+23F9 U+FE0F",
     "htmlEntity": [
       "&#9209;&#65039;",
       "&#x23F9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏹️",
     "name": "stop button",
     "tags": [
+      "audio & video symbols",
       "button",
       "square",
       "stop",
@@ -3215,22 +2877,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1489,
     "slug": "record_button",
-    "shortcodes": [
-      "record_button",
-      "record"
+    "unicode": [
+      "U+23FA",
+      "U+FE0F"
     ],
-    "unicode": "U+23FA U+FE0F",
     "htmlEntity": [
       "&#9210;&#65039;",
       "&#x23FA;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏺️",
     "name": "record button",
     "tags": [
+      "audio & video symbols",
       "button",
       "circle",
       "record",
@@ -3240,22 +2900,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1490,
     "slug": "eject_button",
-    "shortcodes": [
-      "eject_button",
-      "eject"
+    "unicode": [
+      "U+23CF",
+      "U+FE0F"
     ],
-    "unicode": "U+23CF U+FE0F",
     "htmlEntity": [
       "&#9167;&#65039;",
       "&#x23CF;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⏏️",
     "name": "eject button",
     "tags": [
+      "audio & video symbols",
       "button",
       "eject",
       "eject button"
@@ -3264,21 +2922,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1491,
     "slug": "mobile_phone_off",
-    "shortcodes": [
-      "mobile_phone_off"
+    "unicode": [
+      "U+1F4F4"
     ],
-    "unicode": "U+1F4F4",
     "htmlEntity": [
       "&#128244;",
       "&#x1F4F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📴",
     "name": "mobile phone off",
     "tags": [
+      "audio & video symbols",
       "cell",
       "mobile",
       "off",
@@ -3290,21 +2946,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1492,
     "slug": "wireless",
-    "shortcodes": [
-      "wireless"
+    "unicode": [
+      "U+1F6DC"
     ],
-    "unicode": "U+1F6DC",
     "htmlEntity": [
       "&#128732;",
       "&#x1F6DC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛜",
     "name": "wireless",
     "tags": [
+      "audio & video symbols",
       "broadband",
       "computer",
       "connectivity",
@@ -3322,21 +2976,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1493,
     "slug": "vibration_mode",
-    "shortcodes": [
-      "vibration_mode"
+    "unicode": [
+      "U+1F4F3"
     ],
-    "unicode": "U+1F4F3",
     "htmlEntity": [
       "&#128243;",
       "&#x1F4F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📳",
     "name": "vibration mode",
     "tags": [
+      "audio & video symbols",
       "cell",
       "communication",
       "mobile",
@@ -3350,30 +3002,25 @@
     "group": "Symbols"
   },
   {
-    "id": 1494,
     "slug": "calling",
-    "shortcodes": [
-      "calling",
-      "mobile_phone_arrow",
-      "mobile_phone_with_arrow"
+    "unicode": [
+      "U+1F4F2"
     ],
-    "unicode": "U+1F4F2",
     "htmlEntity": [
       "&#128242;",
       "&#x1F4F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "📲",
     "name": "mobile phone with arrow",
     "tags": [
+      "phone",
       "arrow",
       "build",
       "call",
       "cell",
       "communication",
       "mobile",
-      "phone",
       "receive",
       "telephone",
       "calling",
@@ -3384,21 +3031,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1495,
     "slug": "radioactive",
-    "shortcodes": [
-      "radioactive"
+    "unicode": [
+      "U+2622",
+      "U+FE0F"
     ],
-    "unicode": "U+2622 U+FE0F",
     "htmlEntity": [
       "&#9762;&#65039;",
       "&#x2622;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☢️",
     "name": "radioactive",
     "tags": [
+      "warning symbols",
       "sign",
       "radioactive"
     ],
@@ -3406,21 +3052,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1496,
     "slug": "biohazard",
-    "shortcodes": [
-      "biohazard"
+    "unicode": [
+      "U+2623",
+      "U+FE0F"
     ],
-    "unicode": "U+2623 U+FE0F",
     "htmlEntity": [
       "&#9763;&#65039;",
       "&#x2623;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☣️",
     "name": "biohazard",
     "tags": [
+      "warning symbols",
       "sign",
       "biohazard"
     ],
@@ -3428,21 +3073,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1497,
     "slug": "warning",
-    "shortcodes": [
-      "warning"
+    "unicode": [
+      "U+26A0",
+      "U+FE0F"
     ],
-    "unicode": "U+26A0 U+FE0F",
     "htmlEntity": [
       "&#9888;&#65039;",
       "&#x26A0;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚠️",
     "name": "warning",
     "tags": [
+      "warning symbols",
       "caution",
       "warning"
     ],
@@ -3450,21 +3094,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1498,
     "slug": "children_crossing",
-    "shortcodes": [
-      "children_crossing"
+    "unicode": [
+      "U+1F6B8"
     ],
-    "unicode": "U+1F6B8",
     "htmlEntity": [
       "&#128696;",
       "&#x1F6B8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚸",
     "name": "children crossing",
     "tags": [
+      "warning symbols",
       "child",
       "children",
       "crossing",
@@ -3476,22 +3118,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1499,
     "slug": "fleur_de_lis",
-    "shortcodes": [
-      "fleur_de_lis",
-      "fleur-de-lis"
+    "unicode": [
+      "U+269C",
+      "U+FE0F"
     ],
-    "unicode": "U+269C U+FE0F",
     "htmlEntity": [
       "&#9884;&#65039;",
       "&#x269C;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚜️",
     "name": "fleur-de-lis",
     "tags": [
+      "other symbols",
       "knights",
       "fleur de lis",
       "fleur-de-lis"
@@ -3500,22 +3140,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1500,
     "slug": "trident",
-    "shortcodes": [
-      "trident",
-      "trident_emblem"
+    "unicode": [
+      "U+1F531"
     ],
-    "unicode": "U+1F531",
     "htmlEntity": [
       "&#128305;",
       "&#x1F531;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔱",
     "name": "trident emblem",
     "tags": [
+      "other symbols",
       "anchor",
       "emblem",
       "poseidon",
@@ -3528,21 +3165,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1501,
     "slug": "part_alternation_mark",
-    "shortcodes": [
-      "part_alternation_mark"
+    "unicode": [
+      "U+303D",
+      "U+FE0F"
     ],
-    "unicode": "U+303D U+FE0F",
     "htmlEntity": [
       "&#12349;&#65039;",
       "&#x303D;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "〽️",
     "name": "part alternation mark",
     "tags": [
+      "other symbols",
       "alternation",
       "mark",
       "part",
@@ -3552,22 +3188,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1502,
     "slug": "beginner",
-    "shortcodes": [
-      "beginner",
-      "japanese_symbol_for_beginner"
+    "unicode": [
+      "U+1F530"
     ],
-    "unicode": "U+1F530",
     "htmlEntity": [
       "&#128304;",
       "&#x1F530;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔰",
     "name": "Japanese symbol for beginner",
     "tags": [
+      "other symbols",
       "japanese",
       "beginner",
       "chevron",
@@ -3582,21 +3215,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1503,
     "slug": "eight_spoked_asterisk",
-    "shortcodes": [
-      "eight_spoked_asterisk"
+    "unicode": [
+      "U+2733",
+      "U+FE0F"
     ],
-    "unicode": "U+2733 U+FE0F",
     "htmlEntity": [
       "&#10035;&#65039;",
       "&#x2733;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✳️",
     "name": "eight-spoked asterisk",
     "tags": [
+      "other symbols",
       "*",
       "asterisk",
       "eight-spoked",
@@ -3606,21 +3238,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1504,
     "slug": "sparkle",
-    "shortcodes": [
-      "sparkle"
+    "unicode": [
+      "U+2747",
+      "U+FE0F"
     ],
-    "unicode": "U+2747 U+FE0F",
     "htmlEntity": [
       "&#10055;&#65039;",
       "&#x2747;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❇️",
     "name": "sparkle",
     "tags": [
+      "other symbols",
       "*",
       "sparkle"
     ],
@@ -3628,22 +3259,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1505,
     "slug": "recycle",
-    "shortcodes": [
-      "recycle",
-      "recycling_symbol"
+    "unicode": [
+      "U+267B",
+      "U+FE0F"
     ],
-    "unicode": "U+267B U+FE0F",
     "htmlEntity": [
       "&#9851;&#65039;",
       "&#x267B;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♻️",
     "name": "recycling symbol",
     "tags": [
+      "other symbols",
       "recycle",
       "recycling",
       "symbol",
@@ -3653,21 +3282,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1506,
     "slug": "currency_exchange",
-    "shortcodes": [
-      "currency_exchange"
+    "unicode": [
+      "U+1F4B1"
     ],
-    "unicode": "U+1F4B1",
     "htmlEntity": [
       "&#128177;",
       "&#x1F4B1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💱",
     "name": "currency exchange",
     "tags": [
+      "currencies",
       "bank",
       "currency",
       "exchange",
@@ -3678,21 +3305,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1507,
     "slug": "heavy_dollar_sign",
-    "shortcodes": [
-      "heavy_dollar_sign"
+    "unicode": [
+      "U+1F4B2"
     ],
-    "unicode": "U+1F4B2",
     "htmlEntity": [
       "&#128178;",
       "&#x1F4B2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💲",
     "name": "heavy dollar sign",
     "tags": [
+      "currencies",
       "billion",
       "cash",
       "charge",
@@ -3709,22 +3334,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1508,
     "slug": "chart",
-    "shortcodes": [
-      "chart",
-      "chart_increasing_with_yen"
+    "unicode": [
+      "U+1F4B9"
     ],
-    "unicode": "U+1F4B9",
     "htmlEntity": [
       "&#128185;",
       "&#x1F4B9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💹",
     "name": "chart increasing with yen",
     "tags": [
+      "money",
       "bank",
       "chart",
       "currency",
@@ -3732,7 +3354,6 @@
       "growth",
       "increasing",
       "market",
-      "money",
       "rise",
       "trend",
       "upward",
@@ -3743,23 +3364,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1509,
     "slug": "u6307",
-    "shortcodes": [
-      "u6307",
-      "ja_reserved",
-      "japanese_reserved_button"
+    "unicode": [
+      "U+1F22F"
     ],
-    "unicode": "U+1F22F",
     "htmlEntity": [
       "&#127535;",
       "&#x1F22F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈯",
     "name": "Japanese “reserved” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "ideograph",
@@ -3772,22 +3389,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1510,
     "slug": "negative_squared_cross_mark",
-    "shortcodes": [
-      "negative_squared_cross_mark",
-      "cross_mark_button"
+    "unicode": [
+      "U+274E"
     ],
-    "unicode": "U+274E",
     "htmlEntity": [
       "&#10062;",
       "&#x274E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❎",
     "name": "cross mark button",
     "tags": [
+      "other symbols",
       "button",
       "cross",
       "mark",
@@ -3803,22 +3417,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1511,
     "slug": "white_check_mark",
-    "shortcodes": [
-      "white_check_mark",
-      "check_mark_button"
+    "unicode": [
+      "U+2705"
     ],
-    "unicode": "U+2705",
     "htmlEntity": [
       "&#9989;",
       "&#x2705;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✅",
     "name": "check mark button",
     "tags": [
+      "other symbols",
       "button",
       "check",
       "checked",
@@ -3837,22 +3448,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1512,
     "slug": "heavy_check_mark",
-    "shortcodes": [
-      "heavy_check_mark",
-      "check_mark"
+    "unicode": [
+      "U+2714",
+      "U+FE0F"
     ],
-    "unicode": "U+2714 U+FE0F",
     "htmlEntity": [
       "&#10004;&#65039;",
       "&#x2714;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✔️",
     "name": "check mark",
     "tags": [
+      "other symbols",
       "check",
       "checked",
       "checkmark",
@@ -3868,22 +3477,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1513,
     "slug": "ballot_box_with_check",
-    "shortcodes": [
-      "ballot_box_with_check",
-      "check_box_with_check"
+    "unicode": [
+      "U+2611",
+      "U+FE0F"
     ],
-    "unicode": "U+2611 U+FE0F",
     "htmlEntity": [
       "&#9745;&#65039;",
       "&#x2611;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☑️",
     "name": "check box with check",
     "tags": [
+      "other symbols",
       "ballot",
       "box",
       "check",
@@ -3899,22 +3506,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1514,
     "slug": "arrow_up",
-    "shortcodes": [
-      "arrow_up",
-      "up_arrow"
+    "unicode": [
+      "U+2B06",
+      "U+FE0F"
     ],
-    "unicode": "U+2B06 U+FE0F",
     "htmlEntity": [
       "&#11014;&#65039;",
       "&#x2B06;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⬆️",
     "name": "up arrow",
     "tags": [
+      "arrows",
       "arrow",
       "cardinal",
       "direction",
@@ -3927,22 +3532,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1515,
     "slug": "arrow_upper_right",
-    "shortcodes": [
-      "arrow_upper_right",
-      "up_right_arrow"
+    "unicode": [
+      "U+2197",
+      "U+FE0F"
     ],
-    "unicode": "U+2197 U+FE0F",
     "htmlEntity": [
       "&#8599;&#65039;",
       "&#x2197;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↗️",
     "name": "up-right arrow",
     "tags": [
+      "arrows",
       "arrow",
       "direction",
       "intercardinal",
@@ -3955,22 +3558,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1516,
     "slug": "arrow_right",
-    "shortcodes": [
-      "arrow_right",
-      "right_arrow"
+    "unicode": [
+      "U+27A1",
+      "U+FE0F"
     ],
-    "unicode": "U+27A1 U+FE0F",
     "htmlEntity": [
       "&#10145;&#65039;",
       "&#x27A1;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➡️",
     "name": "right arrow",
     "tags": [
+      "arrows",
       "arrow",
       "cardinal",
       "direction",
@@ -3983,22 +3584,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1517,
     "slug": "arrow_lower_right",
-    "shortcodes": [
-      "arrow_lower_right",
-      "down_right_arrow"
+    "unicode": [
+      "U+2198",
+      "U+FE0F"
     ],
-    "unicode": "U+2198 U+FE0F",
     "htmlEntity": [
       "&#8600;&#65039;",
       "&#x2198;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↘️",
     "name": "down-right arrow",
     "tags": [
+      "arrows",
       "arrow",
       "direction",
       "down-right",
@@ -4011,22 +3610,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1518,
     "slug": "arrow_down",
-    "shortcodes": [
-      "arrow_down",
-      "down_arrow"
+    "unicode": [
+      "U+2B07",
+      "U+FE0F"
     ],
-    "unicode": "U+2B07 U+FE0F",
     "htmlEntity": [
       "&#11015;&#65039;",
       "&#x2B07;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⬇️",
     "name": "down arrow",
     "tags": [
+      "arrows",
       "arrow",
       "cardinal",
       "direction",
@@ -4039,22 +3636,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1519,
     "slug": "arrow_lower_left",
-    "shortcodes": [
-      "arrow_lower_left",
-      "down_left_arrow"
+    "unicode": [
+      "U+2199",
+      "U+FE0F"
     ],
-    "unicode": "U+2199 U+FE0F",
     "htmlEntity": [
       "&#8601;&#65039;",
       "&#x2199;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↙️",
     "name": "down-left arrow",
     "tags": [
+      "arrows",
       "arrow",
       "direction",
       "down-left",
@@ -4067,22 +3662,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1520,
     "slug": "arrow_left",
-    "shortcodes": [
-      "arrow_left",
-      "left_arrow"
+    "unicode": [
+      "U+2B05",
+      "U+FE0F"
     ],
-    "unicode": "U+2B05 U+FE0F",
     "htmlEntity": [
       "&#11013;&#65039;",
       "&#x2B05;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⬅️",
     "name": "left arrow",
     "tags": [
+      "arrows",
       "arrow",
       "cardinal",
       "direction",
@@ -4095,22 +3688,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1521,
     "slug": "arrow_upper_left",
-    "shortcodes": [
-      "arrow_upper_left",
-      "up_left_arrow"
+    "unicode": [
+      "U+2196",
+      "U+FE0F"
     ],
-    "unicode": "U+2196 U+FE0F",
     "htmlEntity": [
       "&#8598;&#65039;",
       "&#x2196;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↖️",
     "name": "up-left arrow",
     "tags": [
+      "arrows",
       "arrow",
       "direction",
       "intercardinal",
@@ -4123,22 +3714,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1522,
     "slug": "arrow_up_down",
-    "shortcodes": [
-      "arrow_up_down",
-      "up_down_arrow"
+    "unicode": [
+      "U+2195",
+      "U+FE0F"
     ],
-    "unicode": "U+2195 U+FE0F",
     "htmlEntity": [
       "&#8597;&#65039;",
       "&#x2195;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↕️",
     "name": "up-down arrow",
     "tags": [
+      "arrows",
       "arrow",
       "up-down",
       "arrow up down",
@@ -4148,21 +3737,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1523,
     "slug": "left_right_arrow",
-    "shortcodes": [
-      "left_right_arrow"
+    "unicode": [
+      "U+2194",
+      "U+FE0F"
     ],
-    "unicode": "U+2194 U+FE0F",
     "htmlEntity": [
       "&#8596;&#65039;",
       "&#x2194;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↔️",
     "name": "left-right arrow",
     "tags": [
+      "arrows",
       "arrow",
       "left-right",
       "left right arrow"
@@ -4171,23 +3759,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1524,
     "slug": "leftwards_arrow_with_hook",
-    "shortcodes": [
-      "leftwards_arrow_with_hook",
-      "arrow_left_hook",
-      "right_arrow_curving_left"
+    "unicode": [
+      "U+21A9",
+      "U+FE0F"
     ],
-    "unicode": "U+21A9 U+FE0F",
     "htmlEntity": [
       "&#8617;&#65039;",
       "&#x21A9;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↩️",
     "name": "right arrow curving left",
     "tags": [
+      "arrows",
       "arrow",
       "curving",
       "left",
@@ -4200,23 +3785,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1525,
     "slug": "arrow_right_hook",
-    "shortcodes": [
-      "arrow_right_hook",
-      "rightwards_arrow_with_hook",
-      "left_arrow_curving_right"
+    "unicode": [
+      "U+21AA",
+      "U+FE0F"
     ],
-    "unicode": "U+21AA U+FE0F",
     "htmlEntity": [
       "&#8618;&#65039;",
       "&#x21AA;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "↪️",
     "name": "left arrow curving right",
     "tags": [
+      "arrows",
       "arrow",
       "curving",
       "left",
@@ -4229,22 +3811,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1526,
     "slug": "arrow_heading_up",
-    "shortcodes": [
-      "arrow_heading_up",
-      "right_arrow_curving_up"
+    "unicode": [
+      "U+2934",
+      "U+FE0F"
     ],
-    "unicode": "U+2934 U+FE0F",
     "htmlEntity": [
       "&#10548;&#65039;",
       "&#x2934;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⤴️",
     "name": "right arrow curving up",
     "tags": [
+      "arrows",
       "arrow",
       "curving",
       "right",
@@ -4256,22 +3836,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1527,
     "slug": "arrow_heading_down",
-    "shortcodes": [
-      "arrow_heading_down",
-      "right_arrow_curving_down"
+    "unicode": [
+      "U+2935",
+      "U+FE0F"
     ],
-    "unicode": "U+2935 U+FE0F",
     "htmlEntity": [
       "&#10549;&#65039;",
       "&#x2935;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⤵️",
     "name": "right arrow curving down",
     "tags": [
+      "arrows",
       "arrow",
       "curving",
       "down",
@@ -4283,25 +3861,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1528,
     "slug": "arrows_clockwise",
-    "shortcodes": [
-      "arrows_clockwise",
-      "clockwise",
-      "clockwise_vertical_arrows"
+    "unicode": [
+      "U+1F503"
     ],
-    "unicode": "U+1F503",
     "htmlEntity": [
       "&#128259;",
       "&#x1F503;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔃",
     "name": "clockwise vertical arrows",
     "tags": [
-      "arrow",
       "arrows",
+      "arrow",
       "clockwise",
       "refresh",
       "reload",
@@ -4313,27 +3886,22 @@
     "group": "Symbols"
   },
   {
-    "id": 1529,
     "slug": "arrows_counterclockwise",
-    "shortcodes": [
-      "arrows_counterclockwise",
-      "counterclockwise",
-      "counterclockwise_arrows_button"
+    "unicode": [
+      "U+1F504"
     ],
-    "unicode": "U+1F504",
     "htmlEntity": [
       "&#128260;",
       "&#x1F504;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔄",
     "name": "counterclockwise arrows button",
     "tags": [
+      "arrows",
       "again",
       "anticlockwise",
       "arrow",
-      "arrows",
       "button",
       "counterclockwise",
       "deja",
@@ -4347,22 +3915,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1530,
     "slug": "back",
-    "shortcodes": [
-      "back",
-      "back_arrow"
+    "unicode": [
+      "U+1F519"
     ],
-    "unicode": "U+1F519",
     "htmlEntity": [
       "&#128281;",
       "&#x1F519;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔙",
     "name": "BACK arrow",
     "tags": [
+      "arrows",
       "back",
       "arrow",
       "back arrow"
@@ -4371,22 +3936,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1531,
     "slug": "on",
-    "shortcodes": [
-      "on",
-      "on_arrow"
+    "unicode": [
+      "U+1F51B"
     ],
-    "unicode": "U+1F51B",
     "htmlEntity": [
       "&#128283;",
       "&#x1F51B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔛",
     "name": "ON! arrow",
     "tags": [
+      "arrows",
       "on!",
       "arrow",
       "mark",
@@ -4397,22 +3959,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1532,
     "slug": "top",
-    "shortcodes": [
-      "top",
-      "top_arrow"
+    "unicode": [
+      "U+1F51D"
     ],
-    "unicode": "U+1F51D",
     "htmlEntity": [
       "&#128285;",
       "&#x1F51D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔝",
     "name": "TOP arrow",
     "tags": [
+      "arrows",
       "top",
       "arrow",
       "homie",
@@ -4423,22 +3982,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1533,
     "slug": "end",
-    "shortcodes": [
-      "end",
-      "end_arrow"
+    "unicode": [
+      "U+1F51A"
     ],
-    "unicode": "U+1F51A",
     "htmlEntity": [
       "&#128282;",
       "&#x1F51A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔚",
     "name": "END arrow",
     "tags": [
+      "arrows",
       "end",
       "arrow",
       "end arrow"
@@ -4447,22 +4003,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1534,
     "slug": "soon",
-    "shortcodes": [
-      "soon",
-      "soon_arrow"
+    "unicode": [
+      "U+1F51C"
     ],
-    "unicode": "U+1F51C",
     "htmlEntity": [
       "&#128284;",
       "&#x1F51C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔜",
     "name": "SOON arrow",
     "tags": [
+      "arrows",
       "soon",
       "arrow",
       "brb",
@@ -4473,22 +4026,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1535,
     "slug": "new",
-    "shortcodes": [
-      "new",
-      "new_button"
+    "unicode": [
+      "U+1F195"
     ],
-    "unicode": "U+1F195",
     "htmlEntity": [
       "&#127381;",
       "&#x1F195;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆕",
     "name": "NEW button",
     "tags": [
+      "alphanumeric symbols",
       "new",
       "button",
       "new button"
@@ -4497,22 +4047,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1536,
     "slug": "free",
-    "shortcodes": [
-      "free",
-      "free_button"
+    "unicode": [
+      "U+1F193"
     ],
-    "unicode": "U+1F193",
     "htmlEntity": [
       "&#127379;",
       "&#x1F193;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆓",
     "name": "FREE button",
     "tags": [
+      "alphanumeric symbols",
       "free",
       "button",
       "free button"
@@ -4521,23 +4068,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1537,
     "slug": "up",
-    "shortcodes": [
-      "up",
-      "up2",
-      "up_button"
+    "unicode": [
+      "U+1F199"
     ],
-    "unicode": "U+1F199",
     "htmlEntity": [
       "&#127385;",
       "&#x1F199;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆙",
     "name": "UP! button",
     "tags": [
+      "alphanumeric symbols",
       "up",
       "up!",
       "button",
@@ -4549,22 +4092,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1538,
     "slug": "ok",
-    "shortcodes": [
-      "ok",
-      "ok_button"
+    "unicode": [
+      "U+1F197"
     ],
-    "unicode": "U+1F197",
     "htmlEntity": [
       "&#127383;",
       "&#x1F197;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆗",
     "name": "OK button",
     "tags": [
+      "alphanumeric symbols",
       "ok",
       "button",
       "okay",
@@ -4574,22 +4114,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1539,
     "slug": "cool",
-    "shortcodes": [
-      "cool",
-      "cool_button"
+    "unicode": [
+      "U+1F192"
     ],
-    "unicode": "U+1F192",
     "htmlEntity": [
       "&#127378;",
       "&#x1F192;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆒",
     "name": "COOL button",
     "tags": [
+      "alphanumeric symbols",
       "cool",
       "button",
       "cool button"
@@ -4598,22 +4135,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1540,
     "slug": "ng",
-    "shortcodes": [
-      "ng",
-      "ng_button"
+    "unicode": [
+      "U+1F196"
     ],
-    "unicode": "U+1F196",
     "htmlEntity": [
       "&#127382;",
       "&#x1F196;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆖",
     "name": "NG button",
     "tags": [
+      "alphanumeric symbols",
       "ng",
       "button",
       "ng button"
@@ -4622,23 +4156,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1541,
     "slug": "information_source",
-    "shortcodes": [
-      "information_source",
-      "info",
-      "information"
+    "unicode": [
+      "U+2139",
+      "U+FE0F"
     ],
-    "unicode": "U+2139 U+FE0F",
     "htmlEntity": [
       "&#8505;&#65039;",
       "&#x2139;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "ℹ️",
     "name": "information",
     "tags": [
+      "alphanumeric symbols",
       "i",
       "information source",
       "info",
@@ -4648,22 +4179,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1542,
     "slug": "parking",
-    "shortcodes": [
-      "parking",
-      "p_button"
+    "unicode": [
+      "U+1F17F",
+      "U+FE0F"
     ],
-    "unicode": "U+1F17F U+FE0F",
     "htmlEntity": [
       "&#127359;&#65039;",
       "&#x1F17F;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🅿️",
     "name": "P button",
     "tags": [
+      "alphanumeric symbols",
       "p",
       "button",
       "parking",
@@ -4673,23 +4202,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1543,
     "slug": "koko",
-    "shortcodes": [
-      "koko",
-      "ja_here",
-      "japanese_here_button"
+    "unicode": [
+      "U+1F201"
     ],
-    "unicode": "U+1F201",
     "htmlEntity": [
       "&#127489;",
       "&#x1F201;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈁",
     "name": "Japanese “here” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "here",
@@ -4702,23 +4227,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1544,
     "slug": "sa",
-    "shortcodes": [
-      "sa",
-      "ja_service_charge",
-      "japanese_service_charge_button"
+    "unicode": [
+      "U+1F202",
+      "U+FE0F"
     ],
-    "unicode": "U+1F202 U+FE0F",
     "htmlEntity": [
       "&#127490;&#65039;",
       "&#x1F202;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈂️",
     "name": "Japanese “service charge” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "charge",
@@ -4732,23 +4254,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1545,
     "slug": "u7a7a",
-    "shortcodes": [
-      "u7a7a",
-      "ja_vacancy",
-      "japanese_vacancy_button"
+    "unicode": [
+      "U+1F233"
     ],
-    "unicode": "U+1F233",
     "htmlEntity": [
       "&#127539;",
       "&#x1F233;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🈳",
     "name": "Japanese “vacancy” button",
     "tags": [
+      "alphanumeric symbols",
       "japanese",
       "button",
       "ideograph",
@@ -4761,22 +4279,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1546,
     "slug": "symbols",
-    "shortcodes": [
-      "symbols",
-      "input_symbols"
+    "unicode": [
+      "U+1F523"
     ],
-    "unicode": "U+1F523",
     "htmlEntity": [
       "&#128291;",
       "&#x1F523;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔣",
     "name": "input symbols",
     "tags": [
+      "alphanumeric symbols",
       "%",
       "&",
       "input",
@@ -4789,22 +4304,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1547,
     "slug": "abc",
-    "shortcodes": [
-      "abc",
-      "input_latin_letters"
+    "unicode": [
+      "U+1F524"
     ],
-    "unicode": "U+1F524",
     "htmlEntity": [
       "&#128292;",
       "&#x1F524;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔤",
     "name": "input latin letters",
     "tags": [
+      "alphanumeric symbols",
       "abc",
       "alphabet",
       "input",
@@ -4816,22 +4328,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1548,
     "slug": "capital_abcd",
-    "shortcodes": [
-      "capital_abcd",
-      "input_latin_uppercase"
+    "unicode": [
+      "U+1F520"
     ],
-    "unicode": "U+1F520",
     "htmlEntity": [
       "&#128288;",
       "&#x1F520;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔠",
     "name": "input latin uppercase",
     "tags": [
+      "alphanumeric symbols",
       "abcd",
       "input",
       "latin",
@@ -4844,22 +4353,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1549,
     "slug": "abcd",
-    "shortcodes": [
-      "abcd",
-      "input_latin_lowercase"
+    "unicode": [
+      "U+1F521"
     ],
-    "unicode": "U+1F521",
     "htmlEntity": [
       "&#128289;",
       "&#x1F521;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔡",
     "name": "input latin lowercase",
     "tags": [
+      "alphanumeric symbols",
       "abcd",
       "input",
       "latin",
@@ -4871,22 +4377,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1550,
     "slug": "1234",
-    "shortcodes": [
-      "1234",
-      "input_numbers"
+    "unicode": [
+      "U+1F522"
     ],
-    "unicode": "U+1F522",
     "htmlEntity": [
       "&#128290;",
       "&#x1F522;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔢",
     "name": "input numbers",
     "tags": [
+      "alphanumeric symbols",
       "1234",
       "input",
       "numbers",
@@ -4896,24 +4399,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1551,
     "slug": "hash",
-    "shortcodes": [
-      "hash",
-      "number_sign",
-      "keycap_number_sign",
-      "keycap"
+    "unicode": [
+      "U+0023",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0023 U+FE0F U+20E3",
     "htmlEntity": [
       "&#35;&#65039;&#8419;",
       "&#x23;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "#️⃣",
     "name": "keycap: #",
     "tags": [
+      "keypad characters",
       "keycap",
       "hash",
       "number sign",
@@ -4923,23 +4423,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1552,
     "slug": "asterisk",
-    "shortcodes": [
-      "asterisk",
-      "keycap_asterisk",
-      "keycap"
+    "unicode": [
+      "U+002A",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+002A U+FE0F U+20E3",
     "htmlEntity": [
       "&#42;&#65039;&#8419;",
       "&#x2A;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "*️⃣",
     "name": "keycap: *",
     "tags": [
+      "keypad characters",
       "keycap",
       "asterisk",
       "keycap asterisk"
@@ -4948,22 +4446,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1553,
     "slug": "zero",
-    "shortcodes": [
-      "zero",
-      "keycap_0"
+    "unicode": [
+      "U+0030",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0030 U+FE0F U+20E3",
     "htmlEntity": [
       "&#48;&#65039;&#8419;",
       "&#x30;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "0️⃣",
     "name": "keycap: 0",
     "tags": [
+      "keypad characters",
       "0",
       "keycap",
       "zero",
@@ -4973,22 +4470,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1554,
     "slug": "one",
-    "shortcodes": [
-      "one",
-      "keycap_1"
+    "unicode": [
+      "U+0031",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0031 U+FE0F U+20E3",
     "htmlEntity": [
       "&#49;&#65039;&#8419;",
       "&#x31;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "1️⃣",
     "name": "keycap: 1",
     "tags": [
+      "keypad characters",
       "1",
       "keycap",
       "one",
@@ -4998,22 +4494,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1555,
     "slug": "two",
-    "shortcodes": [
-      "two",
-      "keycap_2"
+    "unicode": [
+      "U+0032",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0032 U+FE0F U+20E3",
     "htmlEntity": [
       "&#50;&#65039;&#8419;",
       "&#x32;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "2️⃣",
     "name": "keycap: 2",
     "tags": [
+      "keypad characters",
       "2",
       "keycap",
       "two",
@@ -5023,22 +4518,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1556,
     "slug": "three",
-    "shortcodes": [
-      "three",
-      "keycap_3"
+    "unicode": [
+      "U+0033",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0033 U+FE0F U+20E3",
     "htmlEntity": [
       "&#51;&#65039;&#8419;",
       "&#x33;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "3️⃣",
     "name": "keycap: 3",
     "tags": [
+      "keypad characters",
       "3",
       "keycap",
       "three",
@@ -5048,22 +4542,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1557,
     "slug": "four",
-    "shortcodes": [
-      "four",
-      "keycap_4"
+    "unicode": [
+      "U+0034",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0034 U+FE0F U+20E3",
     "htmlEntity": [
       "&#52;&#65039;&#8419;",
       "&#x34;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "4️⃣",
     "name": "keycap: 4",
     "tags": [
+      "keypad characters",
       "4",
       "four",
       "keycap",
@@ -5073,22 +4566,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1558,
     "slug": "five",
-    "shortcodes": [
-      "five",
-      "keycap_5"
+    "unicode": [
+      "U+0035",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0035 U+FE0F U+20E3",
     "htmlEntity": [
       "&#53;&#65039;&#8419;",
       "&#x35;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "5️⃣",
     "name": "keycap: 5",
     "tags": [
+      "keypad characters",
       "5",
       "five",
       "keycap",
@@ -5098,22 +4590,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1559,
     "slug": "six",
-    "shortcodes": [
-      "six",
-      "keycap_6"
+    "unicode": [
+      "U+0036",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0036 U+FE0F U+20E3",
     "htmlEntity": [
       "&#54;&#65039;&#8419;",
       "&#x36;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "6️⃣",
     "name": "keycap: 6",
     "tags": [
+      "keypad characters",
       "6",
       "keycap",
       "six",
@@ -5123,22 +4614,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1560,
     "slug": "seven",
-    "shortcodes": [
-      "seven",
-      "keycap_7"
+    "unicode": [
+      "U+0037",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0037 U+FE0F U+20E3",
     "htmlEntity": [
       "&#55;&#65039;&#8419;",
       "&#x37;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "7️⃣",
     "name": "keycap: 7",
     "tags": [
+      "keypad characters",
       "7",
       "keycap",
       "seven",
@@ -5148,22 +4638,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1561,
     "slug": "eight",
-    "shortcodes": [
-      "eight",
-      "keycap_8"
+    "unicode": [
+      "U+0038",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0038 U+FE0F U+20E3",
     "htmlEntity": [
       "&#56;&#65039;&#8419;",
       "&#x38;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "8️⃣",
     "name": "keycap: 8",
     "tags": [
+      "keypad characters",
       "8",
       "eight",
       "keycap",
@@ -5173,22 +4662,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1562,
     "slug": "nine",
-    "shortcodes": [
-      "nine",
-      "keycap_9"
+    "unicode": [
+      "U+0039",
+      "U+FE0F",
+      "U+20E3"
     ],
-    "unicode": "U+0039 U+FE0F U+20E3",
     "htmlEntity": [
       "&#57;&#65039;&#8419;",
       "&#x39;&#xFE0F;&#x20E3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "9️⃣",
     "name": "keycap: 9",
     "tags": [
+      "keypad characters",
       "9",
       "keycap",
       "nine",
@@ -5198,23 +4686,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1563,
     "slug": "keycap_ten",
-    "shortcodes": [
-      "keycap_ten",
-      "ten",
-      "keycap_10"
+    "unicode": [
+      "U+1F51F"
     ],
-    "unicode": "U+1F51F",
     "htmlEntity": [
       "&#128287;",
       "&#x1F51F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔟",
     "name": "keycap: 10",
     "tags": [
+      "keypad characters",
       "keycap",
       "keycap ten",
       "ten",
@@ -5224,21 +4708,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1564,
     "slug": "globe_with_meridians",
-    "shortcodes": [
-      "globe_with_meridians"
+    "unicode": [
+      "U+1F310"
     ],
-    "unicode": "U+1F310",
     "htmlEntity": [
       "&#127760;",
       "&#x1F310;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌐",
     "name": "globe with meridians",
     "tags": [
+      "globes & maps",
       "earth",
       "globe",
       "internet",
@@ -5252,22 +4734,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1565,
     "slug": "diamond_shape_with_a_dot_inside",
-    "shortcodes": [
-      "diamond_shape_with_a_dot_inside",
-      "diamond_with_a_dot"
+    "unicode": [
+      "U+1F4A0"
     ],
-    "unicode": "U+1F4A0",
     "htmlEntity": [
       "&#128160;",
       "&#x1F4A0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💠",
     "name": "diamond with a dot",
     "tags": [
+      "shapes & colors",
       "comic",
       "diamond",
       "dot",
@@ -5279,21 +4758,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1566,
     "slug": "large_blue_diamond",
-    "shortcodes": [
-      "large_blue_diamond"
+    "unicode": [
+      "U+1F537"
     ],
-    "unicode": "U+1F537",
     "htmlEntity": [
       "&#128311;",
       "&#x1F537;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔷",
     "name": "large blue diamond",
     "tags": [
+      "shapes & colors",
       "blue",
       "diamond",
       "geometric",
@@ -5304,21 +4781,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1567,
     "slug": "small_blue_diamond",
-    "shortcodes": [
-      "small_blue_diamond"
+    "unicode": [
+      "U+1F539"
     ],
-    "unicode": "U+1F539",
     "htmlEntity": [
       "&#128313;",
       "&#x1F539;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔹",
     "name": "small blue diamond",
     "tags": [
+      "shapes & colors",
       "blue",
       "diamond",
       "geometric",
@@ -5329,22 +4804,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1568,
     "slug": "atm",
-    "shortcodes": [
-      "atm",
-      "atm_sign"
+    "unicode": [
+      "U+1F3E7"
     ],
-    "unicode": "U+1F3E7",
     "htmlEntity": [
       "&#127975;",
       "&#x1F3E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏧",
     "name": "ATM sign",
     "tags": [
+      "transport signs",
       "atm",
       "automated",
       "bank",
@@ -5358,22 +4830,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1569,
     "slug": "m",
-    "shortcodes": [
-      "m",
-      "circled_m"
+    "unicode": [
+      "U+24C2",
+      "U+FE0F"
     ],
-    "unicode": "U+24C2 U+FE0F",
     "htmlEntity": [
       "&#9410;&#65039;",
       "&#x24C2;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "Ⓜ️",
     "name": "circled M",
     "tags": [
+      "alphanumeric symbols",
       "m",
       "circle",
       "circled",
@@ -5383,22 +4853,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1570,
     "slug": "wc",
-    "shortcodes": [
-      "wc",
-      "water_closet"
+    "unicode": [
+      "U+1F6BE"
     ],
-    "unicode": "U+1F6BE",
     "htmlEntity": [
       "&#128702;",
       "&#x1F6BE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚾",
     "name": "water closet",
     "tags": [
+      "transport signs",
       "wc",
       "bathroom",
       "closet",
@@ -5412,22 +4879,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1571,
     "slug": "restroom",
-    "shortcodes": [
-      "restroom",
-      "bathroom"
+    "unicode": [
+      "U+1F6BB"
     ],
-    "unicode": "U+1F6BB",
     "htmlEntity": [
       "&#128699;",
       "&#x1F6BB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚻",
     "name": "restroom",
     "tags": [
+      "transport signs",
       "wc",
       "bathroom",
       "lavatory",
@@ -5438,23 +4902,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1572,
     "slug": "mens",
-    "shortcodes": [
-      "mens",
-      "mens_room",
-      "men_s_room"
+    "unicode": [
+      "U+1F6B9"
     ],
-    "unicode": "U+1F6B9",
     "htmlEntity": [
       "&#128697;",
       "&#x1F6B9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚹",
     "name": "men’s room",
     "tags": [
+      "transport signs",
       "wc",
       "bathroom",
       "lavatory",
@@ -5471,23 +4931,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1573,
     "slug": "womens",
-    "shortcodes": [
-      "womens",
-      "womens_room",
-      "women_s_room"
+    "unicode": [
+      "U+1F6BA"
     ],
-    "unicode": "U+1F6BA",
     "htmlEntity": [
       "&#128698;",
       "&#x1F6BA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚺",
     "name": "women’s room",
     "tags": [
+      "transport signs",
       "wc",
       "bathroom",
       "lavatory",
@@ -5504,23 +4960,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1574,
     "slug": "wheelchair",
-    "shortcodes": [
-      "wheelchair",
-      "handicapped",
-      "wheelchair_symbol"
+    "unicode": [
+      "U+267F"
     ],
-    "unicode": "U+267F",
     "htmlEntity": [
       "&#9855;",
       "&#x267F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♿",
     "name": "wheelchair symbol",
     "tags": [
+      "transport signs",
       "access",
       "handicap",
       "symbol",
@@ -5532,21 +4984,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1575,
     "slug": "baby_symbol",
-    "shortcodes": [
-      "baby_symbol"
+    "unicode": [
+      "U+1F6BC"
     ],
-    "unicode": "U+1F6BC",
     "htmlEntity": [
       "&#128700;",
       "&#x1F6BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚼",
     "name": "baby symbol",
     "tags": [
+      "transport signs",
       "baby",
       "changing",
       "symbol",
@@ -5556,21 +5006,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1576,
     "slug": "elevator",
-    "shortcodes": [
-      "elevator"
+    "unicode": [
+      "U+1F6D7"
     ],
-    "unicode": "U+1F6D7",
     "htmlEntity": [
       "&#128727;",
       "&#x1F6D7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛗",
     "name": "elevator",
     "tags": [
+      "household items",
       "accessibility",
       "hoist",
       "lift",
@@ -5580,23 +5028,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1577,
     "slug": "put_litter_in_its_place",
-    "shortcodes": [
-      "put_litter_in_its_place",
-      "litter_bin",
-      "litter_in_bin_sign"
+    "unicode": [
+      "U+1F6AE"
     ],
-    "unicode": "U+1F6AE",
     "htmlEntity": [
       "&#128686;",
       "&#x1F6AE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚮",
     "name": "litter in bin sign",
     "tags": [
+      "transport signs",
       "bin",
       "litter",
       "litterbin",
@@ -5609,21 +5053,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1578,
     "slug": "potable_water",
-    "shortcodes": [
-      "potable_water"
+    "unicode": [
+      "U+1F6B0"
     ],
-    "unicode": "U+1F6B0",
     "htmlEntity": [
       "&#128688;",
       "&#x1F6B0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚰",
     "name": "potable water",
     "tags": [
+      "transport signs",
       "drinking",
       "potable",
       "water",
@@ -5633,21 +5075,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1579,
     "slug": "passport_control",
-    "shortcodes": [
-      "passport_control"
+    "unicode": [
+      "U+1F6C2"
     ],
-    "unicode": "U+1F6C2",
     "htmlEntity": [
       "&#128706;",
       "&#x1F6C2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛂",
     "name": "passport control",
     "tags": [
+      "transport signs",
       "control",
       "passport",
       "passport control"
@@ -5656,21 +5096,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1580,
     "slug": "customs",
-    "shortcodes": [
-      "customs"
+    "unicode": [
+      "U+1F6C3"
     ],
-    "unicode": "U+1F6C3",
     "htmlEntity": [
       "&#128707;",
       "&#x1F6C3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛃",
     "name": "customs",
     "tags": [
+      "transport signs",
       "packing",
       "customs"
     ],
@@ -5678,21 +5116,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1581,
     "slug": "baggage_claim",
-    "shortcodes": [
-      "baggage_claim"
+    "unicode": [
+      "U+1F6C4"
     ],
-    "unicode": "U+1F6C4",
     "htmlEntity": [
       "&#128708;",
       "&#x1F6C4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛄",
     "name": "baggage claim",
     "tags": [
+      "transport signs",
       "arrived",
       "baggage",
       "bags",
@@ -5711,21 +5147,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1582,
     "slug": "left_luggage",
-    "shortcodes": [
-      "left_luggage"
+    "unicode": [
+      "U+1F6C5"
     ],
-    "unicode": "U+1F6C5",
     "htmlEntity": [
       "&#128709;",
       "&#x1F6C5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛅",
     "name": "left luggage",
     "tags": [
+      "transport signs",
       "baggage",
       "case",
       "left",
@@ -5737,21 +5171,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1583,
     "slug": "heart_decoration",
-    "shortcodes": [
-      "heart_decoration"
+    "unicode": [
+      "U+1F49F"
     ],
-    "unicode": "U+1F49F",
     "htmlEntity": [
       "&#128159;",
       "&#x1F49F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💟",
     "name": "heart decoration",
     "tags": [
+      "hearts",
       "143",
       "decoration",
       "emotion",
@@ -5759,30 +5191,26 @@
       "hearth",
       "purple",
       "white",
-      "love",
-      "symbol",
       "heart decoration"
     ],
     "variant": [],
     "group": "Symbols"
   },
   {
-    "id": 1584,
     "slug": "atom_symbol",
-    "shortcodes": [
-      "atom_symbol",
-      "atom"
+    "unicode": [
+      "U+269B",
+      "U+FE0F"
     ],
-    "unicode": "U+269B U+FE0F",
     "htmlEntity": [
       "&#9883;&#65039;",
       "&#x269B;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚛️",
     "name": "atom symbol",
     "tags": [
+      "religious symbols",
       "atheist",
       "atom",
       "symbol",
@@ -5792,21 +5220,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1585,
     "slug": "place_of_worship",
-    "shortcodes": [
-      "place_of_worship"
+    "unicode": [
+      "U+1F6D0"
     ],
-    "unicode": "U+1F6D0",
     "htmlEntity": [
       "&#128720;",
       "&#x1F6D0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🛐",
     "name": "place of worship",
     "tags": [
+      "religious symbols",
       "place",
       "pray",
       "religion",
@@ -5817,21 +5243,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1586,
     "slug": "om",
-    "shortcodes": [
-      "om"
+    "unicode": [
+      "U+1F549",
+      "U+FE0F"
     ],
-    "unicode": "U+1F549 U+FE0F",
     "htmlEntity": [
       "&#128329;&#65039;",
       "&#x1F549;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕉️",
     "name": "om",
     "tags": [
+      "religious symbols",
       "hindu",
       "religion",
       "om"
@@ -5840,21 +5265,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1587,
     "slug": "wheel_of_dharma",
-    "shortcodes": [
-      "wheel_of_dharma"
+    "unicode": [
+      "U+2638",
+      "U+FE0F"
     ],
-    "unicode": "U+2638 U+FE0F",
     "htmlEntity": [
       "&#9784;&#65039;",
       "&#x2638;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☸️",
     "name": "wheel of dharma",
     "tags": [
+      "religious symbols",
       "buddhist",
       "dharma",
       "religion",
@@ -5865,22 +5289,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1588,
     "slug": "peace_symbol",
-    "shortcodes": [
-      "peace_symbol",
-      "peace"
+    "unicode": [
+      "U+262E",
+      "U+FE0F"
     ],
-    "unicode": "U+262E U+FE0F",
     "htmlEntity": [
       "&#9774;&#65039;",
       "&#x262E;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☮️",
     "name": "peace symbol",
     "tags": [
+      "religious symbols",
       "healing",
       "peace",
       "peaceful",
@@ -5891,21 +5313,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1589,
     "slug": "yin_yang",
-    "shortcodes": [
-      "yin_yang"
+    "unicode": [
+      "U+262F",
+      "U+FE0F"
     ],
-    "unicode": "U+262F U+FE0F",
     "htmlEntity": [
       "&#9775;&#65039;",
       "&#x262F;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☯️",
     "name": "yin yang",
     "tags": [
+      "religious symbols",
       "difficult",
       "lives",
       "religion",
@@ -5921,21 +5342,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1590,
     "slug": "star_and_crescent",
-    "shortcodes": [
-      "star_and_crescent"
+    "unicode": [
+      "U+262A",
+      "U+FE0F"
     ],
-    "unicode": "U+262A U+FE0F",
     "htmlEntity": [
       "&#9770;&#65039;",
       "&#x262A;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☪️",
     "name": "star and crescent",
     "tags": [
+      "religious symbols",
       "muslim",
       "crescent",
       "islam",
@@ -5948,21 +5368,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1591,
     "slug": "khanda",
-    "shortcodes": [
-      "khanda"
+    "unicode": [
+      "U+1FAAF"
     ],
-    "unicode": "U+1FAAF",
     "htmlEntity": [
       "&#129711;",
       "&#x1FAAF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪯",
     "name": "khanda",
     "tags": [
+      "religious symbols",
       "deg",
       "fateh",
       "khalsa",
@@ -5976,21 +5394,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1592,
     "slug": "latin_cross",
-    "shortcodes": [
-      "latin_cross"
+    "unicode": [
+      "U+271D",
+      "U+FE0F"
     ],
-    "unicode": "U+271D U+FE0F",
     "htmlEntity": [
       "&#10013;&#65039;",
       "&#x271D;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✝️",
     "name": "latin cross",
     "tags": [
+      "religious symbols",
       "christian",
       "christ",
       "cross",
@@ -6002,21 +5419,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1593,
     "slug": "orthodox_cross",
-    "shortcodes": [
-      "orthodox_cross"
+    "unicode": [
+      "U+2626",
+      "U+FE0F"
     ],
-    "unicode": "U+2626 U+FE0F",
     "htmlEntity": [
       "&#9766;&#65039;",
       "&#x2626;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☦️",
     "name": "orthodox cross",
     "tags": [
+      "religious symbols",
       "christian",
       "cross",
       "orthodox",
@@ -6027,21 +5443,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1594,
     "slug": "star_of_david",
-    "shortcodes": [
-      "star_of_david"
+    "unicode": [
+      "U+2721",
+      "U+FE0F"
     ],
-    "unicode": "U+2721 U+FE0F",
     "htmlEntity": [
       "&#10017;&#65039;",
       "&#x2721;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✡️",
     "name": "star of David",
     "tags": [
+      "religious symbols",
       "david",
       "jew",
       "jewish",
@@ -6054,22 +5469,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1595,
     "slug": "six_pointed_star",
-    "shortcodes": [
-      "six_pointed_star",
-      "dotted_six_pointed_star"
+    "unicode": [
+      "U+1F52F"
     ],
-    "unicode": "U+1F52F",
     "htmlEntity": [
       "&#128303;",
       "&#x1F52F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔯",
     "name": "dotted six-pointed star",
     "tags": [
+      "religious symbols",
       "dotted",
       "fortune",
       "jewish",
@@ -6083,21 +5495,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1596,
     "slug": "menorah",
-    "shortcodes": [
-      "menorah"
+    "unicode": [
+      "U+1F54E"
     ],
-    "unicode": "U+1F54E",
     "htmlEntity": [
       "&#128334;",
       "&#x1F54E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕎",
     "name": "menorah",
     "tags": [
+      "religious symbols",
       "candelabrum",
       "candlestick",
       "hanukkah",
@@ -6110,21 +5520,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1597,
     "slug": "infinity",
-    "shortcodes": [
-      "infinity"
+    "unicode": [
+      "U+267E",
+      "U+FE0F"
     ],
-    "unicode": "U+267E U+FE0F",
     "htmlEntity": [
       "&#9854;&#65039;",
       "&#x267E;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "♾️",
     "name": "infinity",
     "tags": [
+      "math symbols",
       "forever",
       "unbounded",
       "universal",
@@ -6134,22 +5543,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1598,
     "slug": "id",
-    "shortcodes": [
-      "id",
-      "id_button"
+    "unicode": [
+      "U+1F194"
     ],
-    "unicode": "U+1F194",
     "htmlEntity": [
       "&#127380;",
       "&#x1F194;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🆔",
     "name": "ID button",
     "tags": [
+      "alphanumeric symbols",
       "id",
       "button",
       "identity",
@@ -6159,22 +5565,23 @@
     "group": "Symbols"
   },
   {
-    "id": 1599,
     "slug": "family_aac",
-    "shortcodes": [
-      "family_aac",
-      "family_adult_adult_child"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D2"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9D1 U+200D U+1F9D2",
     "htmlEntity": [
       "&#129489;&#8205;&#129489;&#8205;&#129490;",
       "&#x1F9D1;&#x200D;&#x1F9D1;&#x200D;&#x1F9D2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🧑‍🧒",
     "name": "family: adult, adult, child",
     "tags": [
+      "people symbols",
       "adult",
       "child",
       "family",
@@ -6185,22 +5592,25 @@
     "group": "Symbols"
   },
   {
-    "id": 1600,
     "slug": "family_aacc",
-    "shortcodes": [
-      "family_aacc",
-      "family_adult_adult_child_child"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D2",
+      "U+200D",
+      "U+1F9D2"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9D1 U+200D U+1F9D2 U+200D U+1F9D2",
     "htmlEntity": [
       "&#129489;&#8205;&#129489;&#8205;&#129490;&#8205;&#129490;",
       "&#x1F9D1;&#x200D;&#x1F9D1;&#x200D;&#x1F9D2;&#x200D;&#x1F9D2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🧑‍🧒‍🧒",
     "name": "family: adult, adult, child, child",
     "tags": [
+      "people symbols",
       "adult",
       "child",
       "family",
@@ -6211,23 +5621,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1601,
     "slug": "family_aa",
-    "shortcodes": [
-      "family_aa",
-      "family_ac",
-      "family_adult_child"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D2"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9D2",
     "htmlEntity": [
       "&#129489;&#8205;&#129490;",
       "&#x1F9D1;&#x200D;&#x1F9D2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🧒",
     "name": "family: adult, child",
     "tags": [
+      "people symbols",
       "adult",
       "child",
       "family",
@@ -6239,22 +5647,23 @@
     "group": "Symbols"
   },
   {
-    "id": 1602,
     "slug": "family_acc",
-    "shortcodes": [
-      "family_acc",
-      "family_adult_child_child"
+    "unicode": [
+      "U+1F9D1",
+      "U+200D",
+      "U+1F9D2",
+      "U+200D",
+      "U+1F9D2"
     ],
-    "unicode": "U+1F9D1 U+200D U+1F9D2 U+200D U+1F9D2",
     "htmlEntity": [
       "&#129489;&#8205;&#129490;&#8205;&#129490;",
       "&#x1F9D1;&#x200D;&#x1F9D2;&#x200D;&#x1F9D2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧑‍🧒‍🧒",
     "name": "family: adult, child, child",
     "tags": [
+      "people symbols",
       "adult",
       "child",
       "family",
@@ -6265,22 +5674,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1603,
     "slug": "medical_symbol",
-    "shortcodes": [
-      "medical_symbol",
-      "medical"
+    "unicode": [
+      "U+2695",
+      "U+FE0F"
     ],
-    "unicode": "U+2695 U+FE0F",
     "htmlEntity": [
       "&#9877;&#65039;",
       "&#x2695;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚕️",
     "name": "medical symbol",
     "tags": [
+      "other symbols",
       "aesculapius",
       "medical",
       "medicine",
@@ -6292,17 +5699,14 @@
     "group": "Symbols"
   },
   {
-    "id": 1604,
     "slug": "musical_score",
-    "shortcodes": [
-      "musical_score"
+    "unicode": [
+      "U+1F3BC"
     ],
-    "unicode": "U+1F3BC",
     "htmlEntity": [
       "&#127932;",
       "&#x1F3BC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎼",
     "name": "musical score",
@@ -6317,17 +5721,14 @@
     "group": "Symbols"
   },
   {
-    "id": 1605,
     "slug": "musical_note",
-    "shortcodes": [
-      "musical_note"
+    "unicode": [
+      "U+1F3B5"
     ],
-    "unicode": "U+1F3B5",
     "htmlEntity": [
       "&#127925;",
       "&#x1F3B5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎵",
     "name": "musical note",
@@ -6342,18 +5743,14 @@
     "group": "Symbols"
   },
   {
-    "id": 1606,
     "slug": "notes",
-    "shortcodes": [
-      "notes",
-      "musical_notes"
+    "unicode": [
+      "U+1F3B6"
     ],
-    "unicode": "U+1F3B6",
     "htmlEntity": [
       "&#127926;",
       "&#x1F3B6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎶",
     "name": "musical notes",
@@ -6369,23 +5766,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1607,
     "slug": "heavy_multiplication_x",
-    "shortcodes": [
-      "heavy_multiplication_x",
-      "multiplication",
-      "multiply"
+    "unicode": [
+      "U+2716",
+      "U+FE0F"
     ],
-    "unicode": "U+2716 U+FE0F",
     "htmlEntity": [
       "&#10006;&#65039;",
       "&#x2716;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✖️",
     "name": "multiply",
     "tags": [
+      "math symbols",
       "cancel",
       "multiplication",
       "sign",
@@ -6398,22 +5792,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1608,
     "slug": "heavy_plus_sign",
-    "shortcodes": [
-      "heavy_plus_sign",
-      "plus"
+    "unicode": [
+      "U+2795"
     ],
-    "unicode": "U+2795",
     "htmlEntity": [
       "&#10133;",
       "&#x2795;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➕",
     "name": "plus",
     "tags": [
+      "math symbols",
       "+",
       "heavy plus sign",
       "plus"
@@ -6422,22 +5813,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1609,
     "slug": "heavy_minus_sign",
-    "shortcodes": [
-      "heavy_minus_sign",
-      "minus"
+    "unicode": [
+      "U+2796"
     ],
-    "unicode": "U+2796",
     "htmlEntity": [
       "&#10134;",
       "&#x2796;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➖",
     "name": "minus",
     "tags": [
+      "math symbols",
       "-",
       "heavy",
       "math",
@@ -6450,23 +5838,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1610,
     "slug": "heavy_division_sign",
-    "shortcodes": [
-      "heavy_division_sign",
-      "divide",
-      "division"
+    "unicode": [
+      "U+2797"
     ],
-    "unicode": "U+2797",
     "htmlEntity": [
       "&#10135;",
       "&#x2797;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➗",
     "name": "divide",
     "tags": [
+      "math symbols",
       "division",
       "heavy",
       "math",
@@ -6479,21 +5863,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1611,
     "slug": "heavy_equals_sign",
-    "shortcodes": [
-      "heavy_equals_sign"
+    "unicode": [
+      "U+1F7F0"
     ],
-    "unicode": "U+1F7F0",
     "htmlEntity": [
       "&#129008;",
       "&#x1F7F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🟰",
     "name": "heavy equals sign",
     "tags": [
+      "math symbols",
       "answer",
       "equal",
       "equality",
@@ -6507,21 +5889,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1612,
     "slug": "curly_loop",
-    "shortcodes": [
-      "curly_loop"
+    "unicode": [
+      "U+27B0"
     ],
-    "unicode": "U+27B0",
     "htmlEntity": [
       "&#10160;",
       "&#x27B0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➰",
     "name": "curly loop",
     "tags": [
+      "other symbols",
       "curl",
       "curly",
       "loop",
@@ -6531,22 +5911,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1613,
     "slug": "loop",
-    "shortcodes": [
-      "loop",
-      "double_curly_loop"
+    "unicode": [
+      "U+27BF"
     ],
-    "unicode": "U+27BF",
     "htmlEntity": [
       "&#10175;",
       "&#x27BF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "➿",
     "name": "double curly loop",
     "tags": [
+      "other symbols",
       "curl",
       "curly",
       "double",
@@ -6557,23 +5934,21 @@
     "group": "Symbols"
   },
   {
-    "id": 1614,
     "slug": "wavy_dash",
-    "shortcodes": [
-      "wavy_dash"
+    "unicode": [
+      "U+3030",
+      "U+FE0F"
     ],
-    "unicode": "U+3030 U+FE0F",
     "htmlEntity": [
       "&#12336;&#65039;",
       "&#x3030;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "〰️",
     "name": "wavy dash",
     "tags": [
-      "dash",
       "punctuation",
+      "dash",
       "wavy",
       "wavy dash"
     ],
@@ -6581,21 +5956,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1615,
     "slug": "radio_button",
-    "shortcodes": [
-      "radio_button"
+    "unicode": [
+      "U+1F518"
     ],
-    "unicode": "U+1F518",
     "htmlEntity": [
       "&#128280;",
       "&#x1F518;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔘",
     "name": "radio button",
     "tags": [
+      "shapes & colors",
       "button",
       "geometric",
       "radio",
@@ -6605,21 +5978,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1616,
     "slug": "white_square_button",
-    "shortcodes": [
-      "white_square_button"
+    "unicode": [
+      "U+1F533"
     ],
-    "unicode": "U+1F533",
     "htmlEntity": [
       "&#128307;",
       "&#x1F533;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔳",
     "name": "white square button",
     "tags": [
+      "shapes & colors",
       "button",
       "geometric",
       "outlined",
@@ -6631,21 +6002,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1617,
     "slug": "black_medium_square",
-    "shortcodes": [
-      "black_medium_square"
+    "unicode": [
+      "U+25FC",
+      "U+FE0F"
     ],
-    "unicode": "U+25FC U+FE0F",
     "htmlEntity": [
       "&#9724;&#65039;",
       "&#x25FC;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "◼️",
     "name": "black medium square",
     "tags": [
+      "shapes & colors",
       "black",
       "geometric",
       "medium",
@@ -6656,21 +6026,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1618,
     "slug": "black_medium_small_square",
-    "shortcodes": [
-      "black_medium_small_square"
+    "unicode": [
+      "U+25FE"
     ],
-    "unicode": "U+25FE",
     "htmlEntity": [
       "&#9726;",
       "&#x25FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "◾",
     "name": "black medium-small square",
     "tags": [
+      "shapes & colors",
       "black",
       "geometric",
       "medium-small",
@@ -6681,21 +6049,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1619,
     "slug": "black_small_square",
-    "shortcodes": [
-      "black_small_square"
+    "unicode": [
+      "U+25AA",
+      "U+FE0F"
     ],
-    "unicode": "U+25AA U+FE0F",
     "htmlEntity": [
       "&#9642;&#65039;",
       "&#x25AA;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "▪️",
     "name": "black small square",
     "tags": [
+      "shapes & colors",
       "black",
       "geometric",
       "small",
@@ -6706,21 +6073,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1620,
     "slug": "black_square_button",
-    "shortcodes": [
-      "black_square_button"
+    "unicode": [
+      "U+1F532"
     ],
-    "unicode": "U+1F532",
     "htmlEntity": [
       "&#128306;",
       "&#x1F532;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔲",
     "name": "black square button",
     "tags": [
+      "shapes & colors",
       "black",
       "button",
       "geometric",
@@ -6731,21 +6096,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1621,
     "slug": "white_medium_square",
-    "shortcodes": [
-      "white_medium_square"
+    "unicode": [
+      "U+25FB",
+      "U+FE0F"
     ],
-    "unicode": "U+25FB U+FE0F",
     "htmlEntity": [
       "&#9723;&#65039;",
       "&#x25FB;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "◻️",
     "name": "white medium square",
     "tags": [
+      "shapes & colors",
       "geometric",
       "medium",
       "square",
@@ -6756,21 +6120,19 @@
     "group": "Symbols"
   },
   {
-    "id": 1622,
     "slug": "white_medium_small_square",
-    "shortcodes": [
-      "white_medium_small_square"
+    "unicode": [
+      "U+25FD"
     ],
-    "unicode": "U+25FD",
     "htmlEntity": [
       "&#9725;",
       "&#x25FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "◽",
     "name": "white medium-small square",
     "tags": [
+      "shapes & colors",
       "geometric",
       "medium-small",
       "square",
@@ -6781,21 +6143,20 @@
     "group": "Symbols"
   },
   {
-    "id": 1623,
     "slug": "white_small_square",
-    "shortcodes": [
-      "white_small_square"
+    "unicode": [
+      "U+25AB",
+      "U+FE0F"
     ],
-    "unicode": "U+25AB U+FE0F",
     "htmlEntity": [
       "&#9643;&#65039;",
       "&#x25AB;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "▫️",
     "name": "white small square",
     "tags": [
+      "shapes & colors",
       "geometric",
       "small",
       "square",
@@ -6806,22 +6167,23 @@
     "group": "Symbols"
   },
   {
-    "id": 1624,
     "slug": "eye_speech_bubble",
-    "shortcodes": [
-      "eye_speech_bubble",
-      "eye_in_speech_bubble"
+    "unicode": [
+      "U+1F441",
+      "U+FE0F",
+      "U+200D",
+      "U+1F5E8",
+      "U+FE0F"
     ],
-    "unicode": "U+1F441 U+FE0F U+200D U+1F5E8 U+FE0F",
     "htmlEntity": [
       "&#128065;&#65039;&#8205;&#128488;&#65039;",
       "&#x1F441;&#xFE0F;&#x200D;&#x1F5E8;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "👁️‍🗨️",
     "name": "eye in speech bubble",
     "tags": [
+      "emotions",
       "balloon",
       "bubble",
       "eye",
@@ -6829,6 +6191,33 @@
       "witness",
       "eye speech bubble",
       "eye in speech bubble"
+    ],
+    "variant": [],
+    "group": "Symbols"
+  },
+  {
+    "slug": "splatter",
+    "unicode": [
+      "U+1FADF"
+    ],
+    "htmlEntity": [
+      "&#129759;",
+      "&#x1FADF;"
+    ],
+    "emoticon": "",
+    "emoji": "🫟",
+    "name": "splatter",
+    "tags": [
+      "other symbols",
+      "drip",
+      "holi",
+      "ink",
+      "liquid",
+      "mess",
+      "paint",
+      "spill",
+      "stain",
+      "splatter"
     ],
     "variant": [],
     "group": "Symbols"

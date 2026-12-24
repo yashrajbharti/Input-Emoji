@@ -1400,11 +1400,9 @@ export class InputEmojiElement extends BaseHTMLElement {
       } else {
         const recentEntries = recentGlyphs.map((glyph) => ({
           entry: this._engine.getByEmoji(glyph) || {
-            id: -1,
             slug: "",
-            unicode: "",
+            unicode: [],
             htmlEntity: [],
-            ascii: "",
             emoticon: "",
             emoji: glyph,
             name: glyph,
@@ -1426,11 +1424,9 @@ export class InputEmojiElement extends BaseHTMLElement {
     if (this._activeGroup === firstGroup && recentGlyphs.length > 0) {
       const quickRecent = recentGlyphs.slice(0, 16).map((glyph) => ({
         entry: this._engine.getByEmoji(glyph) || {
-          id: -1,
           slug: "",
-          unicode: "",
+          unicode: [],
           htmlEntity: [],
-          ascii: "",
           emoticon: "",
           emoji: glyph,
           name: glyph,
@@ -1679,12 +1675,9 @@ export class InputEmojiElement extends BaseHTMLElement {
 
   _buildEventPayload(entry, glyph) {
     const base = entry || {
-      id: -1,
       slug: "",
-      shortcodes: [],
-      unicode: "",
+      unicode: [],
       htmlEntity: [],
-      ascii: "",
       emoticon: "",
       emoji: glyph,
       name: glyph,
@@ -1692,8 +1685,9 @@ export class InputEmojiElement extends BaseHTMLElement {
       variant: [],
       group: "",
     };
+    const { shortcodes, ...publicFields } = base;
     return {
-      ...base,
+      ...publicFields,
       selectedEmoji: glyph,
     };
   }
@@ -1789,7 +1783,10 @@ export class InputEmojiElement extends BaseHTMLElement {
     const parts = [];
     if (entry.slug) parts.push(`:${entry.slug}:`);
     if (entry.emoticon) parts.push(entry.emoticon);
-    if (entry.unicode) parts.push(entry.unicode);
+    if (entry.unicode) {
+      const codeStr = Array.isArray(entry.unicode) ? entry.unicode.join(" ") : entry.unicode;
+      if (codeStr) parts.push(codeStr);
+    }
     this._els.previewMeta.textContent = parts.join(" · ");
   }
 }

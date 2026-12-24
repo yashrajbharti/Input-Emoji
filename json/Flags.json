@@ -1,21 +1,18 @@
 [
   {
-    "id": 1625,
     "slug": "checkered_flag",
-    "shortcodes": [
-      "checkered_flag",
-      "chequered_flag"
+    "unicode": [
+      "U+1F3C1"
     ],
-    "unicode": "U+1F3C1",
     "htmlEntity": [
       "&#127937;",
       "&#x1F3C1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏁",
     "name": "chequered flag",
     "tags": [
+      "other flags",
       "checkered",
       "chequered",
       "finish",
@@ -33,22 +30,19 @@
     "group": "Flags"
   },
   {
-    "id": 1626,
     "slug": "triangular_flag_on_post",
-    "shortcodes": [
-      "triangular_flag_on_post",
-      "triangular_flag"
+    "unicode": [
+      "U+1F6A9"
     ],
-    "unicode": "U+1F6A9",
     "htmlEntity": [
       "&#128681;",
       "&#x1F6A9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🚩",
     "name": "triangular flag",
     "tags": [
+      "other flags",
       "construction",
       "flag",
       "golf",
@@ -61,21 +55,19 @@
     "group": "Flags"
   },
   {
-    "id": 1627,
     "slug": "crossed_flags",
-    "shortcodes": [
-      "crossed_flags"
+    "unicode": [
+      "U+1F38C"
     ],
-    "unicode": "U+1F38C",
     "htmlEntity": [
       "&#127884;",
       "&#x1F38C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎌",
     "name": "crossed flags",
     "tags": [
+      "other flags",
       "japanese",
       "celebration",
       "cross",
@@ -87,21 +79,19 @@
     "group": "Flags"
   },
   {
-    "id": 1628,
     "slug": "black_flag",
-    "shortcodes": [
-      "black_flag"
+    "unicode": [
+      "U+1F3F4"
     ],
-    "unicode": "U+1F3F4",
     "htmlEntity": [
       "&#127988;",
       "&#x1F3F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏴",
     "name": "black flag",
     "tags": [
+      "other flags",
       "black",
       "flag",
       "waving",
@@ -111,21 +101,20 @@
     "group": "Flags"
   },
   {
-    "id": 1629,
     "slug": "white_flag",
-    "shortcodes": [
-      "white_flag"
+    "unicode": [
+      "U+1F3F3",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3F3 U+FE0F",
     "htmlEntity": [
       "&#127987;&#65039;",
       "&#x1F3F3;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏳️",
     "name": "white flag",
     "tags": [
+      "other flags",
       "flag",
       "waving",
       "white",
@@ -135,21 +124,22 @@
     "group": "Flags"
   },
   {
-    "id": 1630,
     "slug": "rainbow_flag",
-    "shortcodes": [
-      "rainbow_flag"
+    "unicode": [
+      "U+1F3F3",
+      "U+FE0F",
+      "U+200D",
+      "U+1F308"
     ],
-    "unicode": "U+1F3F3 U+FE0F U+200D U+1F308",
     "htmlEntity": [
       "&#127987;&#65039;&#8205;&#127752;",
       "&#x1F3F3;&#xFE0F;&#x200D;&#x1F308;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏳️‍🌈",
     "name": "rainbow flag",
     "tags": [
+      "other flags",
       "bisexual",
       "flag",
       "gay",
@@ -171,21 +161,23 @@
     "group": "Flags"
   },
   {
-    "id": 1631,
     "slug": "transgender_flag",
-    "shortcodes": [
-      "transgender_flag"
+    "unicode": [
+      "U+1F3F3",
+      "U+FE0F",
+      "U+200D",
+      "U+26A7",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3F3 U+FE0F U+200D U+26A7 U+FE0F",
     "htmlEntity": [
       "&#127987;&#65039;&#8205;&#9895;&#65039;",
       "&#x1F3F3;&#xFE0F;&#x200D;&#x26A7;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏳️‍⚧️",
     "name": "transgender flag",
     "tags": [
+      "other flags",
       "blue",
       "flag",
       "light",
@@ -198,22 +190,22 @@
     "group": "Flags"
   },
   {
-    "id": 1632,
     "slug": "pirate_flag",
-    "shortcodes": [
-      "pirate_flag",
-      "jolly_roger"
+    "unicode": [
+      "U+1F3F4",
+      "U+200D",
+      "U+2620",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3F4 U+200D U+2620 U+FE0F",
     "htmlEntity": [
       "&#127988;&#8205;&#9760;&#65039;",
       "&#x1F3F4;&#x200D;&#x2620;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏴‍☠️",
     "name": "pirate flag",
     "tags": [
+      "other flags",
       "jolly",
       "roger",
       "flag",
@@ -227,23 +219,20 @@
     "group": "Flags"
   },
   {
-    "id": 1633,
     "slug": "ascension_island",
-    "shortcodes": [
-      "ascension_island",
-      "flag_ac",
-      "flag_ascension_island"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1E6 U+1F1E8",
     "htmlEntity": [
       "&#127462;&#127464;",
       "&#x1F1E6;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇨",
     "name": "flag: Ascension Island",
     "tags": [
+      "country flags",
       "ac",
       "flag",
       "ascension island",
@@ -254,23 +243,20 @@
     "group": "Flags"
   },
   {
-    "id": 1634,
     "slug": "andorra",
-    "shortcodes": [
-      "andorra",
-      "flag_ad",
-      "flag_andorra"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1E6 U+1F1E9",
     "htmlEntity": [
       "&#127462;&#127465;",
       "&#x1F1E6;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇩",
     "name": "flag: Andorra",
     "tags": [
+      "country flags",
       "ad",
       "flag",
       "andorra",
@@ -281,23 +267,20 @@
     "group": "Flags"
   },
   {
-    "id": 1635,
     "slug": "united_arab_emirates",
-    "shortcodes": [
-      "united_arab_emirates",
-      "flag_ae",
-      "flag_united_arab_emirates"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1E6 U+1F1EA",
     "htmlEntity": [
       "&#127462;&#127466;",
       "&#x1F1E6;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇪",
     "name": "flag: United Arab Emirates",
     "tags": [
+      "country flags",
       "ae",
       "flag",
       "united arab emirates",
@@ -308,23 +291,20 @@
     "group": "Flags"
   },
   {
-    "id": 1636,
     "slug": "afghanistan",
-    "shortcodes": [
-      "afghanistan",
-      "flag_af",
-      "flag_afghanistan"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1E6 U+1F1EB",
     "htmlEntity": [
       "&#127462;&#127467;",
       "&#x1F1E6;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇫",
     "name": "flag: Afghanistan",
     "tags": [
+      "country flags",
       "af",
       "flag",
       "afghanistan",
@@ -335,23 +315,20 @@
     "group": "Flags"
   },
   {
-    "id": 1637,
     "slug": "antigua_barbuda",
-    "shortcodes": [
-      "antigua_barbuda",
-      "flag_ag",
-      "flag_antigua_barbuda"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1E6 U+1F1EC",
     "htmlEntity": [
       "&#127462;&#127468;",
       "&#x1F1E6;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇬",
     "name": "flag: Antigua & Barbuda",
     "tags": [
+      "country flags",
       "ag",
       "flag",
       "antigua barbuda",
@@ -362,23 +339,20 @@
     "group": "Flags"
   },
   {
-    "id": 1638,
     "slug": "anguilla",
-    "shortcodes": [
-      "anguilla",
-      "flag_ai",
-      "flag_anguilla"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1E6 U+1F1EE",
     "htmlEntity": [
       "&#127462;&#127470;",
       "&#x1F1E6;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇮",
     "name": "flag: Anguilla",
     "tags": [
+      "country flags",
       "ai",
       "flag",
       "anguilla",
@@ -389,23 +363,20 @@
     "group": "Flags"
   },
   {
-    "id": 1639,
     "slug": "albania",
-    "shortcodes": [
-      "albania",
-      "flag_al",
-      "flag_albania"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1E6 U+1F1F1",
     "htmlEntity": [
       "&#127462;&#127473;",
       "&#x1F1E6;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇱",
     "name": "flag: Albania",
     "tags": [
+      "country flags",
       "al",
       "flag",
       "albania",
@@ -416,23 +387,20 @@
     "group": "Flags"
   },
   {
-    "id": 1640,
     "slug": "armenia",
-    "shortcodes": [
-      "armenia",
-      "flag_am",
-      "flag_armenia"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1E6 U+1F1F2",
     "htmlEntity": [
       "&#127462;&#127474;",
       "&#x1F1E6;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇲",
     "name": "flag: Armenia",
     "tags": [
+      "country flags",
       "am",
       "flag",
       "armenia",
@@ -443,23 +411,20 @@
     "group": "Flags"
   },
   {
-    "id": 1641,
     "slug": "angola",
-    "shortcodes": [
-      "angola",
-      "flag_ao",
-      "flag_angola"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1E6 U+1F1F4",
     "htmlEntity": [
       "&#127462;&#127476;",
       "&#x1F1E6;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇴",
     "name": "flag: Angola",
     "tags": [
+      "country flags",
       "ao",
       "flag",
       "angola",
@@ -470,23 +435,20 @@
     "group": "Flags"
   },
   {
-    "id": 1642,
     "slug": "antarctica",
-    "shortcodes": [
-      "antarctica",
-      "flag_aq",
-      "flag_antarctica"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F6"
     ],
-    "unicode": "U+1F1E6 U+1F1F6",
     "htmlEntity": [
       "&#127462;&#127478;",
       "&#x1F1E6;&#x1F1F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇶",
     "name": "flag: Antarctica",
     "tags": [
+      "country flags",
       "aq",
       "flag",
       "antarctica",
@@ -497,23 +459,20 @@
     "group": "Flags"
   },
   {
-    "id": 1643,
     "slug": "argentina",
-    "shortcodes": [
-      "argentina",
-      "flag_ar",
-      "flag_argentina"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1E6 U+1F1F7",
     "htmlEntity": [
       "&#127462;&#127479;",
       "&#x1F1E6;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇷",
     "name": "flag: Argentina",
     "tags": [
+      "country flags",
       "ar",
       "flag",
       "argentina",
@@ -524,23 +483,20 @@
     "group": "Flags"
   },
   {
-    "id": 1644,
     "slug": "american_samoa",
-    "shortcodes": [
-      "american_samoa",
-      "flag_as",
-      "flag_american_samoa"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1E6 U+1F1F8",
     "htmlEntity": [
       "&#127462;&#127480;",
       "&#x1F1E6;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇸",
     "name": "flag: American Samoa",
     "tags": [
+      "country flags",
       "as",
       "flag",
       "american samoa",
@@ -551,23 +507,20 @@
     "group": "Flags"
   },
   {
-    "id": 1645,
     "slug": "austria",
-    "shortcodes": [
-      "austria",
-      "flag_at",
-      "flag_austria"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1E6 U+1F1F9",
     "htmlEntity": [
       "&#127462;&#127481;",
       "&#x1F1E6;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇹",
     "name": "flag: Austria",
     "tags": [
+      "country flags",
       "at",
       "flag",
       "austria",
@@ -578,23 +531,20 @@
     "group": "Flags"
   },
   {
-    "id": 1646,
     "slug": "australia",
-    "shortcodes": [
-      "australia",
-      "flag_au",
-      "flag_australia"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1E6 U+1F1FA",
     "htmlEntity": [
       "&#127462;&#127482;",
       "&#x1F1E6;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇺",
     "name": "flag: Australia",
     "tags": [
+      "country flags",
       "au",
       "flag",
       "australia",
@@ -605,23 +555,20 @@
     "group": "Flags"
   },
   {
-    "id": 1647,
     "slug": "aruba",
-    "shortcodes": [
-      "aruba",
-      "flag_aw",
-      "flag_aruba"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1E6 U+1F1FC",
     "htmlEntity": [
       "&#127462;&#127484;",
       "&#x1F1E6;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇼",
     "name": "flag: Aruba",
     "tags": [
+      "country flags",
       "aw",
       "flag",
       "aruba",
@@ -632,24 +579,20 @@
     "group": "Flags"
   },
   {
-    "id": 1648,
     "slug": "aland_islands",
-    "shortcodes": [
-      "aland_islands",
-      "flag_ax",
-      "flag_aland_islands",
-      "flag_land_islands"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1FD"
     ],
-    "unicode": "U+1F1E6 U+1F1FD",
     "htmlEntity": [
       "&#127462;&#127485;",
       "&#x1F1E6;&#x1F1FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇽",
     "name": "flag: Åland Islands",
     "tags": [
+      "country flags",
       "ax",
       "flag",
       "aland islands",
@@ -661,23 +604,20 @@
     "group": "Flags"
   },
   {
-    "id": 1649,
     "slug": "azerbaijan",
-    "shortcodes": [
-      "azerbaijan",
-      "flag_az",
-      "flag_azerbaijan"
+    "unicode": [
+      "U+1F1E6",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1E6 U+1F1FF",
     "htmlEntity": [
       "&#127462;&#127487;",
       "&#x1F1E6;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇦🇿",
     "name": "flag: Azerbaijan",
     "tags": [
+      "country flags",
       "az",
       "flag",
       "azerbaijan",
@@ -688,23 +628,20 @@
     "group": "Flags"
   },
   {
-    "id": 1650,
     "slug": "bosnia_herzegovina",
-    "shortcodes": [
-      "bosnia_herzegovina",
-      "flag_ba",
-      "flag_bosnia_herzegovina"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1E7 U+1F1E6",
     "htmlEntity": [
       "&#127463;&#127462;",
       "&#x1F1E7;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇦",
     "name": "flag: Bosnia & Herzegovina",
     "tags": [
+      "country flags",
       "ba",
       "flag",
       "bosnia herzegovina",
@@ -715,23 +652,20 @@
     "group": "Flags"
   },
   {
-    "id": 1651,
     "slug": "barbados",
-    "shortcodes": [
-      "barbados",
-      "flag_bb",
-      "flag_barbados"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1E7"
     ],
-    "unicode": "U+1F1E7 U+1F1E7",
     "htmlEntity": [
       "&#127463;&#127463;",
       "&#x1F1E7;&#x1F1E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇧",
     "name": "flag: Barbados",
     "tags": [
+      "country flags",
       "bb",
       "flag",
       "barbados",
@@ -742,23 +676,20 @@
     "group": "Flags"
   },
   {
-    "id": 1652,
     "slug": "bangladesh",
-    "shortcodes": [
-      "bangladesh",
-      "flag_bd",
-      "flag_bangladesh"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1E7 U+1F1E9",
     "htmlEntity": [
       "&#127463;&#127465;",
       "&#x1F1E7;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇩",
     "name": "flag: Bangladesh",
     "tags": [
+      "country flags",
       "bd",
       "flag",
       "bangladesh",
@@ -769,23 +700,20 @@
     "group": "Flags"
   },
   {
-    "id": 1653,
     "slug": "belgium",
-    "shortcodes": [
-      "belgium",
-      "flag_be",
-      "flag_belgium"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1E7 U+1F1EA",
     "htmlEntity": [
       "&#127463;&#127466;",
       "&#x1F1E7;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇪",
     "name": "flag: Belgium",
     "tags": [
+      "country flags",
       "be",
       "flag",
       "belgium",
@@ -796,23 +724,20 @@
     "group": "Flags"
   },
   {
-    "id": 1654,
     "slug": "burkina_faso",
-    "shortcodes": [
-      "burkina_faso",
-      "flag_bf",
-      "flag_burkina_faso"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1E7 U+1F1EB",
     "htmlEntity": [
       "&#127463;&#127467;",
       "&#x1F1E7;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇫",
     "name": "flag: Burkina Faso",
     "tags": [
+      "country flags",
       "bf",
       "flag",
       "burkina faso",
@@ -823,23 +748,20 @@
     "group": "Flags"
   },
   {
-    "id": 1655,
     "slug": "bulgaria",
-    "shortcodes": [
-      "bulgaria",
-      "flag_bg",
-      "flag_bulgaria"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1E7 U+1F1EC",
     "htmlEntity": [
       "&#127463;&#127468;",
       "&#x1F1E7;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇬",
     "name": "flag: Bulgaria",
     "tags": [
+      "country flags",
       "bg",
       "flag",
       "bulgaria",
@@ -850,23 +772,20 @@
     "group": "Flags"
   },
   {
-    "id": 1656,
     "slug": "bahrain",
-    "shortcodes": [
-      "bahrain",
-      "flag_bh",
-      "flag_bahrain"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1E7 U+1F1ED",
     "htmlEntity": [
       "&#127463;&#127469;",
       "&#x1F1E7;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇭",
     "name": "flag: Bahrain",
     "tags": [
+      "country flags",
       "bh",
       "flag",
       "bahrain",
@@ -877,23 +796,20 @@
     "group": "Flags"
   },
   {
-    "id": 1657,
     "slug": "burundi",
-    "shortcodes": [
-      "burundi",
-      "flag_bi",
-      "flag_burundi"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1E7 U+1F1EE",
     "htmlEntity": [
       "&#127463;&#127470;",
       "&#x1F1E7;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇮",
     "name": "flag: Burundi",
     "tags": [
+      "country flags",
       "bi",
       "flag",
       "burundi",
@@ -904,23 +820,20 @@
     "group": "Flags"
   },
   {
-    "id": 1658,
     "slug": "benin",
-    "shortcodes": [
-      "benin",
-      "flag_bj",
-      "flag_benin"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1EF"
     ],
-    "unicode": "U+1F1E7 U+1F1EF",
     "htmlEntity": [
       "&#127463;&#127471;",
       "&#x1F1E7;&#x1F1EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇯",
     "name": "flag: Benin",
     "tags": [
+      "country flags",
       "bj",
       "flag",
       "benin",
@@ -931,24 +844,20 @@
     "group": "Flags"
   },
   {
-    "id": 1659,
     "slug": "st_barthelemy",
-    "shortcodes": [
-      "st_barthelemy",
-      "flag_bl",
-      "flag_st_barthelemy",
-      "flag_st_barth_lemy"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1E7 U+1F1F1",
     "htmlEntity": [
       "&#127463;&#127473;",
       "&#x1F1E7;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇱",
     "name": "flag: St. Barthélemy",
     "tags": [
+      "country flags",
       "bl",
       "flag",
       "st barthelemy",
@@ -960,23 +869,20 @@
     "group": "Flags"
   },
   {
-    "id": 1660,
     "slug": "bermuda",
-    "shortcodes": [
-      "bermuda",
-      "flag_bm",
-      "flag_bermuda"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1E7 U+1F1F2",
     "htmlEntity": [
       "&#127463;&#127474;",
       "&#x1F1E7;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇲",
     "name": "flag: Bermuda",
     "tags": [
+      "country flags",
       "bm",
       "flag",
       "bermuda",
@@ -987,23 +893,20 @@
     "group": "Flags"
   },
   {
-    "id": 1661,
     "slug": "brunei",
-    "shortcodes": [
-      "brunei",
-      "flag_bn",
-      "flag_brunei"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1E7 U+1F1F3",
     "htmlEntity": [
       "&#127463;&#127475;",
       "&#x1F1E7;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇳",
     "name": "flag: Brunei",
     "tags": [
+      "country flags",
       "bn",
       "flag",
       "brunei",
@@ -1014,23 +917,20 @@
     "group": "Flags"
   },
   {
-    "id": 1662,
     "slug": "bolivia",
-    "shortcodes": [
-      "bolivia",
-      "flag_bo",
-      "flag_bolivia"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1E7 U+1F1F4",
     "htmlEntity": [
       "&#127463;&#127476;",
       "&#x1F1E7;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇴",
     "name": "flag: Bolivia",
     "tags": [
+      "country flags",
       "bo",
       "flag",
       "bolivia",
@@ -1041,23 +941,20 @@
     "group": "Flags"
   },
   {
-    "id": 1663,
     "slug": "caribbean_netherlands",
-    "shortcodes": [
-      "caribbean_netherlands",
-      "flag_bq",
-      "flag_caribbean_netherlands"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F6"
     ],
-    "unicode": "U+1F1E7 U+1F1F6",
     "htmlEntity": [
       "&#127463;&#127478;",
       "&#x1F1E7;&#x1F1F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇶",
     "name": "flag: Caribbean Netherlands",
     "tags": [
+      "country flags",
       "bq",
       "flag",
       "caribbean netherlands",
@@ -1068,23 +965,20 @@
     "group": "Flags"
   },
   {
-    "id": 1664,
     "slug": "brazil",
-    "shortcodes": [
-      "brazil",
-      "flag_br",
-      "flag_brazil"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1E7 U+1F1F7",
     "htmlEntity": [
       "&#127463;&#127479;",
       "&#x1F1E7;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇷",
     "name": "flag: Brazil",
     "tags": [
+      "country flags",
       "br",
       "flag",
       "brazil",
@@ -1095,23 +989,20 @@
     "group": "Flags"
   },
   {
-    "id": 1665,
     "slug": "bahamas",
-    "shortcodes": [
-      "bahamas",
-      "flag_bs",
-      "flag_bahamas"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1E7 U+1F1F8",
     "htmlEntity": [
       "&#127463;&#127480;",
       "&#x1F1E7;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇸",
     "name": "flag: Bahamas",
     "tags": [
+      "country flags",
       "bs",
       "flag",
       "bahamas",
@@ -1122,23 +1013,20 @@
     "group": "Flags"
   },
   {
-    "id": 1666,
     "slug": "bhutan",
-    "shortcodes": [
-      "bhutan",
-      "flag_bt",
-      "flag_bhutan"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1E7 U+1F1F9",
     "htmlEntity": [
       "&#127463;&#127481;",
       "&#x1F1E7;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇹",
     "name": "flag: Bhutan",
     "tags": [
+      "country flags",
       "bt",
       "flag",
       "bhutan",
@@ -1149,23 +1037,20 @@
     "group": "Flags"
   },
   {
-    "id": 1667,
     "slug": "bouvet_island",
-    "shortcodes": [
-      "bouvet_island",
-      "flag_bv",
-      "flag_bouvet_island"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1E7 U+1F1FB",
     "htmlEntity": [
       "&#127463;&#127483;",
       "&#x1F1E7;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇻",
     "name": "flag: Bouvet Island",
     "tags": [
+      "country flags",
       "bv",
       "flag",
       "bouvet island",
@@ -1176,23 +1061,20 @@
     "group": "Flags"
   },
   {
-    "id": 1668,
     "slug": "botswana",
-    "shortcodes": [
-      "botswana",
-      "flag_bw",
-      "flag_botswana"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1E7 U+1F1FC",
     "htmlEntity": [
       "&#127463;&#127484;",
       "&#x1F1E7;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇼",
     "name": "flag: Botswana",
     "tags": [
+      "country flags",
       "bw",
       "flag",
       "botswana",
@@ -1203,23 +1085,20 @@
     "group": "Flags"
   },
   {
-    "id": 1669,
     "slug": "belarus",
-    "shortcodes": [
-      "belarus",
-      "flag_by",
-      "flag_belarus"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1E7 U+1F1FE",
     "htmlEntity": [
       "&#127463;&#127486;",
       "&#x1F1E7;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇾",
     "name": "flag: Belarus",
     "tags": [
+      "country flags",
       "by",
       "flag",
       "belarus",
@@ -1230,23 +1109,20 @@
     "group": "Flags"
   },
   {
-    "id": 1670,
     "slug": "belize",
-    "shortcodes": [
-      "belize",
-      "flag_bz",
-      "flag_belize"
+    "unicode": [
+      "U+1F1E7",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1E7 U+1F1FF",
     "htmlEntity": [
       "&#127463;&#127487;",
       "&#x1F1E7;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇧🇿",
     "name": "flag: Belize",
     "tags": [
+      "country flags",
       "bz",
       "flag",
       "belize",
@@ -1257,23 +1133,20 @@
     "group": "Flags"
   },
   {
-    "id": 1671,
     "slug": "canada",
-    "shortcodes": [
-      "canada",
-      "flag_ca",
-      "flag_canada"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1E8 U+1F1E6",
     "htmlEntity": [
       "&#127464;&#127462;",
       "&#x1F1E8;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇦",
     "name": "flag: Canada",
     "tags": [
+      "country flags",
       "ca",
       "flag",
       "canada",
@@ -1284,23 +1157,20 @@
     "group": "Flags"
   },
   {
-    "id": 1672,
     "slug": "cocos_islands",
-    "shortcodes": [
-      "cocos_islands",
-      "flag_cc",
-      "flag_cocos_keeling_islands"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1E8 U+1F1E8",
     "htmlEntity": [
       "&#127464;&#127464;",
       "&#x1F1E8;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇨",
     "name": "flag: Cocos (Keeling) Islands",
     "tags": [
+      "country flags",
       "cc",
       "flag",
       "cocos islands",
@@ -1311,23 +1181,20 @@
     "group": "Flags"
   },
   {
-    "id": 1673,
     "slug": "congo_kinshasa",
-    "shortcodes": [
-      "congo_kinshasa",
-      "flag_cd",
-      "flag_congo_kinshasa"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1E8 U+1F1E9",
     "htmlEntity": [
       "&#127464;&#127465;",
       "&#x1F1E8;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇩",
     "name": "flag: Congo - Kinshasa",
     "tags": [
+      "country flags",
       "cd",
       "flag",
       "congo kinshasa",
@@ -1338,23 +1205,20 @@
     "group": "Flags"
   },
   {
-    "id": 1674,
     "slug": "central_african_republic",
-    "shortcodes": [
-      "central_african_republic",
-      "flag_cf",
-      "flag_central_african_republic"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1E8 U+1F1EB",
     "htmlEntity": [
       "&#127464;&#127467;",
       "&#x1F1E8;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇫",
     "name": "flag: Central African Republic",
     "tags": [
+      "country flags",
       "cf",
       "flag",
       "central african republic",
@@ -1365,23 +1229,20 @@
     "group": "Flags"
   },
   {
-    "id": 1675,
     "slug": "congo_brazzaville",
-    "shortcodes": [
-      "congo_brazzaville",
-      "flag_cg",
-      "flag_congo_brazzaville"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1E8 U+1F1EC",
     "htmlEntity": [
       "&#127464;&#127468;",
       "&#x1F1E8;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇬",
     "name": "flag: Congo - Brazzaville",
     "tags": [
+      "country flags",
       "cg",
       "flag",
       "congo brazzaville",
@@ -1392,23 +1253,20 @@
     "group": "Flags"
   },
   {
-    "id": 1676,
     "slug": "switzerland",
-    "shortcodes": [
-      "switzerland",
-      "flag_ch",
-      "flag_switzerland"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1E8 U+1F1ED",
     "htmlEntity": [
       "&#127464;&#127469;",
       "&#x1F1E8;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇭",
     "name": "flag: Switzerland",
     "tags": [
+      "country flags",
       "ch",
       "flag",
       "switzerland",
@@ -1419,24 +1277,20 @@
     "group": "Flags"
   },
   {
-    "id": 1677,
     "slug": "cote_divoire",
-    "shortcodes": [
-      "cote_divoire",
-      "flag_ci",
-      "flag_cote_divoire",
-      "flag_c_te_d_ivoire"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1E8 U+1F1EE",
     "htmlEntity": [
       "&#127464;&#127470;",
       "&#x1F1E8;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇮",
     "name": "flag: Côte d’Ivoire",
     "tags": [
+      "country flags",
       "ci",
       "flag",
       "cote divoire",
@@ -1448,23 +1302,20 @@
     "group": "Flags"
   },
   {
-    "id": 1678,
     "slug": "cook_islands",
-    "shortcodes": [
-      "cook_islands",
-      "flag_ck",
-      "flag_cook_islands"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1E8 U+1F1F0",
     "htmlEntity": [
       "&#127464;&#127472;",
       "&#x1F1E8;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇰",
     "name": "flag: Cook Islands",
     "tags": [
+      "country flags",
       "ck",
       "flag",
       "cook islands",
@@ -1475,23 +1326,20 @@
     "group": "Flags"
   },
   {
-    "id": 1679,
     "slug": "chile",
-    "shortcodes": [
-      "chile",
-      "flag_cl",
-      "flag_chile"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1E8 U+1F1F1",
     "htmlEntity": [
       "&#127464;&#127473;",
       "&#x1F1E8;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇱",
     "name": "flag: Chile",
     "tags": [
+      "country flags",
       "cl",
       "flag",
       "chile",
@@ -1502,23 +1350,20 @@
     "group": "Flags"
   },
   {
-    "id": 1680,
     "slug": "cameroon",
-    "shortcodes": [
-      "cameroon",
-      "flag_cm",
-      "flag_cameroon"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1E8 U+1F1F2",
     "htmlEntity": [
       "&#127464;&#127474;",
       "&#x1F1E8;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇲",
     "name": "flag: Cameroon",
     "tags": [
+      "country flags",
       "cm",
       "flag",
       "cameroon",
@@ -1529,24 +1374,20 @@
     "group": "Flags"
   },
   {
-    "id": 1681,
     "slug": "cn",
-    "shortcodes": [
-      "cn",
-      "china",
-      "flag_cn",
-      "flag_china"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1E8 U+1F1F3",
     "htmlEntity": [
       "&#127464;&#127475;",
       "&#x1F1E8;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇳",
     "name": "flag: China",
     "tags": [
+      "country flags",
       "cn",
       "flag",
       "china",
@@ -1557,23 +1398,20 @@
     "group": "Flags"
   },
   {
-    "id": 1682,
     "slug": "colombia",
-    "shortcodes": [
-      "colombia",
-      "flag_co",
-      "flag_colombia"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1E8 U+1F1F4",
     "htmlEntity": [
       "&#127464;&#127476;",
       "&#x1F1E8;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇴",
     "name": "flag: Colombia",
     "tags": [
+      "country flags",
       "co",
       "flag",
       "colombia",
@@ -1584,23 +1422,20 @@
     "group": "Flags"
   },
   {
-    "id": 1683,
     "slug": "clipperton_island",
-    "shortcodes": [
-      "clipperton_island",
-      "flag_cp",
-      "flag_clipperton_island"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1E8 U+1F1F5",
     "htmlEntity": [
       "&#127464;&#127477;",
       "&#x1F1E8;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇵",
     "name": "flag: Clipperton Island",
     "tags": [
+      "country flags",
       "cp",
       "flag",
       "clipperton island",
@@ -1611,23 +1446,20 @@
     "group": "Flags"
   },
   {
-    "id": 1684,
     "slug": "costa_rica",
-    "shortcodes": [
-      "costa_rica",
-      "flag_cr",
-      "flag_costa_rica"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1E8 U+1F1F7",
     "htmlEntity": [
       "&#127464;&#127479;",
       "&#x1F1E8;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇷",
     "name": "flag: Costa Rica",
     "tags": [
+      "country flags",
       "cr",
       "flag",
       "costa rica",
@@ -1638,23 +1470,20 @@
     "group": "Flags"
   },
   {
-    "id": 1685,
     "slug": "cuba",
-    "shortcodes": [
-      "cuba",
-      "flag_cu",
-      "flag_cuba"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1E8 U+1F1FA",
     "htmlEntity": [
       "&#127464;&#127482;",
       "&#x1F1E8;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇺",
     "name": "flag: Cuba",
     "tags": [
+      "country flags",
       "cu",
       "flag",
       "cuba",
@@ -1665,23 +1494,20 @@
     "group": "Flags"
   },
   {
-    "id": 1686,
     "slug": "cape_verde",
-    "shortcodes": [
-      "cape_verde",
-      "flag_cv",
-      "flag_cape_verde"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1E8 U+1F1FB",
     "htmlEntity": [
       "&#127464;&#127483;",
       "&#x1F1E8;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇻",
     "name": "flag: Cape Verde",
     "tags": [
+      "country flags",
       "cv",
       "flag",
       "cape verde",
@@ -1692,24 +1518,20 @@
     "group": "Flags"
   },
   {
-    "id": 1687,
     "slug": "curacao",
-    "shortcodes": [
-      "curacao",
-      "flag_cw",
-      "flag_curacao",
-      "flag_cura_ao"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1E8 U+1F1FC",
     "htmlEntity": [
       "&#127464;&#127484;",
       "&#x1F1E8;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇼",
     "name": "flag: Curaçao",
     "tags": [
+      "country flags",
       "cw",
       "flag",
       "curacao",
@@ -1721,23 +1543,20 @@
     "group": "Flags"
   },
   {
-    "id": 1688,
     "slug": "christmas_island",
-    "shortcodes": [
-      "christmas_island",
-      "flag_cx",
-      "flag_christmas_island"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FD"
     ],
-    "unicode": "U+1F1E8 U+1F1FD",
     "htmlEntity": [
       "&#127464;&#127485;",
       "&#x1F1E8;&#x1F1FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇽",
     "name": "flag: Christmas Island",
     "tags": [
+      "country flags",
       "cx",
       "flag",
       "christmas island",
@@ -1748,23 +1567,20 @@
     "group": "Flags"
   },
   {
-    "id": 1689,
     "slug": "cyprus",
-    "shortcodes": [
-      "cyprus",
-      "flag_cy",
-      "flag_cyprus"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1E8 U+1F1FE",
     "htmlEntity": [
       "&#127464;&#127486;",
       "&#x1F1E8;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇾",
     "name": "flag: Cyprus",
     "tags": [
+      "country flags",
       "cy",
       "flag",
       "cyprus",
@@ -1775,24 +1591,20 @@
     "group": "Flags"
   },
   {
-    "id": 1690,
     "slug": "czech_republic",
-    "shortcodes": [
-      "czech_republic",
-      "czechia",
-      "flag_cz",
-      "flag_czechia"
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1E8 U+1F1FF",
     "htmlEntity": [
       "&#127464;&#127487;",
       "&#x1F1E8;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇨🇿",
     "name": "flag: Czechia",
     "tags": [
+      "country flags",
       "cz",
       "flag",
       "czech republic",
@@ -1804,24 +1616,20 @@
     "group": "Flags"
   },
   {
-    "id": 1691,
     "slug": "de",
-    "shortcodes": [
-      "de",
-      "flag_de",
-      "germany",
-      "flag_germany"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1E9 U+1F1EA",
     "htmlEntity": [
       "&#127465;&#127466;",
       "&#x1F1E9;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇪",
     "name": "flag: Germany",
     "tags": [
+      "country flags",
       "de",
       "flag",
       "flag de",
@@ -1832,23 +1640,20 @@
     "group": "Flags"
   },
   {
-    "id": 1692,
     "slug": "diego_garcia",
-    "shortcodes": [
-      "diego_garcia",
-      "flag_dg",
-      "flag_diego_garcia"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1E9 U+1F1EC",
     "htmlEntity": [
       "&#127465;&#127468;",
       "&#x1F1E9;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇬",
     "name": "flag: Diego Garcia",
     "tags": [
+      "country flags",
       "dg",
       "flag",
       "diego garcia",
@@ -1859,23 +1664,20 @@
     "group": "Flags"
   },
   {
-    "id": 1693,
     "slug": "djibouti",
-    "shortcodes": [
-      "djibouti",
-      "flag_dj",
-      "flag_djibouti"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1EF"
     ],
-    "unicode": "U+1F1E9 U+1F1EF",
     "htmlEntity": [
       "&#127465;&#127471;",
       "&#x1F1E9;&#x1F1EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇯",
     "name": "flag: Djibouti",
     "tags": [
+      "country flags",
       "dj",
       "flag",
       "djibouti",
@@ -1886,23 +1688,20 @@
     "group": "Flags"
   },
   {
-    "id": 1694,
     "slug": "denmark",
-    "shortcodes": [
-      "denmark",
-      "flag_dk",
-      "flag_denmark"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1E9 U+1F1F0",
     "htmlEntity": [
       "&#127465;&#127472;",
       "&#x1F1E9;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇰",
     "name": "flag: Denmark",
     "tags": [
+      "country flags",
       "dk",
       "flag",
       "denmark",
@@ -1913,23 +1712,20 @@
     "group": "Flags"
   },
   {
-    "id": 1695,
     "slug": "dominica",
-    "shortcodes": [
-      "dominica",
-      "flag_dm",
-      "flag_dominica"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1E9 U+1F1F2",
     "htmlEntity": [
       "&#127465;&#127474;",
       "&#x1F1E9;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇲",
     "name": "flag: Dominica",
     "tags": [
+      "country flags",
       "dm",
       "flag",
       "dominica",
@@ -1940,23 +1736,20 @@
     "group": "Flags"
   },
   {
-    "id": 1696,
     "slug": "dominican_republic",
-    "shortcodes": [
-      "dominican_republic",
-      "flag_do",
-      "flag_dominican_republic"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1E9 U+1F1F4",
     "htmlEntity": [
       "&#127465;&#127476;",
       "&#x1F1E9;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇴",
     "name": "flag: Dominican Republic",
     "tags": [
+      "country flags",
       "do",
       "flag",
       "dominican republic",
@@ -1967,23 +1760,20 @@
     "group": "Flags"
   },
   {
-    "id": 1697,
     "slug": "algeria",
-    "shortcodes": [
-      "algeria",
-      "flag_dz",
-      "flag_algeria"
+    "unicode": [
+      "U+1F1E9",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1E9 U+1F1FF",
     "htmlEntity": [
       "&#127465;&#127487;",
       "&#x1F1E9;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇩🇿",
     "name": "flag: Algeria",
     "tags": [
+      "country flags",
       "dz",
       "flag",
       "algeria",
@@ -1994,23 +1784,20 @@
     "group": "Flags"
   },
   {
-    "id": 1698,
     "slug": "ceuta_melilla",
-    "shortcodes": [
-      "ceuta_melilla",
-      "flag_ea",
-      "flag_ceuta_melilla"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1EA U+1F1E6",
     "htmlEntity": [
       "&#127466;&#127462;",
       "&#x1F1EA;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇦",
     "name": "flag: Ceuta & Melilla",
     "tags": [
+      "country flags",
       "ea",
       "flag",
       "ceuta melilla",
@@ -2021,23 +1808,20 @@
     "group": "Flags"
   },
   {
-    "id": 1699,
     "slug": "ecuador",
-    "shortcodes": [
-      "ecuador",
-      "flag_ec",
-      "flag_ecuador"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1EA U+1F1E8",
     "htmlEntity": [
       "&#127466;&#127464;",
       "&#x1F1EA;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇨",
     "name": "flag: Ecuador",
     "tags": [
+      "country flags",
       "ec",
       "flag",
       "ecuador",
@@ -2048,23 +1832,20 @@
     "group": "Flags"
   },
   {
-    "id": 1700,
     "slug": "estonia",
-    "shortcodes": [
-      "estonia",
-      "flag_ee",
-      "flag_estonia"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1EA U+1F1EA",
     "htmlEntity": [
       "&#127466;&#127466;",
       "&#x1F1EA;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇪",
     "name": "flag: Estonia",
     "tags": [
+      "country flags",
       "ee",
       "flag",
       "estonia",
@@ -2075,23 +1856,20 @@
     "group": "Flags"
   },
   {
-    "id": 1701,
     "slug": "egypt",
-    "shortcodes": [
-      "egypt",
-      "flag_eg",
-      "flag_egypt"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1EA U+1F1EC",
     "htmlEntity": [
       "&#127466;&#127468;",
       "&#x1F1EA;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇬",
     "name": "flag: Egypt",
     "tags": [
+      "country flags",
       "eg",
       "flag",
       "egypt",
@@ -2102,23 +1880,20 @@
     "group": "Flags"
   },
   {
-    "id": 1702,
     "slug": "western_sahara",
-    "shortcodes": [
-      "western_sahara",
-      "flag_eh",
-      "flag_western_sahara"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1EA U+1F1ED",
     "htmlEntity": [
       "&#127466;&#127469;",
       "&#x1F1EA;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇭",
     "name": "flag: Western Sahara",
     "tags": [
+      "country flags",
       "eh",
       "flag",
       "western sahara",
@@ -2129,23 +1904,20 @@
     "group": "Flags"
   },
   {
-    "id": 1703,
     "slug": "eritrea",
-    "shortcodes": [
-      "eritrea",
-      "flag_er",
-      "flag_eritrea"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1EA U+1F1F7",
     "htmlEntity": [
       "&#127466;&#127479;",
       "&#x1F1EA;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇷",
     "name": "flag: Eritrea",
     "tags": [
+      "country flags",
       "er",
       "flag",
       "eritrea",
@@ -2156,24 +1928,20 @@
     "group": "Flags"
   },
   {
-    "id": 1704,
     "slug": "es",
-    "shortcodes": [
-      "es",
-      "flag_es",
-      "spain",
-      "flag_spain"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1EA U+1F1F8",
     "htmlEntity": [
       "&#127466;&#127480;",
       "&#x1F1EA;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇸",
     "name": "flag: Spain",
     "tags": [
+      "country flags",
       "es",
       "flag",
       "flag es",
@@ -2184,23 +1952,20 @@
     "group": "Flags"
   },
   {
-    "id": 1705,
     "slug": "ethiopia",
-    "shortcodes": [
-      "ethiopia",
-      "flag_et",
-      "flag_ethiopia"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1EA U+1F1F9",
     "htmlEntity": [
       "&#127466;&#127481;",
       "&#x1F1EA;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇹",
     "name": "flag: Ethiopia",
     "tags": [
+      "country flags",
       "et",
       "flag",
       "ethiopia",
@@ -2211,24 +1976,20 @@
     "group": "Flags"
   },
   {
-    "id": 1706,
     "slug": "eu",
-    "shortcodes": [
-      "eu",
-      "european_union",
-      "flag_eu",
-      "flag_european_union"
+    "unicode": [
+      "U+1F1EA",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1EA U+1F1FA",
     "htmlEntity": [
       "&#127466;&#127482;",
       "&#x1F1EA;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇪🇺",
     "name": "flag: European Union",
     "tags": [
+      "country flags",
       "eu",
       "flag",
       "european union",
@@ -2239,23 +2000,20 @@
     "group": "Flags"
   },
   {
-    "id": 1707,
     "slug": "finland",
-    "shortcodes": [
-      "finland",
-      "flag_fi",
-      "flag_finland"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1EB U+1F1EE",
     "htmlEntity": [
       "&#127467;&#127470;",
       "&#x1F1EB;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇮",
     "name": "flag: Finland",
     "tags": [
+      "country flags",
       "fi",
       "flag",
       "finland",
@@ -2266,23 +2024,20 @@
     "group": "Flags"
   },
   {
-    "id": 1708,
     "slug": "fiji",
-    "shortcodes": [
-      "fiji",
-      "flag_fj",
-      "flag_fiji"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1EF"
     ],
-    "unicode": "U+1F1EB U+1F1EF",
     "htmlEntity": [
       "&#127467;&#127471;",
       "&#x1F1EB;&#x1F1EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇯",
     "name": "flag: Fiji",
     "tags": [
+      "country flags",
       "fj",
       "flag",
       "fiji",
@@ -2293,23 +2048,20 @@
     "group": "Flags"
   },
   {
-    "id": 1709,
     "slug": "falkland_islands",
-    "shortcodes": [
-      "falkland_islands",
-      "flag_fk",
-      "flag_falkland_islands"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1EB U+1F1F0",
     "htmlEntity": [
       "&#127467;&#127472;",
       "&#x1F1EB;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇰",
     "name": "flag: Falkland Islands",
     "tags": [
+      "country flags",
       "fk",
       "flag",
       "falkland islands",
@@ -2320,23 +2072,20 @@
     "group": "Flags"
   },
   {
-    "id": 1710,
     "slug": "micronesia",
-    "shortcodes": [
-      "micronesia",
-      "flag_fm",
-      "flag_micronesia"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1EB U+1F1F2",
     "htmlEntity": [
       "&#127467;&#127474;",
       "&#x1F1EB;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇲",
     "name": "flag: Micronesia",
     "tags": [
+      "country flags",
       "fm",
       "flag",
       "micronesia",
@@ -2347,23 +2096,20 @@
     "group": "Flags"
   },
   {
-    "id": 1711,
     "slug": "faroe_islands",
-    "shortcodes": [
-      "faroe_islands",
-      "flag_fo",
-      "flag_faroe_islands"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1EB U+1F1F4",
     "htmlEntity": [
       "&#127467;&#127476;",
       "&#x1F1EB;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇴",
     "name": "flag: Faroe Islands",
     "tags": [
+      "country flags",
       "fo",
       "flag",
       "faroe islands",
@@ -2374,24 +2120,20 @@
     "group": "Flags"
   },
   {
-    "id": 1712,
     "slug": "fr",
-    "shortcodes": [
-      "fr",
-      "flag_fr",
-      "france",
-      "flag_france"
+    "unicode": [
+      "U+1F1EB",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1EB U+1F1F7",
     "htmlEntity": [
       "&#127467;&#127479;",
       "&#x1F1EB;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇫🇷",
     "name": "flag: France",
     "tags": [
+      "country flags",
       "fr",
       "flag",
       "flag fr",
@@ -2402,23 +2144,20 @@
     "group": "Flags"
   },
   {
-    "id": 1713,
     "slug": "gabon",
-    "shortcodes": [
-      "gabon",
-      "flag_ga",
-      "flag_gabon"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1EC U+1F1E6",
     "htmlEntity": [
       "&#127468;&#127462;",
       "&#x1F1EC;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇦",
     "name": "flag: Gabon",
     "tags": [
+      "country flags",
       "ga",
       "flag",
       "gabon",
@@ -2429,25 +2168,20 @@
     "group": "Flags"
   },
   {
-    "id": 1714,
     "slug": "gb",
-    "shortcodes": [
-      "gb",
-      "uk",
-      "flag_gb",
-      "united_kingdom",
-      "flag_united_kingdom"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1E7"
     ],
-    "unicode": "U+1F1EC U+1F1E7",
     "htmlEntity": [
       "&#127468;&#127463;",
       "&#x1F1EC;&#x1F1E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇧",
     "name": "flag: United Kingdom",
     "tags": [
+      "country flags",
       "gb",
       "flag",
       "uk",
@@ -2459,23 +2193,20 @@
     "group": "Flags"
   },
   {
-    "id": 1715,
     "slug": "grenada",
-    "shortcodes": [
-      "grenada",
-      "flag_gd",
-      "flag_grenada"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1EC U+1F1E9",
     "htmlEntity": [
       "&#127468;&#127465;",
       "&#x1F1EC;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇩",
     "name": "flag: Grenada",
     "tags": [
+      "country flags",
       "gd",
       "flag",
       "grenada",
@@ -2486,23 +2217,20 @@
     "group": "Flags"
   },
   {
-    "id": 1716,
     "slug": "georgia",
-    "shortcodes": [
-      "georgia",
-      "flag_ge",
-      "flag_georgia"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1EC U+1F1EA",
     "htmlEntity": [
       "&#127468;&#127466;",
       "&#x1F1EC;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇪",
     "name": "flag: Georgia",
     "tags": [
+      "country flags",
       "ge",
       "flag",
       "georgia",
@@ -2513,23 +2241,20 @@
     "group": "Flags"
   },
   {
-    "id": 1717,
     "slug": "french_guiana",
-    "shortcodes": [
-      "french_guiana",
-      "flag_gf",
-      "flag_french_guiana"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1EC U+1F1EB",
     "htmlEntity": [
       "&#127468;&#127467;",
       "&#x1F1EC;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇫",
     "name": "flag: French Guiana",
     "tags": [
+      "country flags",
       "gf",
       "flag",
       "french guiana",
@@ -2540,23 +2265,20 @@
     "group": "Flags"
   },
   {
-    "id": 1718,
     "slug": "guernsey",
-    "shortcodes": [
-      "guernsey",
-      "flag_gg",
-      "flag_guernsey"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1EC U+1F1EC",
     "htmlEntity": [
       "&#127468;&#127468;",
       "&#x1F1EC;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇬",
     "name": "flag: Guernsey",
     "tags": [
+      "country flags",
       "gg",
       "flag",
       "guernsey",
@@ -2567,23 +2289,20 @@
     "group": "Flags"
   },
   {
-    "id": 1719,
     "slug": "ghana",
-    "shortcodes": [
-      "ghana",
-      "flag_gh",
-      "flag_ghana"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1EC U+1F1ED",
     "htmlEntity": [
       "&#127468;&#127469;",
       "&#x1F1EC;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇭",
     "name": "flag: Ghana",
     "tags": [
+      "country flags",
       "gh",
       "flag",
       "ghana",
@@ -2594,23 +2313,20 @@
     "group": "Flags"
   },
   {
-    "id": 1720,
     "slug": "gibraltar",
-    "shortcodes": [
-      "gibraltar",
-      "flag_gi",
-      "flag_gibraltar"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1EC U+1F1EE",
     "htmlEntity": [
       "&#127468;&#127470;",
       "&#x1F1EC;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇮",
     "name": "flag: Gibraltar",
     "tags": [
+      "country flags",
       "gi",
       "flag",
       "gibraltar",
@@ -2621,23 +2337,20 @@
     "group": "Flags"
   },
   {
-    "id": 1721,
     "slug": "greenland",
-    "shortcodes": [
-      "greenland",
-      "flag_gl",
-      "flag_greenland"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1EC U+1F1F1",
     "htmlEntity": [
       "&#127468;&#127473;",
       "&#x1F1EC;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇱",
     "name": "flag: Greenland",
     "tags": [
+      "country flags",
       "gl",
       "flag",
       "greenland",
@@ -2648,23 +2361,20 @@
     "group": "Flags"
   },
   {
-    "id": 1722,
     "slug": "gambia",
-    "shortcodes": [
-      "gambia",
-      "flag_gm",
-      "flag_gambia"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1EC U+1F1F2",
     "htmlEntity": [
       "&#127468;&#127474;",
       "&#x1F1EC;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇲",
     "name": "flag: Gambia",
     "tags": [
+      "country flags",
       "gm",
       "flag",
       "gambia",
@@ -2675,23 +2385,20 @@
     "group": "Flags"
   },
   {
-    "id": 1723,
     "slug": "guinea",
-    "shortcodes": [
-      "guinea",
-      "flag_gn",
-      "flag_guinea"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1EC U+1F1F3",
     "htmlEntity": [
       "&#127468;&#127475;",
       "&#x1F1EC;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇳",
     "name": "flag: Guinea",
     "tags": [
+      "country flags",
       "gn",
       "flag",
       "guinea",
@@ -2702,23 +2409,20 @@
     "group": "Flags"
   },
   {
-    "id": 1724,
     "slug": "guadeloupe",
-    "shortcodes": [
-      "guadeloupe",
-      "flag_gp",
-      "flag_guadeloupe"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1EC U+1F1F5",
     "htmlEntity": [
       "&#127468;&#127477;",
       "&#x1F1EC;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇵",
     "name": "flag: Guadeloupe",
     "tags": [
+      "country flags",
       "gp",
       "flag",
       "guadeloupe",
@@ -2729,23 +2433,20 @@
     "group": "Flags"
   },
   {
-    "id": 1725,
     "slug": "equatorial_guinea",
-    "shortcodes": [
-      "equatorial_guinea",
-      "flag_gq",
-      "flag_equatorial_guinea"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F6"
     ],
-    "unicode": "U+1F1EC U+1F1F6",
     "htmlEntity": [
       "&#127468;&#127478;",
       "&#x1F1EC;&#x1F1F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇶",
     "name": "flag: Equatorial Guinea",
     "tags": [
+      "country flags",
       "gq",
       "flag",
       "equatorial guinea",
@@ -2756,23 +2457,20 @@
     "group": "Flags"
   },
   {
-    "id": 1726,
     "slug": "greece",
-    "shortcodes": [
-      "greece",
-      "flag_gr",
-      "flag_greece"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1EC U+1F1F7",
     "htmlEntity": [
       "&#127468;&#127479;",
       "&#x1F1EC;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇷",
     "name": "flag: Greece",
     "tags": [
+      "country flags",
       "gr",
       "flag",
       "greece",
@@ -2783,23 +2481,20 @@
     "group": "Flags"
   },
   {
-    "id": 1727,
     "slug": "south_georgia_south_sandwich_islands",
-    "shortcodes": [
-      "south_georgia_south_sandwich_islands",
-      "flag_gs",
-      "flag_south_georgia_south_sandwich_islands"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1EC U+1F1F8",
     "htmlEntity": [
       "&#127468;&#127480;",
       "&#x1F1EC;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇸",
     "name": "flag: South Georgia & South Sandwich Islands",
     "tags": [
+      "country flags",
       "gs",
       "flag",
       "south georgia south sandwich islands",
@@ -2810,23 +2505,20 @@
     "group": "Flags"
   },
   {
-    "id": 1728,
     "slug": "guatemala",
-    "shortcodes": [
-      "guatemala",
-      "flag_gt",
-      "flag_guatemala"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1EC U+1F1F9",
     "htmlEntity": [
       "&#127468;&#127481;",
       "&#x1F1EC;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇹",
     "name": "flag: Guatemala",
     "tags": [
+      "country flags",
       "gt",
       "flag",
       "guatemala",
@@ -2837,23 +2529,20 @@
     "group": "Flags"
   },
   {
-    "id": 1729,
     "slug": "guam",
-    "shortcodes": [
-      "guam",
-      "flag_gu",
-      "flag_guam"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1EC U+1F1FA",
     "htmlEntity": [
       "&#127468;&#127482;",
       "&#x1F1EC;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇺",
     "name": "flag: Guam",
     "tags": [
+      "country flags",
       "gu",
       "flag",
       "guam",
@@ -2864,23 +2553,20 @@
     "group": "Flags"
   },
   {
-    "id": 1730,
     "slug": "guinea_bissau",
-    "shortcodes": [
-      "guinea_bissau",
-      "flag_gw",
-      "flag_guinea_bissau"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1EC U+1F1FC",
     "htmlEntity": [
       "&#127468;&#127484;",
       "&#x1F1EC;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇼",
     "name": "flag: Guinea-Bissau",
     "tags": [
+      "country flags",
       "gw",
       "flag",
       "guinea bissau",
@@ -2891,23 +2577,20 @@
     "group": "Flags"
   },
   {
-    "id": 1731,
     "slug": "guyana",
-    "shortcodes": [
-      "guyana",
-      "flag_gy",
-      "flag_guyana"
+    "unicode": [
+      "U+1F1EC",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1EC U+1F1FE",
     "htmlEntity": [
       "&#127468;&#127486;",
       "&#x1F1EC;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇬🇾",
     "name": "flag: Guyana",
     "tags": [
+      "country flags",
       "gy",
       "flag",
       "guyana",
@@ -2918,23 +2601,20 @@
     "group": "Flags"
   },
   {
-    "id": 1732,
     "slug": "hong_kong",
-    "shortcodes": [
-      "hong_kong",
-      "flag_hk",
-      "flag_hong_kong_sar_china"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1ED U+1F1F0",
     "htmlEntity": [
       "&#127469;&#127472;",
       "&#x1F1ED;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇰",
     "name": "flag: Hong Kong SAR China",
     "tags": [
+      "country flags",
       "hk",
       "flag",
       "hong kong",
@@ -2945,23 +2625,20 @@
     "group": "Flags"
   },
   {
-    "id": 1733,
     "slug": "heard_mcdonald_islands",
-    "shortcodes": [
-      "heard_mcdonald_islands",
-      "flag_hm",
-      "flag_heard_island_mcdonald_islands"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1ED U+1F1F2",
     "htmlEntity": [
       "&#127469;&#127474;",
       "&#x1F1ED;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇲",
     "name": "flag: Heard Island & McDonald Islands",
     "tags": [
+      "country flags",
       "hm",
       "flag",
       "heard mcdonald islands",
@@ -2972,23 +2649,20 @@
     "group": "Flags"
   },
   {
-    "id": 1734,
     "slug": "honduras",
-    "shortcodes": [
-      "honduras",
-      "flag_hn",
-      "flag_honduras"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1ED U+1F1F3",
     "htmlEntity": [
       "&#127469;&#127475;",
       "&#x1F1ED;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇳",
     "name": "flag: Honduras",
     "tags": [
+      "country flags",
       "hn",
       "flag",
       "honduras",
@@ -2999,23 +2673,20 @@
     "group": "Flags"
   },
   {
-    "id": 1735,
     "slug": "croatia",
-    "shortcodes": [
-      "croatia",
-      "flag_hr",
-      "flag_croatia"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1ED U+1F1F7",
     "htmlEntity": [
       "&#127469;&#127479;",
       "&#x1F1ED;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇷",
     "name": "flag: Croatia",
     "tags": [
+      "country flags",
       "hr",
       "flag",
       "croatia",
@@ -3026,23 +2697,20 @@
     "group": "Flags"
   },
   {
-    "id": 1736,
     "slug": "haiti",
-    "shortcodes": [
-      "haiti",
-      "flag_ht",
-      "flag_haiti"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1ED U+1F1F9",
     "htmlEntity": [
       "&#127469;&#127481;",
       "&#x1F1ED;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇹",
     "name": "flag: Haiti",
     "tags": [
+      "country flags",
       "ht",
       "flag",
       "haiti",
@@ -3053,23 +2721,20 @@
     "group": "Flags"
   },
   {
-    "id": 1737,
     "slug": "hungary",
-    "shortcodes": [
-      "hungary",
-      "flag_hu",
-      "flag_hungary"
+    "unicode": [
+      "U+1F1ED",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1ED U+1F1FA",
     "htmlEntity": [
       "&#127469;&#127482;",
       "&#x1F1ED;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇭🇺",
     "name": "flag: Hungary",
     "tags": [
+      "country flags",
       "hu",
       "flag",
       "hungary",
@@ -3080,23 +2745,20 @@
     "group": "Flags"
   },
   {
-    "id": 1738,
     "slug": "canary_islands",
-    "shortcodes": [
-      "canary_islands",
-      "flag_ic",
-      "flag_canary_islands"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1EE U+1F1E8",
     "htmlEntity": [
       "&#127470;&#127464;",
       "&#x1F1EE;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇨",
     "name": "flag: Canary Islands",
     "tags": [
+      "country flags",
       "ic",
       "flag",
       "canary islands",
@@ -3107,23 +2769,20 @@
     "group": "Flags"
   },
   {
-    "id": 1739,
     "slug": "indonesia",
-    "shortcodes": [
-      "indonesia",
-      "flag_id",
-      "flag_indonesia"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1EE U+1F1E9",
     "htmlEntity": [
       "&#127470;&#127465;",
       "&#x1F1EE;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇩",
     "name": "flag: Indonesia",
     "tags": [
+      "country flags",
       "id",
       "flag",
       "indonesia",
@@ -3134,23 +2793,20 @@
     "group": "Flags"
   },
   {
-    "id": 1740,
     "slug": "ireland",
-    "shortcodes": [
-      "ireland",
-      "flag_ie",
-      "flag_ireland"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1EE U+1F1EA",
     "htmlEntity": [
       "&#127470;&#127466;",
       "&#x1F1EE;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇪",
     "name": "flag: Ireland",
     "tags": [
+      "country flags",
       "ie",
       "flag",
       "ireland",
@@ -3161,23 +2817,20 @@
     "group": "Flags"
   },
   {
-    "id": 1741,
     "slug": "israel",
-    "shortcodes": [
-      "israel",
-      "flag_il",
-      "flag_israel"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1EE U+1F1F1",
     "htmlEntity": [
       "&#127470;&#127473;",
       "&#x1F1EE;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇱",
     "name": "flag: Israel",
     "tags": [
+      "country flags",
       "il",
       "flag",
       "israel",
@@ -3188,23 +2841,20 @@
     "group": "Flags"
   },
   {
-    "id": 1742,
     "slug": "isle_of_man",
-    "shortcodes": [
-      "isle_of_man",
-      "flag_im",
-      "flag_isle_of_man"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1EE U+1F1F2",
     "htmlEntity": [
       "&#127470;&#127474;",
       "&#x1F1EE;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇲",
     "name": "flag: Isle of Man",
     "tags": [
+      "country flags",
       "im",
       "flag",
       "isle of man",
@@ -3215,23 +2865,20 @@
     "group": "Flags"
   },
   {
-    "id": 1743,
     "slug": "india",
-    "shortcodes": [
-      "india",
-      "flag_in",
-      "flag_india"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1EE U+1F1F3",
     "htmlEntity": [
       "&#127470;&#127475;",
       "&#x1F1EE;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇳",
     "name": "flag: India",
     "tags": [
+      "country flags",
       "in",
       "flag",
       "india",
@@ -3242,23 +2889,20 @@
     "group": "Flags"
   },
   {
-    "id": 1744,
     "slug": "british_indian_ocean_territory",
-    "shortcodes": [
-      "british_indian_ocean_territory",
-      "flag_io",
-      "flag_british_indian_ocean_territory"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1EE U+1F1F4",
     "htmlEntity": [
       "&#127470;&#127476;",
       "&#x1F1EE;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇴",
     "name": "flag: British Indian Ocean Territory",
     "tags": [
+      "country flags",
       "io",
       "flag",
       "british indian ocean territory",
@@ -3269,23 +2913,20 @@
     "group": "Flags"
   },
   {
-    "id": 1745,
     "slug": "iran",
-    "shortcodes": [
-      "iran",
-      "flag_ir",
-      "flag_iran"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1EE U+1F1F7",
     "htmlEntity": [
       "&#127470;&#127479;",
       "&#x1F1EE;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇷",
     "name": "flag: Iran",
     "tags": [
+      "country flags",
       "ir",
       "flag",
       "iran",
@@ -3296,23 +2937,20 @@
     "group": "Flags"
   },
   {
-    "id": 1746,
     "slug": "iceland",
-    "shortcodes": [
-      "iceland",
-      "flag_is",
-      "flag_iceland"
+    "unicode": [
+      "U+1F1EE",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1EE U+1F1F8",
     "htmlEntity": [
       "&#127470;&#127480;",
       "&#x1F1EE;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇮🇸",
     "name": "flag: Iceland",
     "tags": [
+      "country flags",
       "is",
       "flag",
       "iceland",
@@ -3323,23 +2961,20 @@
     "group": "Flags"
   },
   {
-    "id": 1747,
     "slug": "jersey",
-    "shortcodes": [
-      "jersey",
-      "flag_je",
-      "flag_jersey"
+    "unicode": [
+      "U+1F1EF",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1EF U+1F1EA",
     "htmlEntity": [
       "&#127471;&#127466;",
       "&#x1F1EF;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇯🇪",
     "name": "flag: Jersey",
     "tags": [
+      "country flags",
       "je",
       "flag",
       "jersey",
@@ -3350,23 +2985,20 @@
     "group": "Flags"
   },
   {
-    "id": 1748,
     "slug": "jamaica",
-    "shortcodes": [
-      "jamaica",
-      "flag_jm",
-      "flag_jamaica"
+    "unicode": [
+      "U+1F1EF",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1EF U+1F1F2",
     "htmlEntity": [
       "&#127471;&#127474;",
       "&#x1F1EF;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇯🇲",
     "name": "flag: Jamaica",
     "tags": [
+      "country flags",
       "jm",
       "flag",
       "jamaica",
@@ -3377,23 +3009,20 @@
     "group": "Flags"
   },
   {
-    "id": 1749,
     "slug": "jordan",
-    "shortcodes": [
-      "jordan",
-      "flag_jo",
-      "flag_jordan"
+    "unicode": [
+      "U+1F1EF",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1EF U+1F1F4",
     "htmlEntity": [
       "&#127471;&#127476;",
       "&#x1F1EF;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇯🇴",
     "name": "flag: Jordan",
     "tags": [
+      "country flags",
       "jo",
       "flag",
       "jordan",
@@ -3404,24 +3033,20 @@
     "group": "Flags"
   },
   {
-    "id": 1750,
     "slug": "jp",
-    "shortcodes": [
-      "jp",
-      "flag_jp",
-      "japan",
-      "flag_japan"
+    "unicode": [
+      "U+1F1EF",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1EF U+1F1F5",
     "htmlEntity": [
       "&#127471;&#127477;",
       "&#x1F1EF;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇯🇵",
     "name": "flag: Japan",
     "tags": [
+      "country flags",
       "jp",
       "flag",
       "flag jp",
@@ -3432,23 +3057,20 @@
     "group": "Flags"
   },
   {
-    "id": 1751,
     "slug": "kenya",
-    "shortcodes": [
-      "kenya",
-      "flag_ke",
-      "flag_kenya"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F0 U+1F1EA",
     "htmlEntity": [
       "&#127472;&#127466;",
       "&#x1F1F0;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇪",
     "name": "flag: Kenya",
     "tags": [
+      "country flags",
       "ke",
       "flag",
       "kenya",
@@ -3459,23 +3081,20 @@
     "group": "Flags"
   },
   {
-    "id": 1752,
     "slug": "kyrgyzstan",
-    "shortcodes": [
-      "kyrgyzstan",
-      "flag_kg",
-      "flag_kyrgyzstan"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F0 U+1F1EC",
     "htmlEntity": [
       "&#127472;&#127468;",
       "&#x1F1F0;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇬",
     "name": "flag: Kyrgyzstan",
     "tags": [
+      "country flags",
       "kg",
       "flag",
       "kyrgyzstan",
@@ -3486,23 +3105,20 @@
     "group": "Flags"
   },
   {
-    "id": 1753,
     "slug": "kiribati",
-    "shortcodes": [
-      "kiribati",
-      "flag_ki",
-      "flag_kiribati"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1F0 U+1F1EE",
     "htmlEntity": [
       "&#127472;&#127470;",
       "&#x1F1F0;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇮",
     "name": "flag: Kiribati",
     "tags": [
+      "country flags",
       "ki",
       "flag",
       "kiribati",
@@ -3513,23 +3129,20 @@
     "group": "Flags"
   },
   {
-    "id": 1754,
     "slug": "comoros",
-    "shortcodes": [
-      "comoros",
-      "flag_km",
-      "flag_comoros"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F0 U+1F1F2",
     "htmlEntity": [
       "&#127472;&#127474;",
       "&#x1F1F0;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇲",
     "name": "flag: Comoros",
     "tags": [
+      "country flags",
       "km",
       "flag",
       "comoros",
@@ -3540,23 +3153,20 @@
     "group": "Flags"
   },
   {
-    "id": 1755,
     "slug": "st_kitts_nevis",
-    "shortcodes": [
-      "st_kitts_nevis",
-      "flag_kn",
-      "flag_st_kitts_nevis"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1F0 U+1F1F3",
     "htmlEntity": [
       "&#127472;&#127475;",
       "&#x1F1F0;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇳",
     "name": "flag: St. Kitts & Nevis",
     "tags": [
+      "country flags",
       "kn",
       "flag",
       "st kitts nevis",
@@ -3567,23 +3177,20 @@
     "group": "Flags"
   },
   {
-    "id": 1756,
     "slug": "north_korea",
-    "shortcodes": [
-      "north_korea",
-      "flag_kp",
-      "flag_north_korea"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1F0 U+1F1F5",
     "htmlEntity": [
       "&#127472;&#127477;",
       "&#x1F1F0;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇵",
     "name": "flag: North Korea",
     "tags": [
+      "country flags",
       "kp",
       "flag",
       "north korea",
@@ -3594,24 +3201,20 @@
     "group": "Flags"
   },
   {
-    "id": 1757,
     "slug": "kr",
-    "shortcodes": [
-      "kr",
-      "flag_kr",
-      "south_korea",
-      "flag_south_korea"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F0 U+1F1F7",
     "htmlEntity": [
       "&#127472;&#127479;",
       "&#x1F1F0;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇷",
     "name": "flag: South Korea",
     "tags": [
+      "country flags",
       "kr",
       "flag",
       "flag kr",
@@ -3622,23 +3225,20 @@
     "group": "Flags"
   },
   {
-    "id": 1758,
     "slug": "kuwait",
-    "shortcodes": [
-      "kuwait",
-      "flag_kw",
-      "flag_kuwait"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1F0 U+1F1FC",
     "htmlEntity": [
       "&#127472;&#127484;",
       "&#x1F1F0;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇼",
     "name": "flag: Kuwait",
     "tags": [
+      "country flags",
       "kw",
       "flag",
       "kuwait",
@@ -3649,23 +3249,20 @@
     "group": "Flags"
   },
   {
-    "id": 1759,
     "slug": "cayman_islands",
-    "shortcodes": [
-      "cayman_islands",
-      "flag_ky",
-      "flag_cayman_islands"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1F0 U+1F1FE",
     "htmlEntity": [
       "&#127472;&#127486;",
       "&#x1F1F0;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇾",
     "name": "flag: Cayman Islands",
     "tags": [
+      "country flags",
       "ky",
       "flag",
       "cayman islands",
@@ -3676,23 +3273,20 @@
     "group": "Flags"
   },
   {
-    "id": 1760,
     "slug": "kazakhstan",
-    "shortcodes": [
-      "kazakhstan",
-      "flag_kz",
-      "flag_kazakhstan"
+    "unicode": [
+      "U+1F1F0",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1F0 U+1F1FF",
     "htmlEntity": [
       "&#127472;&#127487;",
       "&#x1F1F0;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇰🇿",
     "name": "flag: Kazakhstan",
     "tags": [
+      "country flags",
       "kz",
       "flag",
       "kazakhstan",
@@ -3703,23 +3297,20 @@
     "group": "Flags"
   },
   {
-    "id": 1761,
     "slug": "laos",
-    "shortcodes": [
-      "laos",
-      "flag_la",
-      "flag_laos"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F1 U+1F1E6",
     "htmlEntity": [
       "&#127473;&#127462;",
       "&#x1F1F1;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇦",
     "name": "flag: Laos",
     "tags": [
+      "country flags",
       "la",
       "flag",
       "laos",
@@ -3730,23 +3321,20 @@
     "group": "Flags"
   },
   {
-    "id": 1762,
     "slug": "lebanon",
-    "shortcodes": [
-      "lebanon",
-      "flag_lb",
-      "flag_lebanon"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1E7"
     ],
-    "unicode": "U+1F1F1 U+1F1E7",
     "htmlEntity": [
       "&#127473;&#127463;",
       "&#x1F1F1;&#x1F1E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇧",
     "name": "flag: Lebanon",
     "tags": [
+      "country flags",
       "lb",
       "flag",
       "lebanon",
@@ -3757,23 +3345,20 @@
     "group": "Flags"
   },
   {
-    "id": 1763,
     "slug": "st_lucia",
-    "shortcodes": [
-      "st_lucia",
-      "flag_lc",
-      "flag_st_lucia"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1F1 U+1F1E8",
     "htmlEntity": [
       "&#127473;&#127464;",
       "&#x1F1F1;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇨",
     "name": "flag: St. Lucia",
     "tags": [
+      "country flags",
       "lc",
       "flag",
       "st lucia",
@@ -3784,23 +3369,20 @@
     "group": "Flags"
   },
   {
-    "id": 1764,
     "slug": "liechtenstein",
-    "shortcodes": [
-      "liechtenstein",
-      "flag_li",
-      "flag_liechtenstein"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1F1 U+1F1EE",
     "htmlEntity": [
       "&#127473;&#127470;",
       "&#x1F1F1;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇮",
     "name": "flag: Liechtenstein",
     "tags": [
+      "country flags",
       "li",
       "flag",
       "liechtenstein",
@@ -3811,23 +3393,20 @@
     "group": "Flags"
   },
   {
-    "id": 1765,
     "slug": "sri_lanka",
-    "shortcodes": [
-      "sri_lanka",
-      "flag_lk",
-      "flag_sri_lanka"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1F1 U+1F1F0",
     "htmlEntity": [
       "&#127473;&#127472;",
       "&#x1F1F1;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇰",
     "name": "flag: Sri Lanka",
     "tags": [
+      "country flags",
       "lk",
       "flag",
       "sri lanka",
@@ -3838,23 +3417,20 @@
     "group": "Flags"
   },
   {
-    "id": 1766,
     "slug": "liberia",
-    "shortcodes": [
-      "liberia",
-      "flag_lr",
-      "flag_liberia"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F1 U+1F1F7",
     "htmlEntity": [
       "&#127473;&#127479;",
       "&#x1F1F1;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇷",
     "name": "flag: Liberia",
     "tags": [
+      "country flags",
       "lr",
       "flag",
       "liberia",
@@ -3865,23 +3441,20 @@
     "group": "Flags"
   },
   {
-    "id": 1767,
     "slug": "lesotho",
-    "shortcodes": [
-      "lesotho",
-      "flag_ls",
-      "flag_lesotho"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1F1 U+1F1F8",
     "htmlEntity": [
       "&#127473;&#127480;",
       "&#x1F1F1;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇸",
     "name": "flag: Lesotho",
     "tags": [
+      "country flags",
       "ls",
       "flag",
       "lesotho",
@@ -3892,23 +3465,20 @@
     "group": "Flags"
   },
   {
-    "id": 1768,
     "slug": "lithuania",
-    "shortcodes": [
-      "lithuania",
-      "flag_lt",
-      "flag_lithuania"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1F1 U+1F1F9",
     "htmlEntity": [
       "&#127473;&#127481;",
       "&#x1F1F1;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇹",
     "name": "flag: Lithuania",
     "tags": [
+      "country flags",
       "lt",
       "flag",
       "lithuania",
@@ -3919,23 +3489,20 @@
     "group": "Flags"
   },
   {
-    "id": 1769,
     "slug": "luxembourg",
-    "shortcodes": [
-      "luxembourg",
-      "flag_lu",
-      "flag_luxembourg"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1F1 U+1F1FA",
     "htmlEntity": [
       "&#127473;&#127482;",
       "&#x1F1F1;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇺",
     "name": "flag: Luxembourg",
     "tags": [
+      "country flags",
       "lu",
       "flag",
       "luxembourg",
@@ -3946,23 +3513,20 @@
     "group": "Flags"
   },
   {
-    "id": 1770,
     "slug": "latvia",
-    "shortcodes": [
-      "latvia",
-      "flag_lv",
-      "flag_latvia"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1F1 U+1F1FB",
     "htmlEntity": [
       "&#127473;&#127483;",
       "&#x1F1F1;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇻",
     "name": "flag: Latvia",
     "tags": [
+      "country flags",
       "lv",
       "flag",
       "latvia",
@@ -3973,23 +3537,20 @@
     "group": "Flags"
   },
   {
-    "id": 1771,
     "slug": "libya",
-    "shortcodes": [
-      "libya",
-      "flag_ly",
-      "flag_libya"
+    "unicode": [
+      "U+1F1F1",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1F1 U+1F1FE",
     "htmlEntity": [
       "&#127473;&#127486;",
       "&#x1F1F1;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇱🇾",
     "name": "flag: Libya",
     "tags": [
+      "country flags",
       "ly",
       "flag",
       "libya",
@@ -4000,23 +3561,20 @@
     "group": "Flags"
   },
   {
-    "id": 1772,
     "slug": "morocco",
-    "shortcodes": [
-      "morocco",
-      "flag_ma",
-      "flag_morocco"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F2 U+1F1E6",
     "htmlEntity": [
       "&#127474;&#127462;",
       "&#x1F1F2;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇦",
     "name": "flag: Morocco",
     "tags": [
+      "country flags",
       "ma",
       "flag",
       "morocco",
@@ -4027,23 +3585,20 @@
     "group": "Flags"
   },
   {
-    "id": 1773,
     "slug": "monaco",
-    "shortcodes": [
-      "monaco",
-      "flag_mc",
-      "flag_monaco"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1F2 U+1F1E8",
     "htmlEntity": [
       "&#127474;&#127464;",
       "&#x1F1F2;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇨",
     "name": "flag: Monaco",
     "tags": [
+      "country flags",
       "mc",
       "flag",
       "monaco",
@@ -4054,23 +3609,20 @@
     "group": "Flags"
   },
   {
-    "id": 1774,
     "slug": "moldova",
-    "shortcodes": [
-      "moldova",
-      "flag_md",
-      "flag_moldova"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1F2 U+1F1E9",
     "htmlEntity": [
       "&#127474;&#127465;",
       "&#x1F1F2;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇩",
     "name": "flag: Moldova",
     "tags": [
+      "country flags",
       "md",
       "flag",
       "moldova",
@@ -4081,23 +3633,20 @@
     "group": "Flags"
   },
   {
-    "id": 1775,
     "slug": "montenegro",
-    "shortcodes": [
-      "montenegro",
-      "flag_me",
-      "flag_montenegro"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F2 U+1F1EA",
     "htmlEntity": [
       "&#127474;&#127466;",
       "&#x1F1F2;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇪",
     "name": "flag: Montenegro",
     "tags": [
+      "country flags",
       "me",
       "flag",
       "montenegro",
@@ -4108,23 +3657,20 @@
     "group": "Flags"
   },
   {
-    "id": 1776,
     "slug": "st_martin",
-    "shortcodes": [
-      "st_martin",
-      "flag_mf",
-      "flag_st_martin"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1F2 U+1F1EB",
     "htmlEntity": [
       "&#127474;&#127467;",
       "&#x1F1F2;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇫",
     "name": "flag: St. Martin",
     "tags": [
+      "country flags",
       "mf",
       "flag",
       "st martin",
@@ -4135,23 +3681,20 @@
     "group": "Flags"
   },
   {
-    "id": 1777,
     "slug": "madagascar",
-    "shortcodes": [
-      "madagascar",
-      "flag_mg",
-      "flag_madagascar"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F2 U+1F1EC",
     "htmlEntity": [
       "&#127474;&#127468;",
       "&#x1F1F2;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇬",
     "name": "flag: Madagascar",
     "tags": [
+      "country flags",
       "mg",
       "flag",
       "madagascar",
@@ -4162,23 +3705,20 @@
     "group": "Flags"
   },
   {
-    "id": 1778,
     "slug": "marshall_islands",
-    "shortcodes": [
-      "marshall_islands",
-      "flag_mh",
-      "flag_marshall_islands"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1F2 U+1F1ED",
     "htmlEntity": [
       "&#127474;&#127469;",
       "&#x1F1F2;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇭",
     "name": "flag: Marshall Islands",
     "tags": [
+      "country flags",
       "mh",
       "flag",
       "marshall islands",
@@ -4189,23 +3729,20 @@
     "group": "Flags"
   },
   {
-    "id": 1779,
     "slug": "macedonia",
-    "shortcodes": [
-      "macedonia",
-      "flag_mk",
-      "flag_north_macedonia"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1F2 U+1F1F0",
     "htmlEntity": [
       "&#127474;&#127472;",
       "&#x1F1F2;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇰",
     "name": "flag: North Macedonia",
     "tags": [
+      "country flags",
       "mk",
       "flag",
       "macedonia",
@@ -4216,23 +3753,20 @@
     "group": "Flags"
   },
   {
-    "id": 1780,
     "slug": "mali",
-    "shortcodes": [
-      "mali",
-      "flag_ml",
-      "flag_mali"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1F2 U+1F1F1",
     "htmlEntity": [
       "&#127474;&#127473;",
       "&#x1F1F2;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇱",
     "name": "flag: Mali",
     "tags": [
+      "country flags",
       "ml",
       "flag",
       "mali",
@@ -4243,24 +3777,20 @@
     "group": "Flags"
   },
   {
-    "id": 1781,
     "slug": "myanmar",
-    "shortcodes": [
-      "myanmar",
-      "burma",
-      "flag_mm",
-      "flag_myanmar_burma"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F2 U+1F1F2",
     "htmlEntity": [
       "&#127474;&#127474;",
       "&#x1F1F2;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇲",
     "name": "flag: Myanmar (Burma)",
     "tags": [
+      "country flags",
       "mm",
       "flag",
       "myanmar",
@@ -4272,23 +3802,20 @@
     "group": "Flags"
   },
   {
-    "id": 1782,
     "slug": "mongolia",
-    "shortcodes": [
-      "mongolia",
-      "flag_mn",
-      "flag_mongolia"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1F2 U+1F1F3",
     "htmlEntity": [
       "&#127474;&#127475;",
       "&#x1F1F2;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇳",
     "name": "flag: Mongolia",
     "tags": [
+      "country flags",
       "mn",
       "flag",
       "mongolia",
@@ -4299,24 +3826,20 @@
     "group": "Flags"
   },
   {
-    "id": 1783,
     "slug": "macau",
-    "shortcodes": [
-      "macau",
-      "flag_mo",
-      "macao",
-      "flag_macao_sar_china"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1F2 U+1F1F4",
     "htmlEntity": [
       "&#127474;&#127476;",
       "&#x1F1F2;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇴",
     "name": "flag: Macao SAR China",
     "tags": [
+      "country flags",
       "mo",
       "flag",
       "macau",
@@ -4328,23 +3851,20 @@
     "group": "Flags"
   },
   {
-    "id": 1784,
     "slug": "northern_mariana_islands",
-    "shortcodes": [
-      "northern_mariana_islands",
-      "flag_mp",
-      "flag_northern_mariana_islands"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1F2 U+1F1F5",
     "htmlEntity": [
       "&#127474;&#127477;",
       "&#x1F1F2;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇵",
     "name": "flag: Northern Mariana Islands",
     "tags": [
+      "country flags",
       "mp",
       "flag",
       "northern mariana islands",
@@ -4355,23 +3875,20 @@
     "group": "Flags"
   },
   {
-    "id": 1785,
     "slug": "martinique",
-    "shortcodes": [
-      "martinique",
-      "flag_mq",
-      "flag_martinique"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F6"
     ],
-    "unicode": "U+1F1F2 U+1F1F6",
     "htmlEntity": [
       "&#127474;&#127478;",
       "&#x1F1F2;&#x1F1F6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇶",
     "name": "flag: Martinique",
     "tags": [
+      "country flags",
       "mq",
       "flag",
       "martinique",
@@ -4382,23 +3899,20 @@
     "group": "Flags"
   },
   {
-    "id": 1786,
     "slug": "mauritania",
-    "shortcodes": [
-      "mauritania",
-      "flag_mr",
-      "flag_mauritania"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F2 U+1F1F7",
     "htmlEntity": [
       "&#127474;&#127479;",
       "&#x1F1F2;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇷",
     "name": "flag: Mauritania",
     "tags": [
+      "country flags",
       "mr",
       "flag",
       "mauritania",
@@ -4409,23 +3923,20 @@
     "group": "Flags"
   },
   {
-    "id": 1787,
     "slug": "montserrat",
-    "shortcodes": [
-      "montserrat",
-      "flag_ms",
-      "flag_montserrat"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1F2 U+1F1F8",
     "htmlEntity": [
       "&#127474;&#127480;",
       "&#x1F1F2;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇸",
     "name": "flag: Montserrat",
     "tags": [
+      "country flags",
       "ms",
       "flag",
       "montserrat",
@@ -4436,23 +3947,20 @@
     "group": "Flags"
   },
   {
-    "id": 1788,
     "slug": "malta",
-    "shortcodes": [
-      "malta",
-      "flag_mt",
-      "flag_malta"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1F2 U+1F1F9",
     "htmlEntity": [
       "&#127474;&#127481;",
       "&#x1F1F2;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇹",
     "name": "flag: Malta",
     "tags": [
+      "country flags",
       "mt",
       "flag",
       "malta",
@@ -4463,23 +3971,20 @@
     "group": "Flags"
   },
   {
-    "id": 1789,
     "slug": "mauritius",
-    "shortcodes": [
-      "mauritius",
-      "flag_mu",
-      "flag_mauritius"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1F2 U+1F1FA",
     "htmlEntity": [
       "&#127474;&#127482;",
       "&#x1F1F2;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇺",
     "name": "flag: Mauritius",
     "tags": [
+      "country flags",
       "mu",
       "flag",
       "mauritius",
@@ -4490,23 +3995,20 @@
     "group": "Flags"
   },
   {
-    "id": 1790,
     "slug": "maldives",
-    "shortcodes": [
-      "maldives",
-      "flag_mv",
-      "flag_maldives"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1F2 U+1F1FB",
     "htmlEntity": [
       "&#127474;&#127483;",
       "&#x1F1F2;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇻",
     "name": "flag: Maldives",
     "tags": [
+      "country flags",
       "mv",
       "flag",
       "maldives",
@@ -4517,23 +4019,20 @@
     "group": "Flags"
   },
   {
-    "id": 1791,
     "slug": "malawi",
-    "shortcodes": [
-      "malawi",
-      "flag_mw",
-      "flag_malawi"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1F2 U+1F1FC",
     "htmlEntity": [
       "&#127474;&#127484;",
       "&#x1F1F2;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇼",
     "name": "flag: Malawi",
     "tags": [
+      "country flags",
       "mw",
       "flag",
       "malawi",
@@ -4544,23 +4043,20 @@
     "group": "Flags"
   },
   {
-    "id": 1792,
     "slug": "mexico",
-    "shortcodes": [
-      "mexico",
-      "flag_mx",
-      "flag_mexico"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FD"
     ],
-    "unicode": "U+1F1F2 U+1F1FD",
     "htmlEntity": [
       "&#127474;&#127485;",
       "&#x1F1F2;&#x1F1FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇽",
     "name": "flag: Mexico",
     "tags": [
+      "country flags",
       "mx",
       "flag",
       "mexico",
@@ -4571,23 +4067,20 @@
     "group": "Flags"
   },
   {
-    "id": 1793,
     "slug": "malaysia",
-    "shortcodes": [
-      "malaysia",
-      "flag_my",
-      "flag_malaysia"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1F2 U+1F1FE",
     "htmlEntity": [
       "&#127474;&#127486;",
       "&#x1F1F2;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇾",
     "name": "flag: Malaysia",
     "tags": [
+      "country flags",
       "my",
       "flag",
       "malaysia",
@@ -4598,23 +4091,20 @@
     "group": "Flags"
   },
   {
-    "id": 1794,
     "slug": "mozambique",
-    "shortcodes": [
-      "mozambique",
-      "flag_mz",
-      "flag_mozambique"
+    "unicode": [
+      "U+1F1F2",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1F2 U+1F1FF",
     "htmlEntity": [
       "&#127474;&#127487;",
       "&#x1F1F2;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇲🇿",
     "name": "flag: Mozambique",
     "tags": [
+      "country flags",
       "mz",
       "flag",
       "mozambique",
@@ -4625,23 +4115,20 @@
     "group": "Flags"
   },
   {
-    "id": 1795,
     "slug": "namibia",
-    "shortcodes": [
-      "namibia",
-      "flag_na",
-      "flag_namibia"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F3 U+1F1E6",
     "htmlEntity": [
       "&#127475;&#127462;",
       "&#x1F1F3;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇦",
     "name": "flag: Namibia",
     "tags": [
+      "country flags",
       "na",
       "flag",
       "namibia",
@@ -4652,23 +4139,20 @@
     "group": "Flags"
   },
   {
-    "id": 1796,
     "slug": "new_caledonia",
-    "shortcodes": [
-      "new_caledonia",
-      "flag_nc",
-      "flag_new_caledonia"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1F3 U+1F1E8",
     "htmlEntity": [
       "&#127475;&#127464;",
       "&#x1F1F3;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇨",
     "name": "flag: New Caledonia",
     "tags": [
+      "country flags",
       "nc",
       "flag",
       "new caledonia",
@@ -4679,23 +4163,20 @@
     "group": "Flags"
   },
   {
-    "id": 1797,
     "slug": "niger",
-    "shortcodes": [
-      "niger",
-      "flag_ne",
-      "flag_niger"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F3 U+1F1EA",
     "htmlEntity": [
       "&#127475;&#127466;",
       "&#x1F1F3;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇪",
     "name": "flag: Niger",
     "tags": [
+      "country flags",
       "ne",
       "flag",
       "niger",
@@ -4706,23 +4187,20 @@
     "group": "Flags"
   },
   {
-    "id": 1798,
     "slug": "norfolk_island",
-    "shortcodes": [
-      "norfolk_island",
-      "flag_nf",
-      "flag_norfolk_island"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1F3 U+1F1EB",
     "htmlEntity": [
       "&#127475;&#127467;",
       "&#x1F1F3;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇫",
     "name": "flag: Norfolk Island",
     "tags": [
+      "country flags",
       "nf",
       "flag",
       "norfolk island",
@@ -4733,23 +4211,20 @@
     "group": "Flags"
   },
   {
-    "id": 1799,
     "slug": "nigeria",
-    "shortcodes": [
-      "nigeria",
-      "flag_ng",
-      "flag_nigeria"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F3 U+1F1EC",
     "htmlEntity": [
       "&#127475;&#127468;",
       "&#x1F1F3;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇬",
     "name": "flag: Nigeria",
     "tags": [
+      "country flags",
       "ng",
       "flag",
       "nigeria",
@@ -4760,23 +4235,20 @@
     "group": "Flags"
   },
   {
-    "id": 1800,
     "slug": "nicaragua",
-    "shortcodes": [
-      "nicaragua",
-      "flag_ni",
-      "flag_nicaragua"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1F3 U+1F1EE",
     "htmlEntity": [
       "&#127475;&#127470;",
       "&#x1F1F3;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇮",
     "name": "flag: Nicaragua",
     "tags": [
+      "country flags",
       "ni",
       "flag",
       "nicaragua",
@@ -4787,23 +4259,20 @@
     "group": "Flags"
   },
   {
-    "id": 1801,
     "slug": "netherlands",
-    "shortcodes": [
-      "netherlands",
-      "flag_nl",
-      "flag_netherlands"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1F3 U+1F1F1",
     "htmlEntity": [
       "&#127475;&#127473;",
       "&#x1F1F3;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇱",
     "name": "flag: Netherlands",
     "tags": [
+      "country flags",
       "nl",
       "flag",
       "netherlands",
@@ -4814,23 +4283,20 @@
     "group": "Flags"
   },
   {
-    "id": 1802,
     "slug": "norway",
-    "shortcodes": [
-      "norway",
-      "flag_no",
-      "flag_norway"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1F3 U+1F1F4",
     "htmlEntity": [
       "&#127475;&#127476;",
       "&#x1F1F3;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇴",
     "name": "flag: Norway",
     "tags": [
+      "country flags",
       "no",
       "flag",
       "norway",
@@ -4841,23 +4307,20 @@
     "group": "Flags"
   },
   {
-    "id": 1803,
     "slug": "nepal",
-    "shortcodes": [
-      "nepal",
-      "flag_np",
-      "flag_nepal"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1F5"
     ],
-    "unicode": "U+1F1F3 U+1F1F5",
     "htmlEntity": [
       "&#127475;&#127477;",
       "&#x1F1F3;&#x1F1F5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇵",
     "name": "flag: Nepal",
     "tags": [
+      "country flags",
       "np",
       "flag",
       "nepal",
@@ -4868,23 +4331,20 @@
     "group": "Flags"
   },
   {
-    "id": 1804,
     "slug": "nauru",
-    "shortcodes": [
-      "nauru",
-      "flag_nr",
-      "flag_nauru"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F3 U+1F1F7",
     "htmlEntity": [
       "&#127475;&#127479;",
       "&#x1F1F3;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇷",
     "name": "flag: Nauru",
     "tags": [
+      "country flags",
       "nr",
       "flag",
       "nauru",
@@ -4895,23 +4355,20 @@
     "group": "Flags"
   },
   {
-    "id": 1805,
     "slug": "niue",
-    "shortcodes": [
-      "niue",
-      "flag_nu",
-      "flag_niue"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1F3 U+1F1FA",
     "htmlEntity": [
       "&#127475;&#127482;",
       "&#x1F1F3;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇺",
     "name": "flag: Niue",
     "tags": [
+      "country flags",
       "nu",
       "flag",
       "niue",
@@ -4922,23 +4379,20 @@
     "group": "Flags"
   },
   {
-    "id": 1806,
     "slug": "new_zealand",
-    "shortcodes": [
-      "new_zealand",
-      "flag_nz",
-      "flag_new_zealand"
+    "unicode": [
+      "U+1F1F3",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1F3 U+1F1FF",
     "htmlEntity": [
       "&#127475;&#127487;",
       "&#x1F1F3;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇳🇿",
     "name": "flag: New Zealand",
     "tags": [
+      "country flags",
       "nz",
       "flag",
       "new zealand",
@@ -4949,23 +4403,20 @@
     "group": "Flags"
   },
   {
-    "id": 1807,
     "slug": "oman",
-    "shortcodes": [
-      "oman",
-      "flag_om",
-      "flag_oman"
+    "unicode": [
+      "U+1F1F4",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F4 U+1F1F2",
     "htmlEntity": [
       "&#127476;&#127474;",
       "&#x1F1F4;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇴🇲",
     "name": "flag: Oman",
     "tags": [
+      "country flags",
       "om",
       "flag",
       "oman",
@@ -4976,23 +4427,20 @@
     "group": "Flags"
   },
   {
-    "id": 1808,
     "slug": "panama",
-    "shortcodes": [
-      "panama",
-      "flag_pa",
-      "flag_panama"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F5 U+1F1E6",
     "htmlEntity": [
       "&#127477;&#127462;",
       "&#x1F1F5;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇦",
     "name": "flag: Panama",
     "tags": [
+      "country flags",
       "pa",
       "flag",
       "panama",
@@ -5003,23 +4451,20 @@
     "group": "Flags"
   },
   {
-    "id": 1809,
     "slug": "peru",
-    "shortcodes": [
-      "peru",
-      "flag_pe",
-      "flag_peru"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F5 U+1F1EA",
     "htmlEntity": [
       "&#127477;&#127466;",
       "&#x1F1F5;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇪",
     "name": "flag: Peru",
     "tags": [
+      "country flags",
       "pe",
       "flag",
       "peru",
@@ -5030,23 +4475,20 @@
     "group": "Flags"
   },
   {
-    "id": 1810,
     "slug": "french_polynesia",
-    "shortcodes": [
-      "french_polynesia",
-      "flag_pf",
-      "flag_french_polynesia"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1F5 U+1F1EB",
     "htmlEntity": [
       "&#127477;&#127467;",
       "&#x1F1F5;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇫",
     "name": "flag: French Polynesia",
     "tags": [
+      "country flags",
       "pf",
       "flag",
       "french polynesia",
@@ -5057,23 +4499,20 @@
     "group": "Flags"
   },
   {
-    "id": 1811,
     "slug": "papua_new_guinea",
-    "shortcodes": [
-      "papua_new_guinea",
-      "flag_pg",
-      "flag_papua_new_guinea"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F5 U+1F1EC",
     "htmlEntity": [
       "&#127477;&#127468;",
       "&#x1F1F5;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇬",
     "name": "flag: Papua New Guinea",
     "tags": [
+      "country flags",
       "pg",
       "flag",
       "papua new guinea",
@@ -5084,23 +4523,20 @@
     "group": "Flags"
   },
   {
-    "id": 1812,
     "slug": "philippines",
-    "shortcodes": [
-      "philippines",
-      "flag_ph",
-      "flag_philippines"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1F5 U+1F1ED",
     "htmlEntity": [
       "&#127477;&#127469;",
       "&#x1F1F5;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇭",
     "name": "flag: Philippines",
     "tags": [
+      "country flags",
       "ph",
       "flag",
       "philippines",
@@ -5111,23 +4547,20 @@
     "group": "Flags"
   },
   {
-    "id": 1813,
     "slug": "pakistan",
-    "shortcodes": [
-      "pakistan",
-      "flag_pk",
-      "flag_pakistan"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1F5 U+1F1F0",
     "htmlEntity": [
       "&#127477;&#127472;",
       "&#x1F1F5;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇰",
     "name": "flag: Pakistan",
     "tags": [
+      "country flags",
       "pk",
       "flag",
       "pakistan",
@@ -5138,23 +4571,20 @@
     "group": "Flags"
   },
   {
-    "id": 1814,
     "slug": "poland",
-    "shortcodes": [
-      "poland",
-      "flag_pl",
-      "flag_poland"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1F5 U+1F1F1",
     "htmlEntity": [
       "&#127477;&#127473;",
       "&#x1F1F5;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇱",
     "name": "flag: Poland",
     "tags": [
+      "country flags",
       "pl",
       "flag",
       "poland",
@@ -5165,23 +4595,20 @@
     "group": "Flags"
   },
   {
-    "id": 1815,
     "slug": "st_pierre_miquelon",
-    "shortcodes": [
-      "st_pierre_miquelon",
-      "flag_pm",
-      "flag_st_pierre_miquelon"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F5 U+1F1F2",
     "htmlEntity": [
       "&#127477;&#127474;",
       "&#x1F1F5;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇲",
     "name": "flag: St. Pierre & Miquelon",
     "tags": [
+      "country flags",
       "pm",
       "flag",
       "st pierre miquelon",
@@ -5192,23 +4619,20 @@
     "group": "Flags"
   },
   {
-    "id": 1816,
     "slug": "pitcairn_islands",
-    "shortcodes": [
-      "pitcairn_islands",
-      "flag_pn",
-      "flag_pitcairn_islands"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1F5 U+1F1F3",
     "htmlEntity": [
       "&#127477;&#127475;",
       "&#x1F1F5;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇳",
     "name": "flag: Pitcairn Islands",
     "tags": [
+      "country flags",
       "pn",
       "flag",
       "pitcairn islands",
@@ -5219,23 +4643,20 @@
     "group": "Flags"
   },
   {
-    "id": 1817,
     "slug": "puerto_rico",
-    "shortcodes": [
-      "puerto_rico",
-      "flag_pr",
-      "flag_puerto_rico"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F5 U+1F1F7",
     "htmlEntity": [
       "&#127477;&#127479;",
       "&#x1F1F5;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇷",
     "name": "flag: Puerto Rico",
     "tags": [
+      "country flags",
       "pr",
       "flag",
       "puerto rico",
@@ -5246,23 +4667,20 @@
     "group": "Flags"
   },
   {
-    "id": 1818,
     "slug": "palestinian_territories",
-    "shortcodes": [
-      "palestinian_territories",
-      "flag_ps",
-      "flag_palestinian_territories"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1F5 U+1F1F8",
     "htmlEntity": [
       "&#127477;&#127480;",
       "&#x1F1F5;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇸",
     "name": "flag: Palestinian Territories",
     "tags": [
+      "country flags",
       "ps",
       "flag",
       "palestinian territories",
@@ -5273,23 +4691,20 @@
     "group": "Flags"
   },
   {
-    "id": 1819,
     "slug": "portugal",
-    "shortcodes": [
-      "portugal",
-      "flag_pt",
-      "flag_portugal"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1F5 U+1F1F9",
     "htmlEntity": [
       "&#127477;&#127481;",
       "&#x1F1F5;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇹",
     "name": "flag: Portugal",
     "tags": [
+      "country flags",
       "pt",
       "flag",
       "portugal",
@@ -5300,23 +4715,20 @@
     "group": "Flags"
   },
   {
-    "id": 1820,
     "slug": "palau",
-    "shortcodes": [
-      "palau",
-      "flag_pw",
-      "flag_palau"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1F5 U+1F1FC",
     "htmlEntity": [
       "&#127477;&#127484;",
       "&#x1F1F5;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇼",
     "name": "flag: Palau",
     "tags": [
+      "country flags",
       "pw",
       "flag",
       "palau",
@@ -5327,23 +4739,20 @@
     "group": "Flags"
   },
   {
-    "id": 1821,
     "slug": "paraguay",
-    "shortcodes": [
-      "paraguay",
-      "flag_py",
-      "flag_paraguay"
+    "unicode": [
+      "U+1F1F5",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1F5 U+1F1FE",
     "htmlEntity": [
       "&#127477;&#127486;",
       "&#x1F1F5;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇵🇾",
     "name": "flag: Paraguay",
     "tags": [
+      "country flags",
       "py",
       "flag",
       "paraguay",
@@ -5354,23 +4763,20 @@
     "group": "Flags"
   },
   {
-    "id": 1822,
     "slug": "qatar",
-    "shortcodes": [
-      "qatar",
-      "flag_qa",
-      "flag_qatar"
+    "unicode": [
+      "U+1F1F6",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F6 U+1F1E6",
     "htmlEntity": [
       "&#127478;&#127462;",
       "&#x1F1F6;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇶🇦",
     "name": "flag: Qatar",
     "tags": [
+      "country flags",
       "qa",
       "flag",
       "qatar",
@@ -5381,24 +4787,20 @@
     "group": "Flags"
   },
   {
-    "id": 1823,
     "slug": "reunion",
-    "shortcodes": [
-      "reunion",
-      "flag_re",
-      "flag_reunion",
-      "flag_r_union"
+    "unicode": [
+      "U+1F1F7",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F7 U+1F1EA",
     "htmlEntity": [
       "&#127479;&#127466;",
       "&#x1F1F7;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇷🇪",
     "name": "flag: Réunion",
     "tags": [
+      "country flags",
       "re",
       "flag",
       "reunion",
@@ -5410,23 +4812,20 @@
     "group": "Flags"
   },
   {
-    "id": 1824,
     "slug": "romania",
-    "shortcodes": [
-      "romania",
-      "flag_ro",
-      "flag_romania"
+    "unicode": [
+      "U+1F1F7",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1F7 U+1F1F4",
     "htmlEntity": [
       "&#127479;&#127476;",
       "&#x1F1F7;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇷🇴",
     "name": "flag: Romania",
     "tags": [
+      "country flags",
       "ro",
       "flag",
       "romania",
@@ -5437,23 +4836,20 @@
     "group": "Flags"
   },
   {
-    "id": 1825,
     "slug": "serbia",
-    "shortcodes": [
-      "serbia",
-      "flag_rs",
-      "flag_serbia"
+    "unicode": [
+      "U+1F1F7",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1F7 U+1F1F8",
     "htmlEntity": [
       "&#127479;&#127480;",
       "&#x1F1F7;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇷🇸",
     "name": "flag: Serbia",
     "tags": [
+      "country flags",
       "rs",
       "flag",
       "serbia",
@@ -5464,24 +4860,20 @@
     "group": "Flags"
   },
   {
-    "id": 1826,
     "slug": "ru",
-    "shortcodes": [
-      "ru",
-      "flag_ru",
-      "russia",
-      "flag_russia"
+    "unicode": [
+      "U+1F1F7",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1F7 U+1F1FA",
     "htmlEntity": [
       "&#127479;&#127482;",
       "&#x1F1F7;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇷🇺",
     "name": "flag: Russia",
     "tags": [
+      "country flags",
       "ru",
       "flag",
       "flag ru",
@@ -5492,23 +4884,20 @@
     "group": "Flags"
   },
   {
-    "id": 1827,
     "slug": "rwanda",
-    "shortcodes": [
-      "rwanda",
-      "flag_rw",
-      "flag_rwanda"
+    "unicode": [
+      "U+1F1F7",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1F7 U+1F1FC",
     "htmlEntity": [
       "&#127479;&#127484;",
       "&#x1F1F7;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇷🇼",
     "name": "flag: Rwanda",
     "tags": [
+      "country flags",
       "rw",
       "flag",
       "rwanda",
@@ -5519,23 +4908,20 @@
     "group": "Flags"
   },
   {
-    "id": 1828,
     "slug": "saudi_arabia",
-    "shortcodes": [
-      "saudi_arabia",
-      "flag_sa",
-      "flag_saudi_arabia"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F8 U+1F1E6",
     "htmlEntity": [
       "&#127480;&#127462;",
       "&#x1F1F8;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇦",
     "name": "flag: Saudi Arabia",
     "tags": [
+      "country flags",
       "sa",
       "flag",
       "saudi arabia",
@@ -5546,23 +4932,20 @@
     "group": "Flags"
   },
   {
-    "id": 1829,
     "slug": "solomon_islands",
-    "shortcodes": [
-      "solomon_islands",
-      "flag_sb",
-      "flag_solomon_islands"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1E7"
     ],
-    "unicode": "U+1F1F8 U+1F1E7",
     "htmlEntity": [
       "&#127480;&#127463;",
       "&#x1F1F8;&#x1F1E7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇧",
     "name": "flag: Solomon Islands",
     "tags": [
+      "country flags",
       "sb",
       "flag",
       "solomon islands",
@@ -5573,23 +4956,20 @@
     "group": "Flags"
   },
   {
-    "id": 1830,
     "slug": "seychelles",
-    "shortcodes": [
-      "seychelles",
-      "flag_sc",
-      "flag_seychelles"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1F8 U+1F1E8",
     "htmlEntity": [
       "&#127480;&#127464;",
       "&#x1F1F8;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇨",
     "name": "flag: Seychelles",
     "tags": [
+      "country flags",
       "sc",
       "flag",
       "seychelles",
@@ -5600,23 +4980,20 @@
     "group": "Flags"
   },
   {
-    "id": 1831,
     "slug": "sudan",
-    "shortcodes": [
-      "sudan",
-      "flag_sd",
-      "flag_sudan"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1F8 U+1F1E9",
     "htmlEntity": [
       "&#127480;&#127465;",
       "&#x1F1F8;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇩",
     "name": "flag: Sudan",
     "tags": [
+      "country flags",
       "sd",
       "flag",
       "sudan",
@@ -5627,23 +5004,20 @@
     "group": "Flags"
   },
   {
-    "id": 1832,
     "slug": "sweden",
-    "shortcodes": [
-      "sweden",
-      "flag_se",
-      "flag_sweden"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1F8 U+1F1EA",
     "htmlEntity": [
       "&#127480;&#127466;",
       "&#x1F1F8;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇪",
     "name": "flag: Sweden",
     "tags": [
+      "country flags",
       "se",
       "flag",
       "sweden",
@@ -5654,23 +5028,20 @@
     "group": "Flags"
   },
   {
-    "id": 1833,
     "slug": "singapore",
-    "shortcodes": [
-      "singapore",
-      "flag_sg",
-      "flag_singapore"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F8 U+1F1EC",
     "htmlEntity": [
       "&#127480;&#127468;",
       "&#x1F1F8;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇬",
     "name": "flag: Singapore",
     "tags": [
+      "country flags",
       "sg",
       "flag",
       "singapore",
@@ -5681,23 +5052,20 @@
     "group": "Flags"
   },
   {
-    "id": 1834,
     "slug": "st_helena",
-    "shortcodes": [
-      "st_helena",
-      "flag_sh",
-      "flag_st_helena_ascension_tristan_da_cunha"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1F8 U+1F1ED",
     "htmlEntity": [
       "&#127480;&#127469;",
       "&#x1F1F8;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇭",
     "name": "flag: St. Helena, Ascension & Tristan da Cunha",
     "tags": [
+      "country flags",
       "sh",
       "flag",
       "st helena",
@@ -5708,23 +5076,20 @@
     "group": "Flags"
   },
   {
-    "id": 1835,
     "slug": "slovenia",
-    "shortcodes": [
-      "slovenia",
-      "flag_si",
-      "flag_slovenia"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1F8 U+1F1EE",
     "htmlEntity": [
       "&#127480;&#127470;",
       "&#x1F1F8;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇮",
     "name": "flag: Slovenia",
     "tags": [
+      "country flags",
       "si",
       "flag",
       "slovenia",
@@ -5735,23 +5100,20 @@
     "group": "Flags"
   },
   {
-    "id": 1836,
     "slug": "svalbard_jan_mayen",
-    "shortcodes": [
-      "svalbard_jan_mayen",
-      "flag_sj",
-      "flag_svalbard_jan_mayen"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1EF"
     ],
-    "unicode": "U+1F1F8 U+1F1EF",
     "htmlEntity": [
       "&#127480;&#127471;",
       "&#x1F1F8;&#x1F1EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇯",
     "name": "flag: Svalbard & Jan Mayen",
     "tags": [
+      "country flags",
       "sj",
       "flag",
       "svalbard jan mayen",
@@ -5762,23 +5124,20 @@
     "group": "Flags"
   },
   {
-    "id": 1837,
     "slug": "slovakia",
-    "shortcodes": [
-      "slovakia",
-      "flag_sk",
-      "flag_slovakia"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1F8 U+1F1F0",
     "htmlEntity": [
       "&#127480;&#127472;",
       "&#x1F1F8;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇰",
     "name": "flag: Slovakia",
     "tags": [
+      "country flags",
       "sk",
       "flag",
       "slovakia",
@@ -5789,23 +5148,20 @@
     "group": "Flags"
   },
   {
-    "id": 1838,
     "slug": "sierra_leone",
-    "shortcodes": [
-      "sierra_leone",
-      "flag_sl",
-      "flag_sierra_leone"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1F8 U+1F1F1",
     "htmlEntity": [
       "&#127480;&#127473;",
       "&#x1F1F8;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇱",
     "name": "flag: Sierra Leone",
     "tags": [
+      "country flags",
       "sl",
       "flag",
       "sierra leone",
@@ -5816,23 +5172,20 @@
     "group": "Flags"
   },
   {
-    "id": 1839,
     "slug": "san_marino",
-    "shortcodes": [
-      "san_marino",
-      "flag_sm",
-      "flag_san_marino"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F8 U+1F1F2",
     "htmlEntity": [
       "&#127480;&#127474;",
       "&#x1F1F8;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇲",
     "name": "flag: San Marino",
     "tags": [
+      "country flags",
       "sm",
       "flag",
       "san marino",
@@ -5843,23 +5196,20 @@
     "group": "Flags"
   },
   {
-    "id": 1840,
     "slug": "senegal",
-    "shortcodes": [
-      "senegal",
-      "flag_sn",
-      "flag_senegal"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1F8 U+1F1F3",
     "htmlEntity": [
       "&#127480;&#127475;",
       "&#x1F1F8;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇳",
     "name": "flag: Senegal",
     "tags": [
+      "country flags",
       "sn",
       "flag",
       "senegal",
@@ -5870,23 +5220,20 @@
     "group": "Flags"
   },
   {
-    "id": 1841,
     "slug": "somalia",
-    "shortcodes": [
-      "somalia",
-      "flag_so",
-      "flag_somalia"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1F8 U+1F1F4",
     "htmlEntity": [
       "&#127480;&#127476;",
       "&#x1F1F8;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇴",
     "name": "flag: Somalia",
     "tags": [
+      "country flags",
       "so",
       "flag",
       "somalia",
@@ -5897,23 +5244,20 @@
     "group": "Flags"
   },
   {
-    "id": 1842,
     "slug": "suriname",
-    "shortcodes": [
-      "suriname",
-      "flag_sr",
-      "flag_suriname"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F8 U+1F1F7",
     "htmlEntity": [
       "&#127480;&#127479;",
       "&#x1F1F8;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇷",
     "name": "flag: Suriname",
     "tags": [
+      "country flags",
       "sr",
       "flag",
       "suriname",
@@ -5924,23 +5268,20 @@
     "group": "Flags"
   },
   {
-    "id": 1843,
     "slug": "south_sudan",
-    "shortcodes": [
-      "south_sudan",
-      "flag_ss",
-      "flag_south_sudan"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1F8 U+1F1F8",
     "htmlEntity": [
       "&#127480;&#127480;",
       "&#x1F1F8;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇸",
     "name": "flag: South Sudan",
     "tags": [
+      "country flags",
       "ss",
       "flag",
       "south sudan",
@@ -5951,24 +5292,20 @@
     "group": "Flags"
   },
   {
-    "id": 1844,
     "slug": "sao_tome_principe",
-    "shortcodes": [
-      "sao_tome_principe",
-      "flag_st",
-      "flag_sao_tome_principe",
-      "flag_s_o_tom_pr_ncipe"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1F8 U+1F1F9",
     "htmlEntity": [
       "&#127480;&#127481;",
       "&#x1F1F8;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇹",
     "name": "flag: São Tomé & Príncipe",
     "tags": [
+      "country flags",
       "st",
       "flag",
       "sao tome principe",
@@ -5980,23 +5317,20 @@
     "group": "Flags"
   },
   {
-    "id": 1845,
     "slug": "el_salvador",
-    "shortcodes": [
-      "el_salvador",
-      "flag_sv",
-      "flag_el_salvador"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1F8 U+1F1FB",
     "htmlEntity": [
       "&#127480;&#127483;",
       "&#x1F1F8;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇻",
     "name": "flag: El Salvador",
     "tags": [
+      "country flags",
       "sv",
       "flag",
       "el salvador",
@@ -6007,23 +5341,20 @@
     "group": "Flags"
   },
   {
-    "id": 1846,
     "slug": "sint_maarten",
-    "shortcodes": [
-      "sint_maarten",
-      "flag_sx",
-      "flag_sint_maarten"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1FD"
     ],
-    "unicode": "U+1F1F8 U+1F1FD",
     "htmlEntity": [
       "&#127480;&#127485;",
       "&#x1F1F8;&#x1F1FD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇽",
     "name": "flag: Sint Maarten",
     "tags": [
+      "country flags",
       "sx",
       "flag",
       "sint maarten",
@@ -6034,23 +5365,20 @@
     "group": "Flags"
   },
   {
-    "id": 1847,
     "slug": "syria",
-    "shortcodes": [
-      "syria",
-      "flag_sy",
-      "flag_syria"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1FE"
     ],
-    "unicode": "U+1F1F8 U+1F1FE",
     "htmlEntity": [
       "&#127480;&#127486;",
       "&#x1F1F8;&#x1F1FE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇾",
     "name": "flag: Syria",
     "tags": [
+      "country flags",
       "sy",
       "flag",
       "syria",
@@ -6061,24 +5389,20 @@
     "group": "Flags"
   },
   {
-    "id": 1848,
     "slug": "swaziland",
-    "shortcodes": [
-      "swaziland",
-      "eswatini",
-      "flag_sz",
-      "flag_eswatini"
+    "unicode": [
+      "U+1F1F8",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1F8 U+1F1FF",
     "htmlEntity": [
       "&#127480;&#127487;",
       "&#x1F1F8;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇸🇿",
     "name": "flag: Eswatini",
     "tags": [
+      "country flags",
       "sz",
       "flag",
       "swaziland",
@@ -6090,23 +5414,20 @@
     "group": "Flags"
   },
   {
-    "id": 1849,
     "slug": "tristan_da_cunha",
-    "shortcodes": [
-      "tristan_da_cunha",
-      "flag_ta",
-      "flag_tristan_da_cunha"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1F9 U+1F1E6",
     "htmlEntity": [
       "&#127481;&#127462;",
       "&#x1F1F9;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇦",
     "name": "flag: Tristan da Cunha",
     "tags": [
+      "country flags",
       "ta",
       "flag",
       "tristan da cunha",
@@ -6117,23 +5438,20 @@
     "group": "Flags"
   },
   {
-    "id": 1850,
     "slug": "turks_caicos_islands",
-    "shortcodes": [
-      "turks_caicos_islands",
-      "flag_tc",
-      "flag_turks_caicos_islands"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1F9 U+1F1E8",
     "htmlEntity": [
       "&#127481;&#127464;",
       "&#x1F1F9;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇨",
     "name": "flag: Turks & Caicos Islands",
     "tags": [
+      "country flags",
       "tc",
       "flag",
       "turks caicos islands",
@@ -6144,23 +5462,20 @@
     "group": "Flags"
   },
   {
-    "id": 1851,
     "slug": "chad",
-    "shortcodes": [
-      "chad",
-      "flag_td",
-      "flag_chad"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1E9"
     ],
-    "unicode": "U+1F1F9 U+1F1E9",
     "htmlEntity": [
       "&#127481;&#127465;",
       "&#x1F1F9;&#x1F1E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇩",
     "name": "flag: Chad",
     "tags": [
+      "country flags",
       "td",
       "flag",
       "chad",
@@ -6171,23 +5486,20 @@
     "group": "Flags"
   },
   {
-    "id": 1852,
     "slug": "french_southern_territories",
-    "shortcodes": [
-      "french_southern_territories",
-      "flag_tf",
-      "flag_french_southern_and_antarctic_lands"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1F9 U+1F1EB",
     "htmlEntity": [
       "&#127481;&#127467;",
       "&#x1F1F9;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇫",
     "name": "flag: French Southern and Antarctic Lands",
     "tags": [
+      "country flags",
       "tf",
       "flag",
       "french southern territories",
@@ -6198,23 +5510,20 @@
     "group": "Flags"
   },
   {
-    "id": 1853,
     "slug": "togo",
-    "shortcodes": [
-      "togo",
-      "flag_tg",
-      "flag_togo"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1F9 U+1F1EC",
     "htmlEntity": [
       "&#127481;&#127468;",
       "&#x1F1F9;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇬",
     "name": "flag: Togo",
     "tags": [
+      "country flags",
       "tg",
       "flag",
       "togo",
@@ -6225,23 +5534,20 @@
     "group": "Flags"
   },
   {
-    "id": 1854,
     "slug": "thailand",
-    "shortcodes": [
-      "thailand",
-      "flag_th",
-      "flag_thailand"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1ED"
     ],
-    "unicode": "U+1F1F9 U+1F1ED",
     "htmlEntity": [
       "&#127481;&#127469;",
       "&#x1F1F9;&#x1F1ED;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇭",
     "name": "flag: Thailand",
     "tags": [
+      "country flags",
       "th",
       "flag",
       "thailand",
@@ -6252,23 +5558,20 @@
     "group": "Flags"
   },
   {
-    "id": 1855,
     "slug": "tajikistan",
-    "shortcodes": [
-      "tajikistan",
-      "flag_tj",
-      "flag_tajikistan"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1EF"
     ],
-    "unicode": "U+1F1F9 U+1F1EF",
     "htmlEntity": [
       "&#127481;&#127471;",
       "&#x1F1F9;&#x1F1EF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇯",
     "name": "flag: Tajikistan",
     "tags": [
+      "country flags",
       "tj",
       "flag",
       "tajikistan",
@@ -6279,23 +5582,20 @@
     "group": "Flags"
   },
   {
-    "id": 1856,
     "slug": "tokelau",
-    "shortcodes": [
-      "tokelau",
-      "flag_tk",
-      "flag_tokelau"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1F9 U+1F1F0",
     "htmlEntity": [
       "&#127481;&#127472;",
       "&#x1F1F9;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇰",
     "name": "flag: Tokelau",
     "tags": [
+      "country flags",
       "tk",
       "flag",
       "tokelau",
@@ -6306,23 +5606,20 @@
     "group": "Flags"
   },
   {
-    "id": 1857,
     "slug": "timor_leste",
-    "shortcodes": [
-      "timor_leste",
-      "flag_tl",
-      "flag_timor_leste"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F1"
     ],
-    "unicode": "U+1F1F9 U+1F1F1",
     "htmlEntity": [
       "&#127481;&#127473;",
       "&#x1F1F9;&#x1F1F1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇱",
     "name": "flag: Timor-Leste",
     "tags": [
+      "country flags",
       "tl",
       "flag",
       "timor leste",
@@ -6333,23 +5630,20 @@
     "group": "Flags"
   },
   {
-    "id": 1858,
     "slug": "turkmenistan",
-    "shortcodes": [
-      "turkmenistan",
-      "flag_tm",
-      "flag_turkmenistan"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1F9 U+1F1F2",
     "htmlEntity": [
       "&#127481;&#127474;",
       "&#x1F1F9;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇲",
     "name": "flag: Turkmenistan",
     "tags": [
+      "country flags",
       "tm",
       "flag",
       "turkmenistan",
@@ -6360,23 +5654,20 @@
     "group": "Flags"
   },
   {
-    "id": 1859,
     "slug": "tunisia",
-    "shortcodes": [
-      "tunisia",
-      "flag_tn",
-      "flag_tunisia"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1F9 U+1F1F3",
     "htmlEntity": [
       "&#127481;&#127475;",
       "&#x1F1F9;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇳",
     "name": "flag: Tunisia",
     "tags": [
+      "country flags",
       "tn",
       "flag",
       "tunisia",
@@ -6387,23 +5678,20 @@
     "group": "Flags"
   },
   {
-    "id": 1860,
     "slug": "tonga",
-    "shortcodes": [
-      "tonga",
-      "flag_to",
-      "flag_tonga"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F4"
     ],
-    "unicode": "U+1F1F9 U+1F1F4",
     "htmlEntity": [
       "&#127481;&#127476;",
       "&#x1F1F9;&#x1F1F4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇴",
     "name": "flag: Tonga",
     "tags": [
+      "country flags",
       "to",
       "flag",
       "tonga",
@@ -6414,25 +5702,20 @@
     "group": "Flags"
   },
   {
-    "id": 1861,
     "slug": "tr",
-    "shortcodes": [
-      "tr",
-      "flag_tr",
-      "turkey_tr",
-      "flag_turkiye",
-      "flag_t_rkiye"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F7"
     ],
-    "unicode": "U+1F1F9 U+1F1F7",
     "htmlEntity": [
       "&#127481;&#127479;",
       "&#x1F1F9;&#x1F1F7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇷",
     "name": "flag: Türkiye",
     "tags": [
+      "country flags",
       "tr",
       "flag",
       "flag tr",
@@ -6444,23 +5727,20 @@
     "group": "Flags"
   },
   {
-    "id": 1862,
     "slug": "trinidad_tobago",
-    "shortcodes": [
-      "trinidad_tobago",
-      "flag_tt",
-      "flag_trinidad_tobago"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1F9 U+1F1F9",
     "htmlEntity": [
       "&#127481;&#127481;",
       "&#x1F1F9;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇹",
     "name": "flag: Trinidad & Tobago",
     "tags": [
+      "country flags",
       "tt",
       "flag",
       "trinidad tobago",
@@ -6471,23 +5751,20 @@
     "group": "Flags"
   },
   {
-    "id": 1863,
     "slug": "tuvalu",
-    "shortcodes": [
-      "tuvalu",
-      "flag_tv",
-      "flag_tuvalu"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1FB"
     ],
-    "unicode": "U+1F1F9 U+1F1FB",
     "htmlEntity": [
       "&#127481;&#127483;",
       "&#x1F1F9;&#x1F1FB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇻",
     "name": "flag: Tuvalu",
     "tags": [
+      "country flags",
       "tv",
       "flag",
       "tuvalu",
@@ -6498,23 +5775,20 @@
     "group": "Flags"
   },
   {
-    "id": 1864,
     "slug": "taiwan",
-    "shortcodes": [
-      "taiwan",
-      "flag_tw",
-      "flag_taiwan"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1F9 U+1F1FC",
     "htmlEntity": [
       "&#127481;&#127484;",
       "&#x1F1F9;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇼",
     "name": "flag: Taiwan",
     "tags": [
+      "country flags",
       "tw",
       "flag",
       "taiwan",
@@ -6525,23 +5799,20 @@
     "group": "Flags"
   },
   {
-    "id": 1865,
     "slug": "tanzania",
-    "shortcodes": [
-      "tanzania",
-      "flag_tz",
-      "flag_tanzania"
+    "unicode": [
+      "U+1F1F9",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1F9 U+1F1FF",
     "htmlEntity": [
       "&#127481;&#127487;",
       "&#x1F1F9;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇹🇿",
     "name": "flag: Tanzania",
     "tags": [
+      "country flags",
       "tz",
       "flag",
       "tanzania",
@@ -6552,23 +5823,20 @@
     "group": "Flags"
   },
   {
-    "id": 1866,
     "slug": "ukraine",
-    "shortcodes": [
-      "ukraine",
-      "flag_ua",
-      "flag_ukraine"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1FA U+1F1E6",
     "htmlEntity": [
       "&#127482;&#127462;",
       "&#x1F1FA;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇦",
     "name": "flag: Ukraine",
     "tags": [
+      "country flags",
       "ua",
       "flag",
       "ukraine",
@@ -6579,23 +5847,20 @@
     "group": "Flags"
   },
   {
-    "id": 1867,
     "slug": "uganda",
-    "shortcodes": [
-      "uganda",
-      "flag_ug",
-      "flag_uganda"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1FA U+1F1EC",
     "htmlEntity": [
       "&#127482;&#127468;",
       "&#x1F1FA;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇬",
     "name": "flag: Uganda",
     "tags": [
+      "country flags",
       "ug",
       "flag",
       "uganda",
@@ -6606,24 +5871,20 @@
     "group": "Flags"
   },
   {
-    "id": 1868,
     "slug": "us_outlying_islands",
-    "shortcodes": [
-      "us_outlying_islands",
-      "flag_um",
-      "flag_us_outlying_islands",
-      "flag_u_s_outlying_islands"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1FA U+1F1F2",
     "htmlEntity": [
       "&#127482;&#127474;",
       "&#x1F1FA;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇲",
     "name": "flag: U.S. Outlying Islands",
     "tags": [
+      "country flags",
       "um",
       "flag",
       "us outlying islands",
@@ -6635,24 +5896,20 @@
     "group": "Flags"
   },
   {
-    "id": 1869,
     "slug": "united_nations",
-    "shortcodes": [
-      "united_nations",
-      "flag_un",
-      "un",
-      "flag_united_nations"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1FA U+1F1F3",
     "htmlEntity": [
       "&#127482;&#127475;",
       "&#x1F1FA;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇳",
     "name": "flag: United Nations",
     "tags": [
+      "country flags",
       "un",
       "flag",
       "united nations",
@@ -6663,25 +5920,20 @@
     "group": "Flags"
   },
   {
-    "id": 1870,
     "slug": "us",
-    "shortcodes": [
-      "us",
-      "flag_us",
-      "united_states",
-      "usa",
-      "flag_united_states"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1FA U+1F1F8",
     "htmlEntity": [
       "&#127482;&#127480;",
       "&#x1F1FA;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇸",
     "name": "flag: United States",
     "tags": [
+      "country flags",
       "us",
       "flag",
       "flag us",
@@ -6693,23 +5945,20 @@
     "group": "Flags"
   },
   {
-    "id": 1871,
     "slug": "uzbekistan",
-    "shortcodes": [
-      "uzbekistan",
-      "flag_uz",
-      "flag_uzbekistan"
+    "unicode": [
+      "U+1F1FA",
+      "U+1F1FF"
     ],
-    "unicode": "U+1F1FA U+1F1FF",
     "htmlEntity": [
       "&#127482;&#127487;",
       "&#x1F1FA;&#x1F1FF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇺🇿",
     "name": "flag: Uzbekistan",
     "tags": [
+      "country flags",
       "uz",
       "flag",
       "uzbekistan",
@@ -6720,23 +5969,20 @@
     "group": "Flags"
   },
   {
-    "id": 1872,
     "slug": "vatican_city",
-    "shortcodes": [
-      "vatican_city",
-      "flag_va",
-      "flag_vatican_city"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1FB U+1F1E6",
     "htmlEntity": [
       "&#127483;&#127462;",
       "&#x1F1FB;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇦",
     "name": "flag: Vatican City",
     "tags": [
+      "country flags",
       "va",
       "flag",
       "vatican city",
@@ -6747,23 +5993,20 @@
     "group": "Flags"
   },
   {
-    "id": 1873,
     "slug": "st_vincent_grenadines",
-    "shortcodes": [
-      "st_vincent_grenadines",
-      "flag_vc",
-      "flag_st_vincent_grenadines"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1E8"
     ],
-    "unicode": "U+1F1FB U+1F1E8",
     "htmlEntity": [
       "&#127483;&#127464;",
       "&#x1F1FB;&#x1F1E8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇨",
     "name": "flag: St. Vincent & Grenadines",
     "tags": [
+      "country flags",
       "vc",
       "flag",
       "st vincent grenadines",
@@ -6774,23 +6017,20 @@
     "group": "Flags"
   },
   {
-    "id": 1874,
     "slug": "venezuela",
-    "shortcodes": [
-      "venezuela",
-      "flag_ve",
-      "flag_venezuela"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1FB U+1F1EA",
     "htmlEntity": [
       "&#127483;&#127466;",
       "&#x1F1FB;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇪",
     "name": "flag: Venezuela",
     "tags": [
+      "country flags",
       "ve",
       "flag",
       "venezuela",
@@ -6801,23 +6041,20 @@
     "group": "Flags"
   },
   {
-    "id": 1875,
     "slug": "british_virgin_islands",
-    "shortcodes": [
-      "british_virgin_islands",
-      "flag_vg",
-      "flag_british_virgin_islands"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1EC"
     ],
-    "unicode": "U+1F1FB U+1F1EC",
     "htmlEntity": [
       "&#127483;&#127468;",
       "&#x1F1FB;&#x1F1EC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇬",
     "name": "flag: British Virgin Islands",
     "tags": [
+      "country flags",
       "vg",
       "flag",
       "british virgin islands",
@@ -6828,24 +6065,20 @@
     "group": "Flags"
   },
   {
-    "id": 1876,
     "slug": "us_virgin_islands",
-    "shortcodes": [
-      "us_virgin_islands",
-      "flag_vi",
-      "flag_us_virgin_islands",
-      "flag_u_s_virgin_islands"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1EE"
     ],
-    "unicode": "U+1F1FB U+1F1EE",
     "htmlEntity": [
       "&#127483;&#127470;",
       "&#x1F1FB;&#x1F1EE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇮",
     "name": "flag: U.S. Virgin Islands",
     "tags": [
+      "country flags",
       "vi",
       "flag",
       "us virgin islands",
@@ -6857,23 +6090,20 @@
     "group": "Flags"
   },
   {
-    "id": 1877,
     "slug": "vietnam",
-    "shortcodes": [
-      "vietnam",
-      "flag_vn",
-      "flag_vietnam"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1F3"
     ],
-    "unicode": "U+1F1FB U+1F1F3",
     "htmlEntity": [
       "&#127483;&#127475;",
       "&#x1F1FB;&#x1F1F3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇳",
     "name": "flag: Vietnam",
     "tags": [
+      "country flags",
       "vn",
       "flag",
       "vietnam",
@@ -6884,23 +6114,20 @@
     "group": "Flags"
   },
   {
-    "id": 1878,
     "slug": "vanuatu",
-    "shortcodes": [
-      "vanuatu",
-      "flag_vu",
-      "flag_vanuatu"
+    "unicode": [
+      "U+1F1FB",
+      "U+1F1FA"
     ],
-    "unicode": "U+1F1FB U+1F1FA",
     "htmlEntity": [
       "&#127483;&#127482;",
       "&#x1F1FB;&#x1F1FA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇻🇺",
     "name": "flag: Vanuatu",
     "tags": [
+      "country flags",
       "vu",
       "flag",
       "vanuatu",
@@ -6911,23 +6138,20 @@
     "group": "Flags"
   },
   {
-    "id": 1879,
     "slug": "wallis_futuna",
-    "shortcodes": [
-      "wallis_futuna",
-      "flag_wf",
-      "flag_wallis_futuna"
+    "unicode": [
+      "U+1F1FC",
+      "U+1F1EB"
     ],
-    "unicode": "U+1F1FC U+1F1EB",
     "htmlEntity": [
       "&#127484;&#127467;",
       "&#x1F1FC;&#x1F1EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇼🇫",
     "name": "flag: Wallis & Futuna",
     "tags": [
+      "country flags",
       "wf",
       "flag",
       "wallis futuna",
@@ -6938,23 +6162,20 @@
     "group": "Flags"
   },
   {
-    "id": 1880,
     "slug": "samoa",
-    "shortcodes": [
-      "samoa",
-      "flag_ws",
-      "flag_samoa"
+    "unicode": [
+      "U+1F1FC",
+      "U+1F1F8"
     ],
-    "unicode": "U+1F1FC U+1F1F8",
     "htmlEntity": [
       "&#127484;&#127480;",
       "&#x1F1FC;&#x1F1F8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇼🇸",
     "name": "flag: Samoa",
     "tags": [
+      "country flags",
       "ws",
       "flag",
       "samoa",
@@ -6965,23 +6186,20 @@
     "group": "Flags"
   },
   {
-    "id": 1881,
     "slug": "kosovo",
-    "shortcodes": [
-      "kosovo",
-      "flag_xk",
-      "flag_kosovo"
+    "unicode": [
+      "U+1F1FD",
+      "U+1F1F0"
     ],
-    "unicode": "U+1F1FD U+1F1F0",
     "htmlEntity": [
       "&#127485;&#127472;",
       "&#x1F1FD;&#x1F1F0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇽🇰",
     "name": "flag: Kosovo",
     "tags": [
+      "country flags",
       "xk",
       "flag",
       "kosovo",
@@ -6992,23 +6210,20 @@
     "group": "Flags"
   },
   {
-    "id": 1882,
     "slug": "yemen",
-    "shortcodes": [
-      "yemen",
-      "flag_ye",
-      "flag_yemen"
+    "unicode": [
+      "U+1F1FE",
+      "U+1F1EA"
     ],
-    "unicode": "U+1F1FE U+1F1EA",
     "htmlEntity": [
       "&#127486;&#127466;",
       "&#x1F1FE;&#x1F1EA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇾🇪",
     "name": "flag: Yemen",
     "tags": [
+      "country flags",
       "ye",
       "flag",
       "yemen",
@@ -7019,23 +6234,20 @@
     "group": "Flags"
   },
   {
-    "id": 1883,
     "slug": "mayotte",
-    "shortcodes": [
-      "mayotte",
-      "flag_yt",
-      "flag_mayotte"
+    "unicode": [
+      "U+1F1FE",
+      "U+1F1F9"
     ],
-    "unicode": "U+1F1FE U+1F1F9",
     "htmlEntity": [
       "&#127486;&#127481;",
       "&#x1F1FE;&#x1F1F9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇾🇹",
     "name": "flag: Mayotte",
     "tags": [
+      "country flags",
       "yt",
       "flag",
       "mayotte",
@@ -7046,23 +6258,20 @@
     "group": "Flags"
   },
   {
-    "id": 1884,
     "slug": "south_africa",
-    "shortcodes": [
-      "south_africa",
-      "flag_za",
-      "flag_south_africa"
+    "unicode": [
+      "U+1F1FF",
+      "U+1F1E6"
     ],
-    "unicode": "U+1F1FF U+1F1E6",
     "htmlEntity": [
       "&#127487;&#127462;",
       "&#x1F1FF;&#x1F1E6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇿🇦",
     "name": "flag: South Africa",
     "tags": [
+      "country flags",
       "za",
       "flag",
       "south africa",
@@ -7073,23 +6282,20 @@
     "group": "Flags"
   },
   {
-    "id": 1885,
     "slug": "zambia",
-    "shortcodes": [
-      "zambia",
-      "flag_zm",
-      "flag_zambia"
+    "unicode": [
+      "U+1F1FF",
+      "U+1F1F2"
     ],
-    "unicode": "U+1F1FF U+1F1F2",
     "htmlEntity": [
       "&#127487;&#127474;",
       "&#x1F1FF;&#x1F1F2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇿🇲",
     "name": "flag: Zambia",
     "tags": [
+      "country flags",
       "zm",
       "flag",
       "zambia",
@@ -7100,23 +6306,20 @@
     "group": "Flags"
   },
   {
-    "id": 1886,
     "slug": "zimbabwe",
-    "shortcodes": [
-      "zimbabwe",
-      "flag_zw",
-      "flag_zimbabwe"
+    "unicode": [
+      "U+1F1FF",
+      "U+1F1FC"
     ],
-    "unicode": "U+1F1FF U+1F1FC",
     "htmlEntity": [
       "&#127487;&#127484;",
       "&#x1F1FF;&#x1F1FC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🇿🇼",
     "name": "flag: Zimbabwe",
     "tags": [
+      "country flags",
       "zw",
       "flag",
       "zimbabwe",
@@ -7127,23 +6330,25 @@
     "group": "Flags"
   },
   {
-    "id": 1887,
     "slug": "england",
-    "shortcodes": [
-      "england",
-      "flag_gbeng",
-      "flag_england"
+    "unicode": [
+      "U+1F3F4",
+      "U+E0067",
+      "U+E0062",
+      "U+E0065",
+      "U+E006E",
+      "U+E0067",
+      "U+E007F"
     ],
-    "unicode": "U+1F3F4 U+E0067 U+E0062 U+E0065 U+E006E U+E0067 U+E007F",
     "htmlEntity": [
       "&#127988;&#917607;&#917602;&#917605;&#917614;&#917607;&#917631;",
       "&#x1F3F4;&#xE0067;&#xE0062;&#xE0065;&#xE006E;&#xE0067;&#xE007F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "name": "flag: England",
     "tags": [
+      "subdivision flags",
       "flag",
       "gbeng",
       "england",
@@ -7154,23 +6359,25 @@
     "group": "Flags"
   },
   {
-    "id": 1888,
     "slug": "scotland",
-    "shortcodes": [
-      "scotland",
-      "flag_gbsct",
-      "flag_scotland"
+    "unicode": [
+      "U+1F3F4",
+      "U+E0067",
+      "U+E0062",
+      "U+E0073",
+      "U+E0063",
+      "U+E0074",
+      "U+E007F"
     ],
-    "unicode": "U+1F3F4 U+E0067 U+E0062 U+E0073 U+E0063 U+E0074 U+E007F",
     "htmlEntity": [
       "&#127988;&#917607;&#917602;&#917619;&#917603;&#917620;&#917631;",
       "&#x1F3F4;&#xE0067;&#xE0062;&#xE0073;&#xE0063;&#xE0074;&#xE007F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
     "name": "flag: Scotland",
     "tags": [
+      "subdivision flags",
       "flag",
       "gbsct",
       "scotland",
@@ -7181,28 +6388,54 @@
     "group": "Flags"
   },
   {
-    "id": 1889,
     "slug": "wales",
-    "shortcodes": [
-      "wales",
-      "flag_gbwls",
-      "flag_wales"
+    "unicode": [
+      "U+1F3F4",
+      "U+E0067",
+      "U+E0062",
+      "U+E0077",
+      "U+E006C",
+      "U+E0073",
+      "U+E007F"
     ],
-    "unicode": "U+1F3F4 U+E0067 U+E0062 U+E0077 U+E006C U+E0073 U+E007F",
     "htmlEntity": [
       "&#127988;&#917607;&#917602;&#917623;&#917612;&#917619;&#917631;",
       "&#x1F3F4;&#xE0067;&#xE0062;&#xE0077;&#xE006C;&#xE0073;&#xE007F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
     "name": "flag: Wales",
     "tags": [
+      "subdivision flags",
       "flag",
       "gbwls",
       "wales",
       "flag gbwls",
       "flag wales"
+    ],
+    "variant": [],
+    "group": "Flags"
+  },
+  {
+    "slug": "flag_cq",
+    "unicode": [
+      "U+1F1E8",
+      "U+1F1F6"
+    ],
+    "htmlEntity": [
+      "&#127464;&#127478;",
+      "&#x1F1E8;&#x1F1F6;"
+    ],
+    "emoticon": "",
+    "emoji": "🇨🇶",
+    "name": "flag: Sark",
+    "tags": [
+      "country flags",
+      "cq",
+      "flag",
+      "flag cq",
+      "sark",
+      "flag sark"
     ],
     "variant": [],
     "group": "Flags"

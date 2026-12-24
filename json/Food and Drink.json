@@ -1,46 +1,40 @@
 [
   {
-    "id": 780,
     "slug": "strawberry",
-    "shortcodes": [
-      "strawberry"
+    "unicode": [
+      "U+1F353"
     ],
-    "unicode": "U+1F353",
     "htmlEntity": [
       "&#127827;",
       "&#x1F353;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍓",
     "name": "strawberry",
     "tags": [
-      "berry",
       "fruit",
+      "berry",
       "strawberry"
     ],
     "variant": [],
     "group": "Food and Drink"
   },
   {
-    "id": 781,
     "slug": "cherries",
-    "shortcodes": [
-      "cherries"
+    "unicode": [
+      "U+1F352"
     ],
-    "unicode": "U+1F352",
     "htmlEntity": [
       "&#127826;",
       "&#x1F352;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍒",
     "name": "cherries",
     "tags": [
+      "fruit",
       "berries",
       "cherry",
-      "fruit",
       "red",
       "cherries"
     ],
@@ -48,26 +42,22 @@
     "group": "Food and Drink"
   },
   {
-    "id": 782,
     "slug": "apple",
-    "shortcodes": [
-      "apple",
-      "red_apple"
+    "unicode": [
+      "U+1F34E"
     ],
-    "unicode": "U+1F34E",
     "htmlEntity": [
       "&#127822;",
       "&#x1F34E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍎",
     "name": "red apple",
     "tags": [
+      "fruit",
       "apple",
       "diet",
       "food",
-      "fruit",
       "health",
       "red",
       "ripe",
@@ -77,17 +67,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 783,
     "slug": "watermelon",
-    "shortcodes": [
-      "watermelon"
+    "unicode": [
+      "U+1F349"
     ],
-    "unicode": "U+1F349",
     "htmlEntity": [
       "&#127817;",
       "&#x1F349;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍉",
     "name": "watermelon",
@@ -99,17 +86,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 784,
     "slug": "peach",
-    "shortcodes": [
-      "peach"
+    "unicode": [
+      "U+1F351"
     ],
-    "unicode": "U+1F351",
     "htmlEntity": [
       "&#127825;",
       "&#x1F351;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍑",
     "name": "peach",
@@ -121,26 +105,21 @@
     "group": "Food and Drink"
   },
   {
-    "id": 785,
     "slug": "mandarin",
-    "shortcodes": [
-      "mandarin",
-      "orange",
-      "tangerine"
+    "unicode": [
+      "U+1F34A"
     ],
-    "unicode": "U+1F34A",
     "htmlEntity": [
       "&#127818;",
       "&#x1F34A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍊",
     "name": "tangerine",
     "tags": [
+      "fruit",
       "c",
       "citrus",
-      "fruit",
       "nectarine",
       "orange",
       "vitamin",
@@ -151,23 +130,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 786,
     "slug": "mango",
-    "shortcodes": [
-      "mango"
+    "unicode": [
+      "U+1F96D"
     ],
-    "unicode": "U+1F96D",
     "htmlEntity": [
       "&#129389;",
       "&#x1F96D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥭",
     "name": "mango",
     "tags": [
-      "food",
       "fruit",
+      "food",
       "tropical",
       "mango"
     ],
@@ -175,23 +151,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 787,
     "slug": "pineapple",
-    "shortcodes": [
-      "pineapple"
+    "unicode": [
+      "U+1F34D"
     ],
-    "unicode": "U+1F34D",
     "htmlEntity": [
       "&#127821;",
       "&#x1F34D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍍",
     "name": "pineapple",
     "tags": [
-      "colada",
       "fruit",
+      "colada",
       "pina",
       "tropical",
       "pineapple"
@@ -200,17 +173,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 788,
     "slug": "banana",
-    "shortcodes": [
-      "banana"
+    "unicode": [
+      "U+1F34C"
     ],
-    "unicode": "U+1F34C",
     "htmlEntity": [
       "&#127820;",
       "&#x1F34C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍌",
     "name": "banana",
@@ -223,23 +193,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 789,
     "slug": "lemon",
-    "shortcodes": [
-      "lemon"
+    "unicode": [
+      "U+1F34B"
     ],
-    "unicode": "U+1F34B",
     "htmlEntity": [
       "&#127819;",
       "&#x1F34B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍋",
     "name": "lemon",
     "tags": [
-      "citrus",
       "fruit",
+      "citrus",
       "sour",
       "lemon"
     ],
@@ -247,25 +214,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 790,
     "slug": "lime",
-    "shortcodes": [
-      "lime"
+    "unicode": [
+      "U+1F34B",
+      "U+200D",
+      "U+1F7E9"
     ],
-    "unicode": "U+1F34B U+200D U+1F7E9",
     "htmlEntity": [
       "&#127819;&#8205;&#129001;",
       "&#x1F34B;&#x200D;&#x1F7E9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍋‍🟩",
     "name": "lime",
     "tags": [
+      "fruit",
       "acidity",
       "citrus",
       "cocktail",
-      "fruit",
       "garnish",
       "key",
       "margarita",
@@ -283,46 +249,40 @@
     "group": "Food and Drink"
   },
   {
-    "id": 791,
     "slug": "melon",
-    "shortcodes": [
-      "melon"
+    "unicode": [
+      "U+1F348"
     ],
-    "unicode": "U+1F348",
     "htmlEntity": [
       "&#127816;",
       "&#x1F348;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍈",
     "name": "melon",
     "tags": [
-      "cantaloupe",
       "fruit",
+      "cantaloupe",
       "melon"
     ],
     "variant": [],
     "group": "Food and Drink"
   },
   {
-    "id": 792,
     "slug": "green_apple",
-    "shortcodes": [
-      "green_apple"
+    "unicode": [
+      "U+1F34F"
     ],
-    "unicode": "U+1F34F",
     "htmlEntity": [
       "&#127823;",
       "&#x1F34F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍏",
     "name": "green apple",
     "tags": [
-      "apple",
       "fruit",
+      "apple",
       "green",
       "green apple"
     ],
@@ -330,17 +290,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 793,
     "slug": "pear",
-    "shortcodes": [
-      "pear"
+    "unicode": [
+      "U+1F350"
     ],
-    "unicode": "U+1F350",
     "htmlEntity": [
       "&#127824;",
       "&#x1F350;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍐",
     "name": "pear",
@@ -352,24 +309,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 794,
     "slug": "kiwi_fruit",
-    "shortcodes": [
-      "kiwi_fruit",
-      "kiwi"
+    "unicode": [
+      "U+1F95D"
     ],
-    "unicode": "U+1F95D",
     "htmlEntity": [
       "&#129373;",
       "&#x1F95D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥝",
     "name": "kiwi fruit",
     "tags": [
-      "food",
       "fruit",
+      "food",
       "kiwi",
       "kiwi fruit"
     ],
@@ -377,21 +330,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 795,
     "slug": "olive",
-    "shortcodes": [
-      "olive"
+    "unicode": [
+      "U+1FAD2"
     ],
-    "unicode": "U+1FAD2",
     "htmlEntity": [
       "&#129746;",
       "&#x1FAD2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫒",
     "name": "olive",
     "tags": [
+      "fruit",
       "food",
       "olive"
     ],
@@ -399,51 +350,45 @@
     "group": "Food and Drink"
   },
   {
-    "id": 796,
     "slug": "blueberries",
-    "shortcodes": [
-      "blueberries"
+    "unicode": [
+      "U+1FAD0"
     ],
-    "unicode": "U+1FAD0",
     "htmlEntity": [
       "&#129744;",
       "&#x1FAD0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫐",
     "name": "blueberries",
     "tags": [
+      "fruit",
       "berries",
       "berry",
       "bilberry",
       "blue",
       "blueberry",
       "food",
-      "fruit",
       "blueberries"
     ],
     "variant": [],
     "group": "Food and Drink"
   },
   {
-    "id": 797,
     "slug": "grapes",
-    "shortcodes": [
-      "grapes"
+    "unicode": [
+      "U+1F347"
     ],
-    "unicode": "U+1F347",
     "htmlEntity": [
       "&#127815;",
       "&#x1F347;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍇",
     "name": "grapes",
     "tags": [
-      "dionysus",
       "fruit",
+      "dionysus",
       "grape",
       "grapes"
     ],
@@ -451,21 +396,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 798,
     "slug": "coconut",
-    "shortcodes": [
-      "coconut"
+    "unicode": [
+      "U+1F965"
     ],
-    "unicode": "U+1F965",
     "htmlEntity": [
       "&#129381;",
       "&#x1F965;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥥",
     "name": "coconut",
     "tags": [
+      "fruit",
       "colada",
       "palm",
       "piña",
@@ -475,23 +418,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 799,
     "slug": "tomato",
-    "shortcodes": [
-      "tomato"
+    "unicode": [
+      "U+1F345"
     ],
-    "unicode": "U+1F345",
     "htmlEntity": [
       "&#127813;",
       "&#x1F345;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍅",
     "name": "tomato",
     "tags": [
-      "food",
       "fruit",
+      "food",
       "vegetable",
       "tomato"
     ],
@@ -499,21 +439,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 800,
     "slug": "hot_pepper",
-    "shortcodes": [
-      "hot_pepper"
+    "unicode": [
+      "U+1F336",
+      "U+FE0F"
     ],
-    "unicode": "U+1F336 U+FE0F",
     "htmlEntity": [
       "&#127798;&#65039;",
       "&#x1F336;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌶️",
     "name": "hot pepper",
     "tags": [
+      "vegetables",
       "hot",
       "pepper",
       "hot pepper"
@@ -522,22 +461,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 801,
     "slug": "ginger_root",
-    "shortcodes": [
-      "ginger_root",
-      "ginger"
+    "unicode": [
+      "U+1FADA"
     ],
-    "unicode": "U+1FADA",
     "htmlEntity": [
       "&#129754;",
       "&#x1FADA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫚",
     "name": "ginger root",
     "tags": [
+      "vegetables",
       "beer",
       "ginger",
       "health",
@@ -551,21 +487,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 802,
     "slug": "carrot",
-    "shortcodes": [
-      "carrot"
+    "unicode": [
+      "U+1F955"
     ],
-    "unicode": "U+1F955",
     "htmlEntity": [
       "&#129365;",
       "&#x1F955;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥕",
     "name": "carrot",
     "tags": [
+      "vegetables",
       "food",
       "vegetable",
       "carrot"
@@ -574,21 +508,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 803,
     "slug": "onion",
-    "shortcodes": [
-      "onion"
+    "unicode": [
+      "U+1F9C5"
     ],
-    "unicode": "U+1F9C5",
     "htmlEntity": [
       "&#129477;",
       "&#x1F9C5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧅",
     "name": "onion",
     "tags": [
+      "vegetables",
       "flavoring",
       "onion"
     ],
@@ -596,22 +528,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 804,
     "slug": "corn",
-    "shortcodes": [
-      "corn",
-      "ear_of_corn"
+    "unicode": [
+      "U+1F33D"
     ],
-    "unicode": "U+1F33D",
     "htmlEntity": [
       "&#127805;",
       "&#x1F33D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌽",
     "name": "ear of corn",
     "tags": [
+      "vegetables",
       "corn",
       "crops",
       "ear",
@@ -624,21 +553,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 805,
     "slug": "broccoli",
-    "shortcodes": [
-      "broccoli"
+    "unicode": [
+      "U+1F966"
     ],
-    "unicode": "U+1F966",
     "htmlEntity": [
       "&#129382;",
       "&#x1F966;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥦",
     "name": "broccoli",
     "tags": [
+      "vegetables",
       "cabbage",
       "wild",
       "broccoli"
@@ -647,21 +574,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 806,
     "slug": "cucumber",
-    "shortcodes": [
-      "cucumber"
+    "unicode": [
+      "U+1F952"
     ],
-    "unicode": "U+1F952",
     "htmlEntity": [
       "&#129362;",
       "&#x1F952;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥒",
     "name": "cucumber",
     "tags": [
+      "vegetables",
       "food",
       "pickle",
       "vegetable",
@@ -671,21 +596,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 807,
     "slug": "leafy_green",
-    "shortcodes": [
-      "leafy_green"
+    "unicode": [
+      "U+1F96C"
     ],
-    "unicode": "U+1F96C",
     "htmlEntity": [
       "&#129388;",
       "&#x1F96C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥬",
     "name": "leafy green",
     "tags": [
+      "vegetables",
       "bok",
       "burgers",
       "cabbage",
@@ -701,22 +624,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 808,
     "slug": "pea_pod",
-    "shortcodes": [
-      "pea_pod",
-      "pea"
+    "unicode": [
+      "U+1FADB"
     ],
-    "unicode": "U+1FADB",
     "htmlEntity": [
       "&#129755;",
       "&#x1FADB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫛",
     "name": "pea pod",
     "tags": [
+      "vegetables",
       "beans",
       "beanstalk",
       "edamame",
@@ -732,21 +652,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 809,
     "slug": "bell_pepper",
-    "shortcodes": [
-      "bell_pepper"
+    "unicode": [
+      "U+1FAD1"
     ],
-    "unicode": "U+1FAD1",
     "htmlEntity": [
       "&#129745;",
       "&#x1FAD1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫑",
     "name": "bell pepper",
     "tags": [
+      "vegetables",
       "bell",
       "capsicum",
       "food",
@@ -758,21 +676,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 810,
     "slug": "avocado",
-    "shortcodes": [
-      "avocado"
+    "unicode": [
+      "U+1F951"
     ],
-    "unicode": "U+1F951",
     "htmlEntity": [
       "&#129361;",
       "&#x1F951;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥑",
     "name": "avocado",
     "tags": [
+      "vegetables",
       "food",
       "fruit",
       "avocado"
@@ -781,22 +697,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 811,
     "slug": "sweet_potato",
-    "shortcodes": [
-      "sweet_potato",
-      "roasted_sweet_potato"
+    "unicode": [
+      "U+1F360"
     ],
-    "unicode": "U+1F360",
     "htmlEntity": [
       "&#127840;",
       "&#x1F360;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍠",
     "name": "roasted sweet potato",
     "tags": [
+      "asian",
       "food",
       "potato",
       "roasted",
@@ -808,21 +721,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 812,
     "slug": "eggplant",
-    "shortcodes": [
-      "eggplant"
+    "unicode": [
+      "U+1F346"
     ],
-    "unicode": "U+1F346",
     "htmlEntity": [
       "&#127814;",
       "&#x1F346;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍆",
     "name": "eggplant",
     "tags": [
+      "vegetables",
       "aubergine",
       "vegetable",
       "eggplant"
@@ -831,21 +742,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 813,
     "slug": "garlic",
-    "shortcodes": [
-      "garlic"
+    "unicode": [
+      "U+1F9C4"
     ],
-    "unicode": "U+1F9C4",
     "htmlEntity": [
       "&#129476;",
       "&#x1F9C4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧄",
     "name": "garlic",
     "tags": [
+      "vegetables",
       "flavoring",
       "garlic"
     ],
@@ -853,21 +762,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 814,
     "slug": "potato",
-    "shortcodes": [
-      "potato"
+    "unicode": [
+      "U+1F954"
     ],
-    "unicode": "U+1F954",
     "htmlEntity": [
       "&#129364;",
       "&#x1F954;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥔",
     "name": "potato",
     "tags": [
+      "vegetables",
       "food",
       "vegetable",
       "potato"
@@ -876,21 +783,21 @@
     "group": "Food and Drink"
   },
   {
-    "id": 815,
     "slug": "brown_mushroom",
-    "shortcodes": [
-      "brown_mushroom"
+    "unicode": [
+      "U+1F344",
+      "U+200D",
+      "U+1F7EB"
     ],
-    "unicode": "U+1F344 U+200D U+1F7EB",
     "htmlEntity": [
       "&#127812;&#8205;&#129003;",
       "&#x1F344;&#x200D;&#x1F7EB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍄‍🟫",
     "name": "brown mushroom",
     "tags": [
+      "vegetables",
       "food",
       "fungi",
       "fungus",
@@ -913,21 +820,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 816,
     "slug": "beans",
-    "shortcodes": [
-      "beans"
+    "unicode": [
+      "U+1FAD8"
     ],
-    "unicode": "U+1FAD8",
     "htmlEntity": [
       "&#129752;",
       "&#x1FAD8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫘",
     "name": "beans",
     "tags": [
+      "vegetables",
       "food",
       "kidney",
       "legume",
@@ -938,21 +843,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 817,
     "slug": "chestnut",
-    "shortcodes": [
-      "chestnut"
+    "unicode": [
+      "U+1F330"
     ],
-    "unicode": "U+1F330",
     "htmlEntity": [
       "&#127792;",
       "&#x1F330;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌰",
     "name": "chestnut",
     "tags": [
+      "vegetables",
       "almond",
       "plant",
       "chestnut"
@@ -961,21 +864,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 818,
     "slug": "peanuts",
-    "shortcodes": [
-      "peanuts"
+    "unicode": [
+      "U+1F95C"
     ],
-    "unicode": "U+1F95C",
     "htmlEntity": [
       "&#129372;",
       "&#x1F95C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥜",
     "name": "peanuts",
     "tags": [
+      "vegetables",
       "food",
       "nut",
       "peanut",
@@ -986,21 +887,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 819,
     "slug": "bread",
-    "shortcodes": [
-      "bread"
+    "unicode": [
+      "U+1F35E"
     ],
-    "unicode": "U+1F35E",
     "htmlEntity": [
       "&#127838;",
       "&#x1F35E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍞",
     "name": "bread",
     "tags": [
+      "cooked / prepared",
       "carbs",
       "food",
       "grain",
@@ -1014,21 +913,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 820,
     "slug": "flatbread",
-    "shortcodes": [
-      "flatbread"
+    "unicode": [
+      "U+1FAD3"
     ],
-    "unicode": "U+1FAD3",
     "htmlEntity": [
       "&#129747;",
       "&#x1FAD3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫓",
     "name": "flatbread",
     "tags": [
+      "cooked / prepared",
       "arepa",
       "bread",
       "food",
@@ -1042,21 +939,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 821,
     "slug": "croissant",
-    "shortcodes": [
-      "croissant"
+    "unicode": [
+      "U+1F950"
     ],
-    "unicode": "U+1F950",
     "htmlEntity": [
       "&#129360;",
       "&#x1F950;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥐",
     "name": "croissant",
     "tags": [
+      "cooked / prepared",
       "bread",
       "breakfast",
       "crescent",
@@ -1069,21 +964,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 822,
     "slug": "baguette_bread",
-    "shortcodes": [
-      "baguette_bread"
+    "unicode": [
+      "U+1F956"
     ],
-    "unicode": "U+1F956",
     "htmlEntity": [
       "&#129366;",
       "&#x1F956;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥖",
     "name": "baguette bread",
     "tags": [
+      "cooked / prepared",
       "baguette",
       "bread",
       "food",
@@ -1094,21 +987,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 823,
     "slug": "bagel",
-    "shortcodes": [
-      "bagel"
+    "unicode": [
+      "U+1F96F"
     ],
-    "unicode": "U+1F96F",
     "htmlEntity": [
       "&#129391;",
       "&#x1F96F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥯",
     "name": "bagel",
     "tags": [
+      "cooked / prepared",
       "bakery",
       "bread",
       "breakfast",
@@ -1119,21 +1010,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 824,
     "slug": "waffle",
-    "shortcodes": [
-      "waffle"
+    "unicode": [
+      "U+1F9C7"
     ],
-    "unicode": "U+1F9C7",
     "htmlEntity": [
       "&#129479;",
       "&#x1F9C7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧇",
     "name": "waffle",
     "tags": [
+      "cooked / prepared",
       "breakfast",
       "indecisive",
       "iron",
@@ -1143,21 +1032,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 825,
     "slug": "pancakes",
-    "shortcodes": [
-      "pancakes"
+    "unicode": [
+      "U+1F95E"
     ],
-    "unicode": "U+1F95E",
     "htmlEntity": [
       "&#129374;",
       "&#x1F95E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥞",
     "name": "pancakes",
     "tags": [
+      "cooked / prepared",
       "breakfast",
       "crêpe",
       "food",
@@ -1169,22 +1056,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 826,
     "slug": "fried_egg",
-    "shortcodes": [
-      "fried_egg",
-      "cooking"
+    "unicode": [
+      "U+1F373"
     ],
-    "unicode": "U+1F373",
     "htmlEntity": [
       "&#127859;",
       "&#x1F373;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍳",
     "name": "cooking",
     "tags": [
+      "cooked / prepared",
       "breakfast",
       "easy",
       "egg",
@@ -1203,21 +1087,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 827,
     "slug": "egg",
-    "shortcodes": [
-      "egg"
+    "unicode": [
+      "U+1F95A"
     ],
-    "unicode": "U+1F95A",
     "htmlEntity": [
       "&#129370;",
       "&#x1F95A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥚",
     "name": "egg",
     "tags": [
+      "cooked / prepared",
       "breakfast",
       "food",
       "egg"
@@ -1226,22 +1108,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 828,
     "slug": "cheese",
-    "shortcodes": [
-      "cheese",
-      "cheese_wedge"
+    "unicode": [
+      "U+1F9C0"
     ],
-    "unicode": "U+1F9C0",
     "htmlEntity": [
       "&#129472;",
       "&#x1F9C0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧀",
     "name": "cheese wedge",
     "tags": [
+      "cooked / prepared",
       "cheese",
       "wedge",
       "cheese wedge"
@@ -1250,21 +1129,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 829,
     "slug": "bacon",
-    "shortcodes": [
-      "bacon"
+    "unicode": [
+      "U+1F953"
     ],
-    "unicode": "U+1F953",
     "htmlEntity": [
       "&#129363;",
       "&#x1F953;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥓",
     "name": "bacon",
     "tags": [
+      "cooked / prepared",
       "breakfast",
       "food",
       "meat",
@@ -1274,21 +1151,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 830,
     "slug": "cut_of_meat",
-    "shortcodes": [
-      "cut_of_meat"
+    "unicode": [
+      "U+1F969"
     ],
-    "unicode": "U+1F969",
     "htmlEntity": [
       "&#129385;",
       "&#x1F969;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥩",
     "name": "cut of meat",
     "tags": [
+      "cooked / prepared",
       "chop",
       "cut",
       "lambchop",
@@ -1302,21 +1177,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 831,
     "slug": "poultry_leg",
-    "shortcodes": [
-      "poultry_leg"
+    "unicode": [
+      "U+1F357"
     ],
-    "unicode": "U+1F357",
     "htmlEntity": [
       "&#127831;",
       "&#x1F357;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍗",
     "name": "poultry leg",
     "tags": [
+      "cooked / prepared",
       "bone",
       "chicken",
       "drumstick",
@@ -1330,21 +1203,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 832,
     "slug": "meat_on_bone",
-    "shortcodes": [
-      "meat_on_bone"
+    "unicode": [
+      "U+1F356"
     ],
-    "unicode": "U+1F356",
     "htmlEntity": [
       "&#127830;",
       "&#x1F356;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍖",
     "name": "meat on bone",
     "tags": [
+      "cooked / prepared",
       "bone",
       "meat",
       "meat on bone"
@@ -1353,21 +1224,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 833,
     "slug": "hamburger",
-    "shortcodes": [
-      "hamburger"
+    "unicode": [
+      "U+1F354"
     ],
-    "unicode": "U+1F354",
     "htmlEntity": [
       "&#127828;",
       "&#x1F354;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍔",
     "name": "hamburger",
     "tags": [
+      "cooked / prepared",
       "burger",
       "eat",
       "fast",
@@ -1379,22 +1248,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 834,
     "slug": "hotdog",
-    "shortcodes": [
-      "hotdog",
-      "hot_dog"
+    "unicode": [
+      "U+1F32D"
     ],
-    "unicode": "U+1F32D",
     "htmlEntity": [
       "&#127789;",
       "&#x1F32D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌭",
     "name": "hot dog",
     "tags": [
+      "cooked / prepared",
       "dog",
       "frankfurter",
       "hot",
@@ -1406,21 +1272,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 835,
     "slug": "sandwich",
-    "shortcodes": [
-      "sandwich"
+    "unicode": [
+      "U+1F96A"
     ],
-    "unicode": "U+1F96A",
     "htmlEntity": [
       "&#129386;",
       "&#x1F96A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥪",
     "name": "sandwich",
     "tags": [
+      "cooked / prepared",
       "bread",
       "sandwich"
     ],
@@ -1428,21 +1292,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 836,
     "slug": "pretzel",
-    "shortcodes": [
-      "pretzel"
+    "unicode": [
+      "U+1F968"
     ],
-    "unicode": "U+1F968",
     "htmlEntity": [
       "&#129384;",
       "&#x1F968;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥨",
     "name": "pretzel",
     "tags": [
+      "cooked / prepared",
       "convoluted",
       "twisted",
       "pretzel"
@@ -1451,22 +1313,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 837,
     "slug": "fries",
-    "shortcodes": [
-      "fries",
-      "french_fries"
+    "unicode": [
+      "U+1F35F"
     ],
-    "unicode": "U+1F35F",
     "htmlEntity": [
       "&#127839;",
       "&#x1F35F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍟",
     "name": "french fries",
     "tags": [
+      "cooked / prepared",
       "fast",
       "food",
       "french",
@@ -1477,21 +1336,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 838,
     "slug": "pizza",
-    "shortcodes": [
-      "pizza"
+    "unicode": [
+      "U+1F355"
     ],
-    "unicode": "U+1F355",
     "htmlEntity": [
       "&#127829;",
       "&#x1F355;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍕",
     "name": "pizza",
     "tags": [
+      "cooked / prepared",
       "cheese",
       "food",
       "hungry",
@@ -1503,21 +1360,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 839,
     "slug": "tamale",
-    "shortcodes": [
-      "tamale"
+    "unicode": [
+      "U+1FAD4"
     ],
-    "unicode": "U+1FAD4",
     "htmlEntity": [
       "&#129748;",
       "&#x1FAD4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫔",
     "name": "tamale",
     "tags": [
+      "cooked / prepared",
       "food",
       "mexican",
       "pamonha",
@@ -1528,21 +1383,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 840,
     "slug": "taco",
-    "shortcodes": [
-      "taco"
+    "unicode": [
+      "U+1F32E"
     ],
-    "unicode": "U+1F32E",
     "htmlEntity": [
       "&#127790;",
       "&#x1F32E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌮",
     "name": "taco",
     "tags": [
+      "cooked / prepared",
       "mexican",
       "taco"
     ],
@@ -1550,21 +1403,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 841,
     "slug": "burrito",
-    "shortcodes": [
-      "burrito"
+    "unicode": [
+      "U+1F32F"
     ],
-    "unicode": "U+1F32F",
     "htmlEntity": [
       "&#127791;",
       "&#x1F32F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌯",
     "name": "burrito",
     "tags": [
+      "cooked / prepared",
       "mexican",
       "wrap",
       "burrito"
@@ -1573,21 +1424,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 842,
     "slug": "stuffed_flatbread",
-    "shortcodes": [
-      "stuffed_flatbread"
+    "unicode": [
+      "U+1F959"
     ],
-    "unicode": "U+1F959",
     "htmlEntity": [
       "&#129369;",
       "&#x1F959;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥙",
     "name": "stuffed flatbread",
     "tags": [
+      "cooked / prepared",
       "falafel",
       "flatbread",
       "food",
@@ -1600,21 +1449,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 843,
     "slug": "falafel",
-    "shortcodes": [
-      "falafel"
+    "unicode": [
+      "U+1F9C6"
     ],
-    "unicode": "U+1F9C6",
     "htmlEntity": [
       "&#129478;",
       "&#x1F9C6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧆",
     "name": "falafel",
     "tags": [
+      "cooked / prepared",
       "chickpea",
       "meatball",
       "falafel"
@@ -1623,21 +1470,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 844,
     "slug": "shallow_pan_of_food",
-    "shortcodes": [
-      "shallow_pan_of_food"
+    "unicode": [
+      "U+1F958"
     ],
-    "unicode": "U+1F958",
     "htmlEntity": [
       "&#129368;",
       "&#x1F958;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥘",
     "name": "shallow pan of food",
     "tags": [
+      "cooked / prepared",
       "casserole",
       "food",
       "paella",
@@ -1649,21 +1494,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 845,
     "slug": "spaghetti",
-    "shortcodes": [
-      "spaghetti"
+    "unicode": [
+      "U+1F35D"
     ],
-    "unicode": "U+1F35D",
     "htmlEntity": [
       "&#127837;",
       "&#x1F35D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍝",
     "name": "spaghetti",
     "tags": [
+      "asian",
       "food",
       "meatballs",
       "pasta",
@@ -1674,21 +1517,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 846,
     "slug": "canned_food",
-    "shortcodes": [
-      "canned_food"
+    "unicode": [
+      "U+1F96B"
     ],
-    "unicode": "U+1F96B",
     "htmlEntity": [
       "&#129387;",
       "&#x1F96B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥫",
     "name": "canned food",
     "tags": [
+      "cooked / prepared",
       "can",
       "canned",
       "food",
@@ -1698,21 +1539,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 847,
     "slug": "fondue",
-    "shortcodes": [
-      "fondue"
+    "unicode": [
+      "U+1FAD5"
     ],
-    "unicode": "U+1FAD5",
     "htmlEntity": [
       "&#129749;",
       "&#x1FAD5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫕",
     "name": "fondue",
     "tags": [
+      "cooked / prepared",
       "cheese",
       "chocolate",
       "food",
@@ -1725,21 +1564,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 848,
     "slug": "bowl_with_spoon",
-    "shortcodes": [
-      "bowl_with_spoon"
+    "unicode": [
+      "U+1F963"
     ],
-    "unicode": "U+1F963",
     "htmlEntity": [
       "&#129379;",
       "&#x1F963;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥣",
     "name": "bowl with spoon",
     "tags": [
+      "cooked / prepared",
       "bowl",
       "breakfast",
       "cereal",
@@ -1753,22 +1590,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 849,
     "slug": "green_salad",
-    "shortcodes": [
-      "green_salad",
-      "salad"
+    "unicode": [
+      "U+1F957"
     ],
-    "unicode": "U+1F957",
     "htmlEntity": [
       "&#129367;",
       "&#x1F957;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥗",
     "name": "green salad",
     "tags": [
+      "cooked / prepared",
       "food",
       "green",
       "salad",
@@ -1778,22 +1612,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 850,
     "slug": "stew",
-    "shortcodes": [
-      "stew",
-      "pot_of_food"
+    "unicode": [
+      "U+1F372"
     ],
-    "unicode": "U+1F372",
     "htmlEntity": [
       "&#127858;",
       "&#x1F372;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍲",
     "name": "pot of food",
     "tags": [
+      "cooked / prepared",
       "food",
       "pot",
       "soup",
@@ -1804,22 +1635,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 851,
     "slug": "curry",
-    "shortcodes": [
-      "curry",
-      "curry_rice"
+    "unicode": [
+      "U+1F35B"
     ],
-    "unicode": "U+1F35B",
     "htmlEntity": [
       "&#127835;",
       "&#x1F35B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍛",
     "name": "curry rice",
     "tags": [
+      "asian",
       "curry",
       "food",
       "rice",
@@ -1829,22 +1657,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 852,
     "slug": "ramen",
-    "shortcodes": [
-      "ramen",
-      "steaming_bowl"
+    "unicode": [
+      "U+1F35C"
     ],
-    "unicode": "U+1F35C",
     "htmlEntity": [
       "&#127836;",
       "&#x1F35C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍜",
     "name": "steaming bowl",
     "tags": [
+      "asian",
       "bowl",
       "chopsticks",
       "food",
@@ -1859,21 +1684,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 853,
     "slug": "oyster",
-    "shortcodes": [
-      "oyster"
+    "unicode": [
+      "U+1F9AA"
     ],
-    "unicode": "U+1F9AA",
     "htmlEntity": [
       "&#129450;",
       "&#x1F9AA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦪",
     "name": "oyster",
     "tags": [
+      "marine life",
       "diving",
       "pearl",
       "oyster"
@@ -1882,21 +1705,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 854,
     "slug": "lobster",
-    "shortcodes": [
-      "lobster"
+    "unicode": [
+      "U+1F99E"
     ],
-    "unicode": "U+1F99E",
     "htmlEntity": [
       "&#129438;",
       "&#x1F99E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦞",
     "name": "lobster",
     "tags": [
+      "marine life",
       "animal",
       "bisque",
       "claws",
@@ -1907,21 +1728,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 855,
     "slug": "sushi",
-    "shortcodes": [
-      "sushi"
+    "unicode": [
+      "U+1F363"
     ],
-    "unicode": "U+1F363",
     "htmlEntity": [
       "&#127843;",
       "&#x1F363;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍣",
     "name": "sushi",
     "tags": [
+      "asian",
       "food",
       "sushi"
     ],
@@ -1929,21 +1748,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 856,
     "slug": "fried_shrimp",
-    "shortcodes": [
-      "fried_shrimp"
+    "unicode": [
+      "U+1F364"
     ],
-    "unicode": "U+1F364",
     "htmlEntity": [
       "&#127844;",
       "&#x1F364;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍤",
     "name": "fried shrimp",
     "tags": [
+      "asian",
       "fried",
       "prawn",
       "shrimp",
@@ -1954,21 +1771,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 857,
     "slug": "takeout_box",
-    "shortcodes": [
-      "takeout_box"
+    "unicode": [
+      "U+1F961"
     ],
-    "unicode": "U+1F961",
     "htmlEntity": [
       "&#129377;",
       "&#x1F961;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥡",
     "name": "takeout box",
     "tags": [
+      "asian",
       "box",
       "chopsticks",
       "delivery",
@@ -1982,22 +1797,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 858,
     "slug": "rice",
-    "shortcodes": [
-      "rice",
-      "cooked_rice"
+    "unicode": [
+      "U+1F35A"
     ],
-    "unicode": "U+1F35A",
     "htmlEntity": [
       "&#127834;",
       "&#x1F35A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍚",
     "name": "cooked rice",
     "tags": [
+      "asian",
       "cooked",
       "food",
       "rice",
@@ -2007,22 +1819,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 859,
     "slug": "bento",
-    "shortcodes": [
-      "bento",
-      "bento_box"
+    "unicode": [
+      "U+1F371"
     ],
-    "unicode": "U+1F371",
     "htmlEntity": [
       "&#127857;",
       "&#x1F371;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍱",
     "name": "bento box",
     "tags": [
+      "asian",
       "bento",
       "box",
       "food",
@@ -2032,21 +1841,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 860,
     "slug": "dumpling",
-    "shortcodes": [
-      "dumpling"
+    "unicode": [
+      "U+1F95F"
     ],
-    "unicode": "U+1F95F",
     "htmlEntity": [
       "&#129375;",
       "&#x1F95F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥟",
     "name": "dumpling",
     "tags": [
+      "asian",
       "empanada",
       "gyōza",
       "jiaozi",
@@ -2058,21 +1865,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 861,
     "slug": "oden",
-    "shortcodes": [
-      "oden"
+    "unicode": [
+      "U+1F362"
     ],
-    "unicode": "U+1F362",
     "htmlEntity": [
       "&#127842;",
       "&#x1F362;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍢",
     "name": "oden",
     "tags": [
+      "asian",
       "food",
       "kebab",
       "restaurant",
@@ -2085,21 +1890,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 862,
     "slug": "rice_ball",
-    "shortcodes": [
-      "rice_ball"
+    "unicode": [
+      "U+1F359"
     ],
-    "unicode": "U+1F359",
     "htmlEntity": [
       "&#127833;",
       "&#x1F359;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍙",
     "name": "rice ball",
     "tags": [
+      "asian",
       "japanese",
       "ball",
       "food",
@@ -2110,21 +1913,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 863,
     "slug": "rice_cracker",
-    "shortcodes": [
-      "rice_cracker"
+    "unicode": [
+      "U+1F358"
     ],
-    "unicode": "U+1F358",
     "htmlEntity": [
       "&#127832;",
       "&#x1F358;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍘",
     "name": "rice cracker",
     "tags": [
+      "asian",
       "cracker",
       "food",
       "rice",
@@ -2134,22 +1935,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 864,
     "slug": "fish_cake",
-    "shortcodes": [
-      "fish_cake",
-      "fish_cake_with_swirl"
+    "unicode": [
+      "U+1F365"
     ],
-    "unicode": "U+1F365",
     "htmlEntity": [
       "&#127845;",
       "&#x1F365;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍥",
     "name": "fish cake with swirl",
     "tags": [
+      "asian",
       "cake",
       "fish",
       "food",
@@ -2163,21 +1961,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 865,
     "slug": "dango",
-    "shortcodes": [
-      "dango"
+    "unicode": [
+      "U+1F361"
     ],
-    "unicode": "U+1F361",
     "htmlEntity": [
       "&#127841;",
       "&#x1F361;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍡",
     "name": "dango",
     "tags": [
+      "asian",
       "japanese",
       "dessert",
       "skewer",
@@ -2189,21 +1985,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 866,
     "slug": "fortune_cookie",
-    "shortcodes": [
-      "fortune_cookie"
+    "unicode": [
+      "U+1F960"
     ],
-    "unicode": "U+1F960",
     "htmlEntity": [
       "&#129376;",
       "&#x1F960;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥠",
     "name": "fortune cookie",
     "tags": [
+      "asian",
       "cookie",
       "fortune",
       "prophecy",
@@ -2213,21 +2007,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 867,
     "slug": "moon_cake",
-    "shortcodes": [
-      "moon_cake"
+    "unicode": [
+      "U+1F96E"
     ],
-    "unicode": "U+1F96E",
     "htmlEntity": [
       "&#129390;",
       "&#x1F96E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥮",
     "name": "moon cake",
     "tags": [
+      "asian",
       "autumn",
       "cake",
       "festival",
@@ -2239,21 +2031,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 868,
     "slug": "shaved_ice",
-    "shortcodes": [
-      "shaved_ice"
+    "unicode": [
+      "U+1F367"
     ],
-    "unicode": "U+1F367",
     "htmlEntity": [
       "&#127847;",
       "&#x1F367;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍧",
     "name": "shaved ice",
     "tags": [
+      "sweets & candy",
       "dessert",
       "ice",
       "restaurant",
@@ -2265,21 +2055,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 869,
     "slug": "ice_cream",
-    "shortcodes": [
-      "ice_cream"
+    "unicode": [
+      "U+1F368"
     ],
-    "unicode": "U+1F368",
     "htmlEntity": [
       "&#127848;",
       "&#x1F368;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍨",
     "name": "ice cream",
     "tags": [
+      "sweets & candy",
       "cream",
       "dessert",
       "food",
@@ -2292,23 +2080,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 870,
     "slug": "icecream",
-    "shortcodes": [
-      "icecream",
-      "soft_serve",
-      "soft_ice_cream"
+    "unicode": [
+      "U+1F366"
     ],
-    "unicode": "U+1F366",
     "htmlEntity": [
       "&#127846;",
       "&#x1F366;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍦",
     "name": "soft ice cream",
     "tags": [
+      "sweets & candy",
       "cream",
       "dessert",
       "food",
@@ -2325,21 +2109,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 871,
     "slug": "pie",
-    "shortcodes": [
-      "pie"
+    "unicode": [
+      "U+1F967"
     ],
-    "unicode": "U+1F967",
     "htmlEntity": [
       "&#129383;",
       "&#x1F967;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥧",
     "name": "pie",
     "tags": [
+      "sweets & candy",
       "apple",
       "filling",
       "fruit",
@@ -2353,22 +2135,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 872,
     "slug": "cake",
-    "shortcodes": [
-      "cake",
-      "shortcake"
+    "unicode": [
+      "U+1F370"
     ],
-    "unicode": "U+1F370",
     "htmlEntity": [
       "&#127856;",
       "&#x1F370;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍰",
     "name": "shortcake",
     "tags": [
+      "sweets & candy",
       "cake",
       "dessert",
       "pastry",
@@ -2380,21 +2159,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 873,
     "slug": "custard",
-    "shortcodes": [
-      "custard"
+    "unicode": [
+      "U+1F36E"
     ],
-    "unicode": "U+1F36E",
     "htmlEntity": [
       "&#127854;",
       "&#x1F36E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍮",
     "name": "custard",
     "tags": [
+      "sweets & candy",
       "dessert",
       "pudding",
       "sweet",
@@ -2404,22 +2181,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 874,
     "slug": "birthday",
-    "shortcodes": [
-      "birthday",
-      "birthday_cake"
+    "unicode": [
+      "U+1F382"
     ],
-    "unicode": "U+1F382",
     "htmlEntity": [
       "&#127874;",
       "&#x1F382;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🎂",
     "name": "birthday cake",
     "tags": [
+      "sweets & candy",
       "bday",
       "birthday",
       "cake",
@@ -2434,21 +2208,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 875,
     "slug": "cupcake",
-    "shortcodes": [
-      "cupcake"
+    "unicode": [
+      "U+1F9C1"
     ],
-    "unicode": "U+1F9C1",
     "htmlEntity": [
       "&#129473;",
       "&#x1F9C1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧁",
     "name": "cupcake",
     "tags": [
+      "sweets & candy",
       "bakery",
       "dessert",
       "sprinkles",
@@ -2461,21 +2233,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 876,
     "slug": "lollipop",
-    "shortcodes": [
-      "lollipop"
+    "unicode": [
+      "U+1F36D"
     ],
-    "unicode": "U+1F36D",
     "htmlEntity": [
       "&#127853;",
       "&#x1F36D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍭",
     "name": "lollipop",
     "tags": [
+      "sweets & candy",
       "candy",
       "dessert",
       "food",
@@ -2487,21 +2257,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 877,
     "slug": "candy",
-    "shortcodes": [
-      "candy"
+    "unicode": [
+      "U+1F36C"
     ],
-    "unicode": "U+1F36C",
     "htmlEntity": [
       "&#127852;",
       "&#x1F36C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍬",
     "name": "candy",
     "tags": [
+      "sweets & candy",
       "cavities",
       "dessert",
       "halloween",
@@ -2515,21 +2283,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 878,
     "slug": "chocolate_bar",
-    "shortcodes": [
-      "chocolate_bar"
+    "unicode": [
+      "U+1F36B"
     ],
-    "unicode": "U+1F36B",
     "htmlEntity": [
       "&#127851;",
       "&#x1F36B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍫",
     "name": "chocolate bar",
     "tags": [
+      "sweets & candy",
       "bar",
       "candy",
       "chocolate",
@@ -2543,21 +2309,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 879,
     "slug": "doughnut",
-    "shortcodes": [
-      "doughnut"
+    "unicode": [
+      "U+1F369"
     ],
-    "unicode": "U+1F369",
     "htmlEntity": [
       "&#127849;",
       "&#x1F369;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍩",
     "name": "doughnut",
     "tags": [
+      "sweets & candy",
       "breakfast",
       "dessert",
       "donut",
@@ -2569,21 +2333,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 880,
     "slug": "cookie",
-    "shortcodes": [
-      "cookie"
+    "unicode": [
+      "U+1F36A"
     ],
-    "unicode": "U+1F36A",
     "htmlEntity": [
       "&#127850;",
       "&#x1F36A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍪",
     "name": "cookie",
     "tags": [
+      "sweets & candy",
       "chip",
       "chocolate",
       "dessert",
@@ -2594,21 +2356,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 881,
     "slug": "honey_pot",
-    "shortcodes": [
-      "honey_pot"
+    "unicode": [
+      "U+1F36F"
     ],
-    "unicode": "U+1F36F",
     "htmlEntity": [
       "&#127855;",
       "&#x1F36F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍯",
     "name": "honey pot",
     "tags": [
+      "sweets & candy",
       "barrel",
       "bear",
       "food",
@@ -2623,21 +2383,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 882,
     "slug": "salt",
-    "shortcodes": [
-      "salt"
+    "unicode": [
+      "U+1F9C2"
     ],
-    "unicode": "U+1F9C2",
     "htmlEntity": [
       "&#129474;",
       "&#x1F9C2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧂",
     "name": "salt",
     "tags": [
+      "cooked / prepared",
       "condiment",
       "flavor",
       "mad",
@@ -2651,21 +2409,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 883,
     "slug": "butter",
-    "shortcodes": [
-      "butter"
+    "unicode": [
+      "U+1F9C8"
     ],
-    "unicode": "U+1F9C8",
     "htmlEntity": [
       "&#129480;",
       "&#x1F9C8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧈",
     "name": "butter",
     "tags": [
+      "cooked / prepared",
       "dairy",
       "butter"
     ],
@@ -2673,21 +2429,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 884,
     "slug": "popcorn",
-    "shortcodes": [
-      "popcorn"
+    "unicode": [
+      "U+1F37F"
     ],
-    "unicode": "U+1F37F",
     "htmlEntity": [
       "&#127871;",
       "&#x1F37F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍿",
     "name": "popcorn",
     "tags": [
+      "cooked / prepared",
       "corn",
       "movie",
       "pop",
@@ -2697,22 +2451,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 885,
     "slug": "ice_cube",
-    "shortcodes": [
-      "ice_cube",
-      "ice"
+    "unicode": [
+      "U+1F9CA"
     ],
-    "unicode": "U+1F9CA",
     "htmlEntity": [
       "&#129482;",
       "&#x1F9CA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧊",
     "name": "ice",
     "tags": [
+      "drink",
       "cold",
       "cube",
       "iceberg",
@@ -2723,21 +2474,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 886,
     "slug": "jar",
-    "shortcodes": [
-      "jar"
+    "unicode": [
+      "U+1FAD9"
     ],
-    "unicode": "U+1FAD9",
     "htmlEntity": [
       "&#129753;",
       "&#x1FAD9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫙",
     "name": "jar",
     "tags": [
+      "dishware",
       "condiment",
       "container",
       "empty",
@@ -2750,23 +2499,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 887,
     "slug": "cup_with_straw",
-    "shortcodes": [
-      "cup_with_straw"
+    "unicode": [
+      "U+1F964"
     ],
-    "unicode": "U+1F964",
     "htmlEntity": [
       "&#129380;",
       "&#x1F964;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥤",
     "name": "cup with straw",
     "tags": [
-      "cup",
       "drink",
+      "cup",
       "juice",
       "malt",
       "soda",
@@ -2779,22 +2525,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 888,
     "slug": "bubble_tea",
-    "shortcodes": [
-      "bubble_tea",
-      "boba_drink"
+    "unicode": [
+      "U+1F9CB"
     ],
-    "unicode": "U+1F9CB",
     "htmlEntity": [
       "&#129483;",
       "&#x1F9CB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧋",
     "name": "bubble tea",
     "tags": [
+      "drink",
       "boba",
       "bubble",
       "food",
@@ -2808,22 +2551,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 889,
     "slug": "beverage_box",
-    "shortcodes": [
-      "beverage_box",
-      "juice_box"
+    "unicode": [
+      "U+1F9C3"
     ],
-    "unicode": "U+1F9C3",
     "htmlEntity": [
       "&#129475;",
       "&#x1F9C3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧃",
     "name": "beverage box",
     "tags": [
+      "drink",
       "beverage",
       "box",
       "juice",
@@ -2836,19 +2576,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 890,
     "slug": "milk_glass",
-    "shortcodes": [
-      "milk_glass",
-      "glass_of_milk",
-      "milk"
+    "unicode": [
+      "U+1F95B"
     ],
-    "unicode": "U+1F95B",
     "htmlEntity": [
       "&#129371;",
       "&#x1F95B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥛",
     "name": "glass of milk",
@@ -2863,27 +2598,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 891,
     "slug": "baby_bottle",
-    "shortcodes": [
-      "baby_bottle"
+    "unicode": [
+      "U+1F37C"
     ],
-    "unicode": "U+1F37C",
     "htmlEntity": [
       "&#127868;",
       "&#x1F37C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍼",
     "name": "baby bottle",
     "tags": [
+      "drink",
       "babies",
       "baby",
       "birth",
       "born",
       "bottle",
-      "drink",
       "infant",
       "milk",
       "newborn",
@@ -2893,25 +2625,21 @@
     "group": "Food and Drink"
   },
   {
-    "id": 892,
     "slug": "tea",
-    "shortcodes": [
-      "tea",
-      "teacup_without_handle"
+    "unicode": [
+      "U+1F375"
     ],
-    "unicode": "U+1F375",
     "htmlEntity": [
       "&#127861;",
       "&#x1F375;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍵",
     "name": "teacup without handle",
     "tags": [
+      "drink",
       "beverage",
       "cup",
-      "drink",
       "handle",
       "oolong",
       "tea",
@@ -2922,28 +2650,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 893,
     "slug": "coffee",
-    "shortcodes": [
-      "coffee",
-      "hot_beverage"
+    "unicode": [
+      "U+2615"
     ],
-    "unicode": "U+2615",
     "htmlEntity": [
       "&#9749;",
       "&#x2615;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☕",
     "name": "hot beverage",
     "tags": [
+      "drink",
       "beverage",
       "cafe",
       "caffeine",
       "chai",
       "coffee",
-      "drink",
       "hot",
       "morning",
       "steaming",
@@ -2954,23 +2678,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 894,
     "slug": "teapot",
-    "shortcodes": [
-      "teapot"
+    "unicode": [
+      "U+1FAD6"
     ],
-    "unicode": "U+1FAD6",
     "htmlEntity": [
       "&#129750;",
       "&#x1FAD6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫖",
     "name": "teapot",
     "tags": [
-      "brew",
       "drink",
+      "brew",
       "food",
       "pot",
       "tea",
@@ -2980,17 +2701,14 @@
     "group": "Food and Drink"
   },
   {
-    "id": 895,
     "slug": "mate",
-    "shortcodes": [
-      "mate"
+    "unicode": [
+      "U+1F9C9"
     ],
-    "unicode": "U+1F9C9",
     "htmlEntity": [
       "&#129481;",
       "&#x1F9C9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🧉",
     "name": "mate",
@@ -3002,28 +2720,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 896,
     "slug": "beer",
-    "shortcodes": [
-      "beer",
-      "beer_mug"
+    "unicode": [
+      "U+1F37A"
     ],
-    "unicode": "U+1F37A",
     "htmlEntity": [
       "&#127866;",
       "&#x1F37A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍺",
     "name": "beer mug",
     "tags": [
+      "drink",
       "alcohol",
       "ale",
       "bar",
       "beer",
       "booze",
-      "drink",
       "drinking",
       "drinks",
       "mug",
@@ -3038,22 +2752,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 897,
     "slug": "beers",
-    "shortcodes": [
-      "beers",
-      "clinking_beer_mugs"
+    "unicode": [
+      "U+1F37B"
     ],
-    "unicode": "U+1F37B",
     "htmlEntity": [
       "&#127867;",
       "&#x1F37B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍻",
     "name": "clinking beer mugs",
     "tags": [
+      "drink",
       "alcohol",
       "bar",
       "beer",
@@ -3072,25 +2783,22 @@
     "group": "Food and Drink"
   },
   {
-    "id": 898,
     "slug": "clinking_glasses",
-    "shortcodes": [
-      "clinking_glasses"
+    "unicode": [
+      "U+1F942"
     ],
-    "unicode": "U+1F942",
     "htmlEntity": [
       "&#129346;",
       "&#x1F942;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥂",
     "name": "clinking glasses",
     "tags": [
+      "drink",
       "celebrate",
       "clink",
       "clinking",
-      "drink",
       "glass",
       "glasses",
       "clinking glasses"
@@ -3099,26 +2807,22 @@
     "group": "Food and Drink"
   },
   {
-    "id": 899,
     "slug": "champagne",
-    "shortcodes": [
-      "champagne",
-      "bottle_with_popping_cork"
+    "unicode": [
+      "U+1F37E"
     ],
-    "unicode": "U+1F37E",
     "htmlEntity": [
       "&#127870;",
       "&#x1F37E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍾",
     "name": "bottle with popping cork",
     "tags": [
+      "drink",
       "bar",
       "bottle",
       "cork",
-      "drink",
       "popping",
       "champagne",
       "bottle with popping cork"
@@ -3127,27 +2831,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 900,
     "slug": "wine_glass",
-    "shortcodes": [
-      "wine_glass"
+    "unicode": [
+      "U+1F377"
     ],
-    "unicode": "U+1F377",
     "htmlEntity": [
       "&#127863;",
       "&#x1F377;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍷",
     "name": "wine glass",
     "tags": [
+      "drink",
       "alcohol",
       "bar",
       "beverage",
       "booze",
       "club",
-      "drink",
       "drinking",
       "drinks",
       "glass",
@@ -3159,22 +2860,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 901,
     "slug": "tumbler_glass",
-    "shortcodes": [
-      "tumbler_glass",
-      "whisky"
+    "unicode": [
+      "U+1F943"
     ],
-    "unicode": "U+1F943",
     "htmlEntity": [
       "&#129347;",
       "&#x1F943;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥃",
     "name": "tumbler glass",
     "tags": [
+      "drink",
       "glass",
       "liquor",
       "scotch",
@@ -3188,24 +2886,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 902,
     "slug": "pouring_liquid",
-    "shortcodes": [
-      "pouring_liquid",
-      "pour"
+    "unicode": [
+      "U+1FAD7"
     ],
-    "unicode": "U+1FAD7",
     "htmlEntity": [
       "&#129751;",
       "&#x1FAD7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫗",
     "name": "pouring liquid",
     "tags": [
-      "accident",
       "drink",
+      "accident",
       "empty",
       "glass",
       "liquid",
@@ -3220,28 +2914,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 903,
     "slug": "cocktail",
-    "shortcodes": [
-      "cocktail",
-      "cocktail_glass"
+    "unicode": [
+      "U+1F378"
     ],
-    "unicode": "U+1F378",
     "htmlEntity": [
       "&#127864;",
       "&#x1F378;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍸",
     "name": "cocktail glass",
     "tags": [
+      "drink",
       "alcohol",
       "bar",
       "booze",
       "club",
       "cocktail",
-      "drink",
       "drinking",
       "drinks",
       "glass",
@@ -3254,27 +2944,24 @@
     "group": "Food and Drink"
   },
   {
-    "id": 904,
     "slug": "tropical_drink",
-    "shortcodes": [
-      "tropical_drink"
+    "unicode": [
+      "U+1F379"
     ],
-    "unicode": "U+1F379",
     "htmlEntity": [
       "&#127865;",
       "&#x1F379;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍹",
     "name": "tropical drink",
     "tags": [
+      "drink",
       "alcohol",
       "bar",
       "booze",
       "club",
       "cocktail",
-      "drink",
       "drinking",
       "drinks",
       "drunk",
@@ -3289,26 +2976,23 @@
     "group": "Food and Drink"
   },
   {
-    "id": 905,
     "slug": "sake",
-    "shortcodes": [
-      "sake"
+    "unicode": [
+      "U+1F376"
     ],
-    "unicode": "U+1F376",
     "htmlEntity": [
       "&#127862;",
       "&#x1F376;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍶",
     "name": "sake",
     "tags": [
+      "drink",
       "bar",
       "beverage",
       "bottle",
       "cup",
-      "drink",
       "restaurant",
       "sake"
     ],
@@ -3316,21 +3000,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 906,
     "slug": "chopsticks",
-    "shortcodes": [
-      "chopsticks"
+    "unicode": [
+      "U+1F962"
     ],
-    "unicode": "U+1F962",
     "htmlEntity": [
       "&#129378;",
       "&#x1F962;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥢",
     "name": "chopsticks",
     "tags": [
+      "dishware",
       "hashi",
       "jeotgarak",
       "kuaizi",
@@ -3340,21 +3022,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 907,
     "slug": "fork_and_knife",
-    "shortcodes": [
-      "fork_and_knife"
+    "unicode": [
+      "U+1F374"
     ],
-    "unicode": "U+1F374",
     "htmlEntity": [
       "&#127860;",
       "&#x1F374;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍴",
     "name": "fork and knife",
     "tags": [
+      "dishware",
       "breakfast",
       "breaky",
       "cooking",
@@ -3377,21 +3057,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 908,
     "slug": "spoon",
-    "shortcodes": [
-      "spoon"
+    "unicode": [
+      "U+1F944"
     ],
-    "unicode": "U+1F944",
     "htmlEntity": [
       "&#129348;",
       "&#x1F944;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥄",
     "name": "spoon",
     "tags": [
+      "dishware",
       "eat",
       "tableware",
       "spoon"
@@ -3400,23 +3078,19 @@
     "group": "Food and Drink"
   },
   {
-    "id": 909,
     "slug": "hocho",
-    "shortcodes": [
-      "hocho",
-      "knife",
-      "kitchen_knife"
+    "unicode": [
+      "U+1F52A"
     ],
-    "unicode": "U+1F52A",
     "htmlEntity": [
       "&#128298;",
       "&#x1F52A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔪",
     "name": "kitchen knife",
     "tags": [
+      "dishware",
       "chef",
       "cooking",
       "hocho",
@@ -3430,23 +3104,20 @@
     "group": "Food and Drink"
   },
   {
-    "id": 910,
     "slug": "plate_with_cutlery",
-    "shortcodes": [
-      "plate_with_cutlery",
-      "fork_knife_plate",
-      "fork_and_knife_with_plate"
+    "unicode": [
+      "U+1F37D",
+      "U+FE0F"
     ],
-    "unicode": "U+1F37D U+FE0F",
     "htmlEntity": [
       "&#127869;&#65039;",
       "&#x1F37D;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍽️",
     "name": "fork and knife with plate",
     "tags": [
+      "dishware",
       "cooking",
       "dinner",
       "eat",
@@ -3456,6 +3127,60 @@
       "plate with cutlery",
       "fork knife plate",
       "fork and knife with plate"
+    ],
+    "variant": [],
+    "group": "Food and Drink"
+  },
+  {
+    "slug": "pickle",
+    "unicode": [
+      "U+1FADD"
+    ],
+    "htmlEntity": [
+      "&#129757;",
+      "&#x1FADD;"
+    ],
+    "emoticon": "",
+    "emoji": "🫝",
+    "name": "pickle",
+    "tags": [
+      "vegetables",
+      "brine",
+      "condiment",
+      "cucumber",
+      "ferment",
+      "gherkin",
+      "relish",
+      "trouble",
+      "pickle"
+    ],
+    "variant": [],
+    "group": "Food and Drink"
+  },
+  {
+    "slug": "root_vegetable",
+    "unicode": [
+      "U+1FADC"
+    ],
+    "htmlEntity": [
+      "&#129756;",
+      "&#x1FADC;"
+    ],
+    "emoticon": "",
+    "emoji": "🫜",
+    "name": "root vegetable",
+    "tags": [
+      "vegetables",
+      "beet",
+      "food",
+      "garden",
+      "radish",
+      "root",
+      "salad",
+      "turnip",
+      "vegetable",
+      "vegetarian",
+      "root vegetable"
     ],
     "variant": [],
     "group": "Food and Drink"

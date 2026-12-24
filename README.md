@@ -15,7 +15,7 @@ Cross-platform, zero-dependency **`<input-emoji>` Web Component** with Shadow DO
   - `accent-color`, `theme-color` (`light`, `dark`, `auto`, or any custom CSS color), `font-color`, `typography` / `font-family`, and `size` (`sm`, `md`, `lg`, `xl`)
   - CSS Custom Properties (`--ie-accent`, `--ie-bg`, `--ie-text`, `--ie-font-family`, `--ie-emoji-size`) and `::part(...)` selectors
 - **Search & Keyboard Switching**
-  - Search 1,890 emojis across 9 categories by emoji glyph, name, slug, tags, ASCII emoticon, or Unicode code point
+  - Search 1,910 emojis across 9 categories by emoji glyph, name, slug, tags, ASCII emoticon, or Unicode code point
   - Clicking the search input explicitly reopens the virtual keyboard (`inputmode="search"`) on mobile devices
 - **Skin Tones & Variants**
   - Configurable `default-skin-tone` (`0`–`5` or `"default"`..`"dark"`) with optional `lock-skin-tone` to fix the tone
@@ -142,16 +142,13 @@ searchEmojis("thumbs up");                   // [ { slug: "+1", emoji: "👍", .
 
 ```json
 {
-  "id": 200,
   "slug": "+1",
-  "shortcodes": ["+1", "thumbsup", "yes", "thumbs_up"],
-  "unicode": "U+1F44D",
+  "unicode": ["U+1F44D"],
   "htmlEntity": ["&#128077;", "&#x1F44D;"],
-  "ascii": "",
   "emoticon": "",
   "emoji": "👍",
   "name": "thumbs up",
-  "tags": ["+1", "good", "hand", "like", "thumb", "up", "yes"],
+  "tags": ["hand fingers closed", "+1", "good", "hand", "like", "thumb", "up", "yes"],
   "variant": ["👍", "👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"],
   "group": "Smileys and emotions"
 }

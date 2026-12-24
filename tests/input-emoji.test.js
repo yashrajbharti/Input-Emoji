@@ -62,7 +62,6 @@ test("all 9 generated json/*.json files are valid and conform to documented sche
 
     const first = data[0];
     for (const key of [
-      "id",
       "slug",
       "unicode",
       "htmlEntity",
@@ -75,7 +74,21 @@ test("all 9 generated json/*.json files are valid and conform to documented sche
     ]) {
       assert.ok(key in first, `${filename} item missing key "${key}"`);
     }
+    assert.equal("id" in first, false, `${filename} should not contain deprecated id field`);
+    assert.equal("ascii" in first, false, `${filename} should not contain deprecated ascii field`);
+    assert.ok(Array.isArray(first.unicode) && first.unicode.length > 0, `${filename} unicode must be an array`);
   }
+
+  // Verify PR #8 duplicate check (Objects.json) and Issue #5 Unicode 16 emoji (🫩)
+  const objects = JSON.parse(fs.readFileSync(path.join(ROOT, "json", "Objects.json"), "utf8"));
+  const lotionEntries = objects.filter((e) => e.slug === "lotion_bottle");
+  assert.equal(lotionEntries.length, 1, "Objects.json should have exactly one lotion_bottle entry");
+  assert.ok(searchEmojis("🫩").some((e) => e.emoji === "🫩"), "Unicode 16 🫩 should be included");
+
+  // Verify Issue #1 categorized txt files are complete
+  const peopleTxt = fs.readFileSync(path.join(ROOT, "data", "People.txt"), "utf8");
+  assert.ok(parseEmojiText(peopleTxt, "People").length > 200, "data/People.txt should be complete");
+  assert.ok(fs.existsSync(path.join(ROOT, "data", "Activities.txt")), "data/Activities.txt should exist");
 
   assert.ok(total >= 1500, `Expected >=1500 emojis total, got ${total}`);
   assert.equal(getEmojiData().length, total);

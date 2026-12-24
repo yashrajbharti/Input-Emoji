@@ -1,20 +1,18 @@
 [
   {
-    "id": 562,
     "slug": "bouquet",
-    "shortcodes": [
-      "bouquet"
+    "unicode": [
+      "U+1F490"
     ],
-    "unicode": "U+1F490",
     "htmlEntity": [
       "&#128144;",
       "&#x1F490;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💐",
     "name": "bouquet",
     "tags": [
+      "flowers",
       "anniversary",
       "birthday",
       "date",
@@ -28,21 +26,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 563,
     "slug": "rose",
-    "shortcodes": [
-      "rose"
+    "unicode": [
+      "U+1F339"
     ],
-    "unicode": "U+1F339",
     "htmlEntity": [
       "&#127801;",
       "&#x1F339;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌹",
     "name": "rose",
     "tags": [
+      "flowers",
       "beauty",
       "elegant",
       "flower",
@@ -56,21 +52,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 564,
     "slug": "wilted_flower",
-    "shortcodes": [
-      "wilted_flower"
+    "unicode": [
+      "U+1F940"
     ],
-    "unicode": "U+1F940",
     "htmlEntity": [
       "&#129344;",
       "&#x1F940;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🥀",
     "name": "wilted flower",
     "tags": [
+      "flowers",
       "dying",
       "flower",
       "wilted",
@@ -80,21 +74,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 565,
     "slug": "hibiscus",
-    "shortcodes": [
-      "hibiscus"
+    "unicode": [
+      "U+1F33A"
     ],
-    "unicode": "U+1F33A",
     "htmlEntity": [
       "&#127802;",
       "&#x1F33A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌺",
     "name": "hibiscus",
     "tags": [
+      "flowers",
       "flower",
       "plant",
       "hibiscus"
@@ -103,21 +95,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 566,
     "slug": "tulip",
-    "shortcodes": [
-      "tulip"
+    "unicode": [
+      "U+1F337"
     ],
-    "unicode": "U+1F337",
     "htmlEntity": [
       "&#127799;",
       "&#x1F337;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌷",
     "name": "tulip",
     "tags": [
+      "flowers",
       "blossom",
       "flower",
       "growth",
@@ -128,21 +118,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 567,
     "slug": "lotus",
-    "shortcodes": [
-      "lotus"
+    "unicode": [
+      "U+1FAB7"
     ],
-    "unicode": "U+1FAB7",
     "htmlEntity": [
       "&#129719;",
       "&#x1FAB7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪷",
     "name": "lotus",
     "tags": [
+      "flowers",
       "buddhism",
       "hinduism",
       "beauty",
@@ -157,21 +145,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 568,
     "slug": "cherry_blossom",
-    "shortcodes": [
-      "cherry_blossom"
+    "unicode": [
+      "U+1F338"
     ],
-    "unicode": "U+1F338",
     "htmlEntity": [
       "&#127800;",
       "&#x1F338;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌸",
     "name": "cherry blossom",
     "tags": [
+      "flowers",
       "blossom",
       "cherry",
       "flower",
@@ -184,21 +170,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 569,
     "slug": "white_flower",
-    "shortcodes": [
-      "white_flower"
+    "unicode": [
+      "U+1F4AE"
     ],
-    "unicode": "U+1F4AE",
     "htmlEntity": [
       "&#128174;",
       "&#x1F4AE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💮",
     "name": "white flower",
     "tags": [
+      "flowers",
       "flower",
       "white",
       "white flower"
@@ -207,21 +191,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 570,
     "slug": "rosette",
-    "shortcodes": [
-      "rosette"
+    "unicode": [
+      "U+1F3F5",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3F5 U+FE0F",
     "htmlEntity": [
       "&#127989;&#65039;",
       "&#x1F3F5;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏵️",
     "name": "rosette",
     "tags": [
+      "flowers",
       "plant",
       "rosette"
     ],
@@ -229,21 +212,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 571,
     "slug": "hyacinth",
-    "shortcodes": [
-      "hyacinth"
+    "unicode": [
+      "U+1FABB"
     ],
-    "unicode": "U+1FABB",
     "htmlEntity": [
       "&#129723;",
       "&#x1FABB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪻",
     "name": "hyacinth",
     "tags": [
+      "flowers",
       "bloom",
       "bluebonnet",
       "flower",
@@ -263,21 +244,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 572,
     "slug": "sunflower",
-    "shortcodes": [
-      "sunflower"
+    "unicode": [
+      "U+1F33B"
     ],
-    "unicode": "U+1F33B",
     "htmlEntity": [
       "&#127803;",
       "&#x1F33B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌻",
     "name": "sunflower",
     "tags": [
+      "flowers",
       "flower",
       "outdoors",
       "plant",
@@ -288,21 +267,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 573,
     "slug": "blossom",
-    "shortcodes": [
-      "blossom"
+    "unicode": [
+      "U+1F33C"
     ],
-    "unicode": "U+1F33C",
     "htmlEntity": [
       "&#127804;",
       "&#x1F33C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌼",
     "name": "blossom",
     "tags": [
+      "flowers",
       "buttercup",
       "dandelion",
       "flower",
@@ -313,21 +290,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 574,
     "slug": "fallen_leaf",
-    "shortcodes": [
-      "fallen_leaf"
+    "unicode": [
+      "U+1F342"
     ],
-    "unicode": "U+1F342",
     "htmlEntity": [
       "&#127810;",
       "&#x1F342;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍂",
     "name": "fallen leaf",
     "tags": [
+      "other plants",
       "autumn",
       "fall",
       "fallen",
@@ -339,21 +314,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 575,
     "slug": "maple_leaf",
-    "shortcodes": [
-      "maple_leaf"
+    "unicode": [
+      "U+1F341"
     ],
-    "unicode": "U+1F341",
     "htmlEntity": [
       "&#127809;",
       "&#x1F341;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍁",
     "name": "maple leaf",
     "tags": [
+      "other plants",
       "falling",
       "leaf",
       "maple",
@@ -363,21 +336,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 576,
     "slug": "mushroom",
-    "shortcodes": [
-      "mushroom"
+    "unicode": [
+      "U+1F344"
     ],
-    "unicode": "U+1F344",
     "htmlEntity": [
       "&#127812;",
       "&#x1F344;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍄",
     "name": "mushroom",
     "tags": [
+      "other plants",
       "fungus",
       "toadstool",
       "mushroom"
@@ -386,22 +357,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 577,
     "slug": "ear_of_rice",
-    "shortcodes": [
-      "ear_of_rice",
-      "sheaf_of_rice"
+    "unicode": [
+      "U+1F33E"
     ],
-    "unicode": "U+1F33E",
     "htmlEntity": [
       "&#127806;",
       "&#x1F33E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌾",
     "name": "sheaf of rice",
     "tags": [
+      "other plants",
       "ear",
       "grain",
       "grains",
@@ -415,21 +383,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 578,
     "slug": "seedling",
-    "shortcodes": [
-      "seedling"
+    "unicode": [
+      "U+1F331"
     ],
-    "unicode": "U+1F331",
     "htmlEntity": [
       "&#127793;",
       "&#x1F331;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌱",
     "name": "seedling",
     "tags": [
+      "other plants",
       "plant",
       "sapling",
       "sprout",
@@ -440,21 +406,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 579,
     "slug": "herb",
-    "shortcodes": [
-      "herb"
+    "unicode": [
+      "U+1F33F"
     ],
-    "unicode": "U+1F33F",
     "htmlEntity": [
       "&#127807;",
       "&#x1F33F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌿",
     "name": "herb",
     "tags": [
+      "other plants",
       "leaf",
       "plant",
       "herb"
@@ -463,22 +427,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 580,
     "slug": "leaves",
-    "shortcodes": [
-      "leaves",
-      "leaf_fluttering_in_wind"
+    "unicode": [
+      "U+1F343"
     ],
-    "unicode": "U+1F343",
     "htmlEntity": [
       "&#127811;",
       "&#x1F343;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍃",
     "name": "leaf fluttering in wind",
     "tags": [
+      "other plants",
       "blow",
       "flutter",
       "fluttering",
@@ -491,21 +452,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 581,
     "slug": "shamrock",
-    "shortcodes": [
-      "shamrock"
+    "unicode": [
+      "U+2618",
+      "U+FE0F"
     ],
-    "unicode": "U+2618 U+FE0F",
     "htmlEntity": [
       "&#9752;&#65039;",
       "&#x2618;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☘️",
     "name": "shamrock",
     "tags": [
+      "other plants",
       "irish",
       "plant",
       "shamrock"
@@ -514,21 +474,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 582,
     "slug": "four_leaf_clover",
-    "shortcodes": [
-      "four_leaf_clover"
+    "unicode": [
+      "U+1F340"
     ],
-    "unicode": "U+1F340",
     "htmlEntity": [
       "&#127808;",
       "&#x1F340;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🍀",
     "name": "four leaf clover",
     "tags": [
+      "other plants",
       "4",
       "clover",
       "four",
@@ -543,21 +501,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 583,
     "slug": "potted_plant",
-    "shortcodes": [
-      "potted_plant"
+    "unicode": [
+      "U+1FAB4"
     ],
-    "unicode": "U+1FAB4",
     "htmlEntity": [
       "&#129716;",
       "&#x1FAB4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪴",
     "name": "potted plant",
     "tags": [
+      "other plants",
       "decor",
       "grow",
       "house",
@@ -571,21 +527,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 584,
     "slug": "cactus",
-    "shortcodes": [
-      "cactus"
+    "unicode": [
+      "U+1F335"
     ],
-    "unicode": "U+1F335",
     "htmlEntity": [
       "&#127797;",
       "&#x1F335;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌵",
     "name": "cactus",
     "tags": [
+      "other plants",
       "desert",
       "drought",
       "nature",
@@ -596,21 +550,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 585,
     "slug": "palm_tree",
-    "shortcodes": [
-      "palm_tree"
+    "unicode": [
+      "U+1F334"
     ],
-    "unicode": "U+1F334",
     "htmlEntity": [
       "&#127796;",
       "&#x1F334;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌴",
     "name": "palm tree",
     "tags": [
+      "other plants",
       "beach",
       "palm",
       "plant",
@@ -622,21 +574,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 586,
     "slug": "deciduous_tree",
-    "shortcodes": [
-      "deciduous_tree"
+    "unicode": [
+      "U+1F333"
     ],
-    "unicode": "U+1F333",
     "htmlEntity": [
       "&#127795;",
       "&#x1F333;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌳",
     "name": "deciduous tree",
     "tags": [
+      "other plants",
       "deciduous",
       "forest",
       "green",
@@ -649,21 +599,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 587,
     "slug": "evergreen_tree",
-    "shortcodes": [
-      "evergreen_tree"
+    "unicode": [
+      "U+1F332"
     ],
-    "unicode": "U+1F332",
     "htmlEntity": [
       "&#127794;",
       "&#x1F332;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌲",
     "name": "evergreen tree",
     "tags": [
+      "other plants",
       "christmas",
       "evergreen",
       "forest",
@@ -675,21 +623,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 588,
     "slug": "wood",
-    "shortcodes": [
-      "wood"
+    "unicode": [
+      "U+1FAB5"
     ],
-    "unicode": "U+1FAB5",
     "htmlEntity": [
       "&#129717;",
       "&#x1FAB5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪵",
     "name": "wood",
     "tags": [
+      "buildings",
       "log",
       "lumber",
       "timber",
@@ -699,22 +645,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 589,
     "slug": "empty_nest",
-    "shortcodes": [
-      "empty_nest",
-      "nest"
+    "unicode": [
+      "U+1FAB9"
     ],
-    "unicode": "U+1FAB9",
     "htmlEntity": [
       "&#129721;",
       "&#x1FAB9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪹",
     "name": "empty nest",
     "tags": [
+      "other plants",
       "branch",
       "empty",
       "home",
@@ -726,21 +669,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 590,
     "slug": "nest_with_eggs",
-    "shortcodes": [
-      "nest_with_eggs"
+    "unicode": [
+      "U+1FABA"
     ],
-    "unicode": "U+1FABA",
     "htmlEntity": [
       "&#129722;",
       "&#x1FABA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪺",
     "name": "nest with eggs",
     "tags": [
+      "other plants",
       "bird",
       "branch",
       "egg",
@@ -753,21 +694,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 591,
     "slug": "rock",
-    "shortcodes": [
-      "rock"
+    "unicode": [
+      "U+1FAA8"
     ],
-    "unicode": "U+1FAA8",
     "htmlEntity": [
       "&#129704;",
       "&#x1FAA8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪨",
     "name": "rock",
     "tags": [
+      "buildings",
       "boulder",
       "heavy",
       "solid",
@@ -779,43 +718,40 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 592,
     "slug": "mountain",
-    "shortcodes": [
-      "mountain"
+    "unicode": [
+      "U+26F0",
+      "U+FE0F"
     ],
-    "unicode": "U+26F0 U+FE0F",
     "htmlEntity": [
       "&#9968;&#65039;",
       "&#x26F0;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛰️",
     "name": "mountain",
     "tags": [
+      "geographic locations",
       "mountain"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 593,
     "slug": "mountain_snow",
-    "shortcodes": [
-      "mountain_snow",
-      "snow_capped_mountain"
+    "unicode": [
+      "U+1F3D4",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D4 U+FE0F",
     "htmlEntity": [
       "&#127956;&#65039;",
       "&#x1F3D4;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏔️",
     "name": "snow-capped mountain",
     "tags": [
+      "geographic locations",
       "cold",
       "mountain",
       "snow",
@@ -827,47 +763,42 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 594,
     "slug": "snowflake",
-    "shortcodes": [
-      "snowflake"
+    "unicode": [
+      "U+2744",
+      "U+FE0F"
     ],
-    "unicode": "U+2744 U+FE0F",
     "htmlEntity": [
       "&#10052;&#65039;",
       "&#x2744;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "❄️",
     "name": "snowflake",
     "tags": [
+      "weather",
       "cold",
       "snow",
-      "weather",
       "snowflake"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 595,
     "slug": "snowman_with_snow",
-    "shortcodes": [
-      "snowman_with_snow",
-      "snowman2",
-      "snowman"
+    "unicode": [
+      "U+2603",
+      "U+FE0F"
     ],
-    "unicode": "U+2603 U+FE0F",
     "htmlEntity": [
       "&#9731;&#65039;",
       "&#x2603;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☃️",
     "name": "snowman",
     "tags": [
+      "weather",
       "cold",
       "man",
       "snow",
@@ -879,22 +810,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 596,
     "slug": "snowman",
-    "shortcodes": [
-      "snowman",
-      "snowman_without_snow"
+    "unicode": [
+      "U+26C4"
     ],
-    "unicode": "U+26C4",
     "htmlEntity": [
       "&#9924;",
       "&#x26C4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛄",
     "name": "snowman without snow",
     "tags": [
+      "weather",
       "cold",
       "man",
       "snow",
@@ -905,40 +833,36 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 597,
     "slug": "fog",
-    "shortcodes": [
-      "fog"
+    "unicode": [
+      "U+1F32B",
+      "U+FE0F"
     ],
-    "unicode": "U+1F32B U+FE0F",
     "htmlEntity": [
       "&#127787;&#65039;",
       "&#x1F32B;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌫️",
     "name": "fog",
     "tags": [
-      "cloud",
       "weather",
+      "cloud",
       "fog"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 598,
     "slug": "thermometer",
-    "shortcodes": [
-      "thermometer"
+    "unicode": [
+      "U+1F321",
+      "U+FE0F"
     ],
-    "unicode": "U+1F321 U+FE0F",
     "htmlEntity": [
       "&#127777;&#65039;",
       "&#x1F321;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌡️",
     "name": "thermometer",
@@ -950,21 +874,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 599,
     "slug": "fire",
-    "shortcodes": [
-      "fire"
+    "unicode": [
+      "U+1F525"
     ],
-    "unicode": "U+1F525",
     "htmlEntity": [
       "&#128293;",
       "&#x1F525;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🔥",
     "name": "fire",
     "tags": [
+      "weather",
       "af",
       "burn",
       "flame",
@@ -972,28 +894,25 @@
       "lit",
       "litaf",
       "tool",
-      "fire",
-      "heat"
+      "fire"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 600,
     "slug": "volcano",
-    "shortcodes": [
-      "volcano"
+    "unicode": [
+      "U+1F30B"
     ],
-    "unicode": "U+1F30B",
     "htmlEntity": [
       "&#127755;",
       "&#x1F30B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌋",
     "name": "volcano",
     "tags": [
+      "geographic locations",
       "eruption",
       "mountain",
       "nature",
@@ -1003,21 +922,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 601,
     "slug": "national_park",
-    "shortcodes": [
-      "national_park"
+    "unicode": [
+      "U+1F3DE",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3DE U+FE0F",
     "htmlEntity": [
       "&#127966;&#65039;",
       "&#x1F3DE;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏞️",
     "name": "national park",
     "tags": [
+      "geographic locations",
       "national",
       "park",
       "national park"
@@ -1026,22 +944,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 602,
     "slug": "desert_island",
-    "shortcodes": [
-      "desert_island",
-      "island"
+    "unicode": [
+      "U+1F3DD",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3DD U+FE0F",
     "htmlEntity": [
       "&#127965;&#65039;",
       "&#x1F3DD;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏝️",
     "name": "desert island",
     "tags": [
+      "geographic locations",
       "desert",
       "island",
       "desert island"
@@ -1050,23 +966,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 603,
     "slug": "beach_umbrella",
-    "shortcodes": [
-      "beach_umbrella",
-      "beach",
-      "beach_with_umbrella"
+    "unicode": [
+      "U+1F3D6",
+      "U+FE0F"
     ],
-    "unicode": "U+1F3D6 U+FE0F",
     "htmlEntity": [
       "&#127958;&#65039;",
       "&#x1F3D6;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🏖️",
     "name": "beach with umbrella",
     "tags": [
+      "geographic locations",
       "beach",
       "umbrella",
       "beach umbrella",
@@ -1076,21 +989,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 604,
     "slug": "sunrise",
-    "shortcodes": [
-      "sunrise"
+    "unicode": [
+      "U+1F305"
     ],
-    "unicode": "U+1F305",
     "htmlEntity": [
       "&#127749;",
       "&#x1F305;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌅",
     "name": "sunrise",
     "tags": [
+      "other places",
       "morning",
       "nature",
       "sun",
@@ -1100,21 +1011,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 605,
     "slug": "sunrise_over_mountains",
-    "shortcodes": [
-      "sunrise_over_mountains"
+    "unicode": [
+      "U+1F304"
     ],
-    "unicode": "U+1F304",
     "htmlEntity": [
       "&#127748;",
       "&#x1F304;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌄",
     "name": "sunrise over mountains",
     "tags": [
+      "other places",
       "morning",
       "mountains",
       "over",
@@ -1126,21 +1035,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 606,
     "slug": "rainbow",
-    "shortcodes": [
-      "rainbow"
+    "unicode": [
+      "U+1F308"
     ],
-    "unicode": "U+1F308",
     "htmlEntity": [
       "&#127752;",
       "&#x1F308;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌈",
     "name": "rainbow",
     "tags": [
+      "weather",
       "gay",
       "genderqueer",
       "glbt",
@@ -1155,28 +1062,25 @@
       "rain",
       "trans",
       "transgender",
-      "weather",
       "rainbow"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 607,
     "slug": "bubbles",
-    "shortcodes": [
-      "bubbles"
+    "unicode": [
+      "U+1FAE7"
     ],
-    "unicode": "U+1FAE7",
     "htmlEntity": [
       "&#129767;",
       "&#x1FAE7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫧",
     "name": "bubbles",
     "tags": [
+      "household items",
       "bubble",
       "burp",
       "clean",
@@ -1190,22 +1094,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 608,
     "slug": "ocean",
-    "shortcodes": [
-      "ocean",
-      "water_wave"
+    "unicode": [
+      "U+1F30A"
     ],
-    "unicode": "U+1F30A",
     "htmlEntity": [
       "&#127754;",
       "&#x1F30A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌊",
     "name": "water wave",
     "tags": [
+      "weather",
       "nature",
       "ocean",
       "surf",
@@ -1219,22 +1120,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 609,
     "slug": "wind_face",
-    "shortcodes": [
-      "wind_face",
-      "wind_blowing_face"
+    "unicode": [
+      "U+1F32C",
+      "U+FE0F"
     ],
-    "unicode": "U+1F32C U+FE0F",
     "htmlEntity": [
       "&#127788;&#65039;",
       "&#x1F32C;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌬️",
     "name": "wind face",
     "tags": [
+      "weather",
       "blow",
       "cloud",
       "face",
@@ -1246,49 +1145,44 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 610,
     "slug": "cyclone",
-    "shortcodes": [
-      "cyclone"
+    "unicode": [
+      "U+1F300"
     ],
-    "unicode": "U+1F300",
     "htmlEntity": [
       "&#127744;",
       "&#x1F300;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌀",
     "name": "cyclone",
     "tags": [
+      "weather",
       "dizzy",
       "hurricane",
       "twister",
       "typhoon",
-      "weather",
       "cyclone"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 611,
     "slug": "tornado",
-    "shortcodes": [
-      "tornado"
+    "unicode": [
+      "U+1F32A",
+      "U+FE0F"
     ],
-    "unicode": "U+1F32A U+FE0F",
     "htmlEntity": [
       "&#127786;&#65039;",
       "&#x1F32A;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌪️",
     "name": "tornado",
     "tags": [
-      "cloud",
       "weather",
+      "cloud",
       "whirlwind",
       "tornado"
     ],
@@ -1296,22 +1190,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 612,
     "slug": "zap",
-    "shortcodes": [
-      "zap",
-      "high_voltage"
+    "unicode": [
+      "U+26A1"
     ],
-    "unicode": "U+26A1",
     "htmlEntity": [
       "&#9889;",
       "&#x26A1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⚡",
     "name": "high voltage",
     "tags": [
+      "weather",
       "danger",
       "electric",
       "electricity",
@@ -1328,29 +1219,24 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 613,
     "slug": "umbrella",
-    "shortcodes": [
-      "umbrella",
-      "umbrella_with_rain",
-      "umbrella_with_rain_drops"
+    "unicode": [
+      "U+2614"
     ],
-    "unicode": "U+2614",
     "htmlEntity": [
       "&#9748;",
       "&#x2614;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☔",
     "name": "umbrella with rain drops",
     "tags": [
+      "weather",
       "clothing",
       "drop",
       "drops",
       "rain",
       "umbrella",
-      "weather",
       "umbrella with rain",
       "umbrella with rain drops"
     ],
@@ -1358,21 +1244,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 614,
     "slug": "droplet",
-    "shortcodes": [
-      "droplet"
+    "unicode": [
+      "U+1F4A7"
     ],
-    "unicode": "U+1F4A7",
     "htmlEntity": [
       "&#128167;",
       "&#x1F4A7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💧",
     "name": "droplet",
     "tags": [
+      "weather",
       "cold",
       "comic",
       "drop",
@@ -1381,24 +1265,21 @@
       "sweat",
       "tear",
       "water",
-      "weather",
       "droplet"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 615,
     "slug": "cloud",
-    "shortcodes": [
-      "cloud"
+    "unicode": [
+      "U+2601",
+      "U+FE0F"
     ],
-    "unicode": "U+2601 U+FE0F",
     "htmlEntity": [
       "&#9729;&#65039;",
       "&#x2601;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☁️",
     "name": "cloud",
@@ -1410,26 +1291,23 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 616,
     "slug": "cloud_with_snow",
-    "shortcodes": [
-      "cloud_with_snow",
-      "snowy"
+    "unicode": [
+      "U+1F328",
+      "U+FE0F"
     ],
-    "unicode": "U+1F328 U+FE0F",
     "htmlEntity": [
       "&#127784;&#65039;",
       "&#x1F328;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌨️",
     "name": "cloud with snow",
     "tags": [
+      "weather",
       "cloud",
       "cold",
       "snow",
-      "weather",
       "cloud with snow",
       "snowy"
     ],
@@ -1437,25 +1315,22 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 617,
     "slug": "cloud_with_rain",
-    "shortcodes": [
-      "cloud_with_rain",
-      "rainy"
+    "unicode": [
+      "U+1F327",
+      "U+FE0F"
     ],
-    "unicode": "U+1F327 U+FE0F",
     "htmlEntity": [
       "&#127783;&#65039;",
       "&#x1F327;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌧️",
     "name": "cloud with rain",
     "tags": [
+      "weather",
       "cloud",
       "rain",
-      "weather",
       "cloud with rain",
       "rainy"
     ],
@@ -1463,48 +1338,42 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 618,
     "slug": "cloud_with_lightning",
-    "shortcodes": [
-      "cloud_with_lightning",
-      "lightning"
+    "unicode": [
+      "U+1F329",
+      "U+FE0F"
     ],
-    "unicode": "U+1F329 U+FE0F",
     "htmlEntity": [
       "&#127785;&#65039;",
       "&#x1F329;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌩️",
     "name": "cloud with lightning",
     "tags": [
+      "weather",
       "cloud",
       "lightning",
-      "weather",
       "cloud with lightning"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 619,
     "slug": "cloud_with_lightning_and_rain",
-    "shortcodes": [
-      "cloud_with_lightning_and_rain",
-      "stormy",
-      "thunder_cloud_and_rain"
+    "unicode": [
+      "U+26C8",
+      "U+FE0F"
     ],
-    "unicode": "U+26C8 U+FE0F",
     "htmlEntity": [
       "&#9928;&#65039;",
       "&#x26C8;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛈️",
     "name": "cloud with lightning and rain",
     "tags": [
+      "weather",
       "cloud",
       "lightning",
       "rain",
@@ -1518,27 +1387,24 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 620,
     "slug": "sun_behind_rain_cloud",
-    "shortcodes": [
-      "sun_behind_rain_cloud",
-      "sun_and_rain"
+    "unicode": [
+      "U+1F326",
+      "U+FE0F"
     ],
-    "unicode": "U+1F326 U+FE0F",
     "htmlEntity": [
       "&#127782;&#65039;",
       "&#x1F326;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌦️",
     "name": "sun behind rain cloud",
     "tags": [
+      "weather",
       "behind",
       "cloud",
       "rain",
       "sun",
-      "weather",
       "sun behind rain cloud",
       "sun and rain"
     ],
@@ -1546,26 +1412,23 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 621,
     "slug": "sun_behind_large_cloud",
-    "shortcodes": [
-      "sun_behind_large_cloud",
-      "cloudy"
+    "unicode": [
+      "U+1F325",
+      "U+FE0F"
     ],
-    "unicode": "U+1F325 U+FE0F",
     "htmlEntity": [
       "&#127781;&#65039;",
       "&#x1F325;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌥️",
     "name": "sun behind large cloud",
     "tags": [
+      "weather",
       "behind",
       "cloud",
       "sun",
-      "weather",
       "sun behind large cloud",
       "cloudy"
     ],
@@ -1573,27 +1436,23 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 622,
     "slug": "partly_sunny",
-    "shortcodes": [
-      "partly_sunny",
-      "sun_behind_cloud"
+    "unicode": [
+      "U+26C5"
     ],
-    "unicode": "U+26C5",
     "htmlEntity": [
       "&#9925;",
       "&#x26C5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⛅",
     "name": "sun behind cloud",
     "tags": [
+      "weather",
       "behind",
       "cloud",
       "cloudy",
       "sun",
-      "weather",
       "partly sunny",
       "sun behind cloud"
     ],
@@ -1601,26 +1460,23 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 623,
     "slug": "sun_behind_small_cloud",
-    "shortcodes": [
-      "sun_behind_small_cloud",
-      "sunny"
+    "unicode": [
+      "U+1F324",
+      "U+FE0F"
     ],
-    "unicode": "U+1F324 U+FE0F",
     "htmlEntity": [
       "&#127780;&#65039;",
       "&#x1F324;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌤️",
     "name": "sun behind small cloud",
     "tags": [
+      "weather",
       "behind",
       "cloud",
       "sun",
-      "weather",
       "sun behind small cloud",
       "sunny"
     ],
@@ -1628,48 +1484,43 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 624,
     "slug": "sunny",
-    "shortcodes": [
-      "sunny",
-      "sun"
+    "unicode": [
+      "U+2600",
+      "U+FE0F"
     ],
-    "unicode": "U+2600 U+FE0F",
     "htmlEntity": [
       "&#9728;&#65039;",
       "&#x2600;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☀️",
     "name": "sun",
     "tags": [
+      "weather",
       "bright",
       "rays",
       "space",
       "sunny",
-      "weather",
       "sun"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 625,
     "slug": "sun_with_face",
-    "shortcodes": [
-      "sun_with_face"
+    "unicode": [
+      "U+1F31E"
     ],
-    "unicode": "U+1F31E",
     "htmlEntity": [
       "&#127774;",
       "&#x1F31E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌞",
     "name": "sun with face",
     "tags": [
+      "weather",
       "beach",
       "bright",
       "day",
@@ -1679,36 +1530,29 @@
       "sun",
       "sunny",
       "sunshine",
-      "weather",
-      "summer",
       "sun with face"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 626,
     "slug": "full_moon_with_face",
-    "shortcodes": [
-      "full_moon_with_face",
-      "full_moon_face"
+    "unicode": [
+      "U+1F31D"
     ],
-    "unicode": "U+1F31D",
     "htmlEntity": [
       "&#127773;",
       "&#x1F31D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌝",
     "name": "full moon face",
     "tags": [
+      "weather",
       "bright",
       "face",
       "full",
       "moon",
-      "full moon",
-      "night",
       "full moon with face",
       "full moon face"
     ],
@@ -1716,28 +1560,23 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 627,
     "slug": "new_moon_with_face",
-    "shortcodes": [
-      "new_moon_with_face",
-      "new_moon_face"
+    "unicode": [
+      "U+1F31A"
     ],
-    "unicode": "U+1F31A",
     "htmlEntity": [
       "&#127770;",
       "&#x1F31A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌚",
     "name": "new moon face",
     "tags": [
+      "weather",
       "face",
       "moon",
       "new",
       "space",
-      "dark",
-      "night",
       "new moon with face",
       "new moon face"
     ],
@@ -1745,28 +1584,24 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 628,
     "slug": "last_quarter_moon_with_face",
-    "shortcodes": [
-      "last_quarter_moon_with_face",
-      "last_quarter_moon_face"
+    "unicode": [
+      "U+1F31C"
     ],
-    "unicode": "U+1F31C",
     "htmlEntity": [
       "&#127772;",
       "&#x1F31C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌜",
     "name": "last quarter moon face",
     "tags": [
+      "weather",
       "dreams",
       "face",
       "last",
       "moon",
       "quarter",
-      "night",
       "last quarter moon with face",
       "last quarter moon face"
     ],
@@ -1774,29 +1609,24 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 629,
     "slug": "first_quarter_moon_with_face",
-    "shortcodes": [
-      "first_quarter_moon_with_face",
-      "first_quarter_moon_face"
+    "unicode": [
+      "U+1F31B"
     ],
-    "unicode": "U+1F31B",
     "htmlEntity": [
       "&#127771;",
       "&#x1F31B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌛",
     "name": "first quarter moon face",
     "tags": [
+      "weather",
       "face",
       "first",
       "moon",
       "quarter",
       "space",
-      "gibbous",
-      "night",
       "first quarter moon with face",
       "first quarter moon face"
     ],
@@ -1804,50 +1634,42 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 630,
     "slug": "star",
-    "shortcodes": [
-      "star"
+    "unicode": [
+      "U+2B50"
     ],
-    "unicode": "U+2B50",
     "htmlEntity": [
       "&#11088;",
       "&#x2B50;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "⭐",
     "name": "star",
     "tags": [
+      "weather",
       "astronomy",
       "medium",
       "stars",
       "white",
-      "star",
-      "shine",
-      "bright",
-      "night"
+      "star"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 631,
     "slug": "star2",
-    "shortcodes": [
-      "star2",
-      "glowing_star"
+    "unicode": [
+      "U+1F31F"
     ],
-    "unicode": "U+1F31F",
     "htmlEntity": [
       "&#127775;",
       "&#x1F31F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌟",
     "name": "glowing star",
     "tags": [
+      "weather",
       "glittery",
       "glow",
       "glowing",
@@ -1856,7 +1678,6 @@
       "sparkle",
       "star",
       "win",
-      "shine",
       "star2",
       "glowing star"
     ],
@@ -1864,77 +1685,66 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 632,
     "slug": "sparkles",
-    "shortcodes": [
-      "sparkles"
+    "unicode": [
+      "U+2728"
     ],
-    "unicode": "U+2728",
     "htmlEntity": [
       "&#10024;",
       "&#x2728;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "✨",
     "name": "sparkles",
     "tags": [
+      "events & holidays",
       "*",
       "magic",
       "sparkle",
       "star",
-      "sparkles",
-      "shine",
-      "twinkle"
+      "sparkles"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 633,
     "slug": "dizzy",
-    "shortcodes": [
-      "dizzy"
+    "unicode": [
+      "U+1F4AB"
     ],
-    "unicode": "U+1F4AB",
     "htmlEntity": [
       "&#128171;",
       "&#x1F4AB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "💫",
     "name": "dizzy",
     "tags": [
+      "emotions",
       "comic",
       "shining",
       "shooting",
       "star",
       "stars",
-      "sparkles",
-      "dizzy",
-      "motion",
-      "energy"
+      "dizzy"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 634,
     "slug": "crescent_moon",
-    "shortcodes": [
-      "crescent_moon"
+    "unicode": [
+      "U+1F319"
     ],
-    "unicode": "U+1F319",
     "htmlEntity": [
       "&#127769;",
       "&#x1F319;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌙",
     "name": "crescent moon",
     "tags": [
+      "weather",
       "crescent",
       "moon",
       "ramadan",
@@ -1945,21 +1755,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 635,
     "slug": "comet",
-    "shortcodes": [
-      "comet"
+    "unicode": [
+      "U+2604",
+      "U+FE0F"
     ],
-    "unicode": "U+2604 U+FE0F",
     "htmlEntity": [
       "&#9732;&#65039;",
       "&#x2604;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "☄️",
     "name": "comet",
     "tags": [
+      "weather",
       "space",
       "comet"
     ],
@@ -1967,46 +1776,39 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 636,
     "slug": "hole",
-    "shortcodes": [
-      "hole"
+    "unicode": [
+      "U+1F573",
+      "U+FE0F"
     ],
-    "unicode": "U+1F573 U+FE0F",
     "htmlEntity": [
       "&#128371;&#65039;",
       "&#x1F573;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕳️",
     "name": "hole",
     "tags": [
-      "hole",
-      "dark",
-      "empty",
-      "ground"
+      "emotions",
+      "hole"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 637,
     "slug": "stars",
-    "shortcodes": [
-      "stars",
-      "shooting_star"
+    "unicode": [
+      "U+1F320"
     ],
-    "unicode": "U+1F320",
     "htmlEntity": [
       "&#127776;",
       "&#x1F320;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌠",
     "name": "shooting star",
     "tags": [
+      "weather",
       "falling",
       "night",
       "shooting",
@@ -2019,21 +1821,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 638,
     "slug": "milky_way",
-    "shortcodes": [
-      "milky_way"
+    "unicode": [
+      "U+1F30C"
     ],
-    "unicode": "U+1F30C",
     "htmlEntity": [
       "&#127756;",
       "&#x1F30C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌌",
     "name": "milky way",
     "tags": [
+      "weather",
       "milky",
       "space",
       "way",
@@ -2043,23 +1843,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 639,
     "slug": "earth_africa",
-    "shortcodes": [
-      "earth_africa",
-      "earth_europe",
-      "globe_showing_europe_africa"
+    "unicode": [
+      "U+1F30D"
     ],
-    "unicode": "U+1F30D",
     "htmlEntity": [
       "&#127757;",
       "&#x1F30D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌍",
     "name": "globe showing Europe-Africa",
     "tags": [
+      "globes & maps",
       "africa",
       "europe",
       "europe-africa",
@@ -2075,22 +1871,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 640,
     "slug": "earth_americas",
-    "shortcodes": [
-      "earth_americas",
-      "globe_showing_americas"
+    "unicode": [
+      "U+1F30E"
     ],
-    "unicode": "U+1F30E",
     "htmlEntity": [
       "&#127758;",
       "&#x1F30E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌎",
     "name": "globe showing Americas",
     "tags": [
+      "globes & maps",
       "americas",
       "earth",
       "globe",
@@ -2103,22 +1896,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 641,
     "slug": "earth_asia",
-    "shortcodes": [
-      "earth_asia",
-      "globe_showing_asia_australia"
+    "unicode": [
+      "U+1F30F"
     ],
-    "unicode": "U+1F30F",
     "htmlEntity": [
       "&#127759;",
       "&#x1F30F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌏",
     "name": "globe showing Asia-Australia",
     "tags": [
+      "globes & maps",
       "asia",
       "asia-australia",
       "australia",
@@ -2133,22 +1923,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 642,
     "slug": "ringed_planet",
-    "shortcodes": [
-      "ringed_planet",
-      "saturn"
+    "unicode": [
+      "U+1FA90"
     ],
-    "unicode": "U+1FA90",
     "htmlEntity": [
       "&#129680;",
       "&#x1FA90;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪐",
     "name": "ringed planet",
     "tags": [
+      "weather",
       "planet",
       "ringed",
       "saturn",
@@ -2159,21 +1946,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 643,
     "slug": "new_moon",
-    "shortcodes": [
-      "new_moon"
+    "unicode": [
+      "U+1F311"
     ],
-    "unicode": "U+1F311",
     "htmlEntity": [
       "&#127761;",
       "&#x1F311;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌑",
     "name": "new moon",
     "tags": [
+      "weather",
       "dark",
       "moon",
       "new",
@@ -2184,21 +1969,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 644,
     "slug": "waxing_crescent_moon",
-    "shortcodes": [
-      "waxing_crescent_moon"
+    "unicode": [
+      "U+1F312"
     ],
-    "unicode": "U+1F312",
     "htmlEntity": [
       "&#127762;",
       "&#x1F312;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌒",
     "name": "waxing crescent moon",
     "tags": [
+      "weather",
       "crescent",
       "dreams",
       "moon",
@@ -2210,21 +1993,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 645,
     "slug": "first_quarter_moon",
-    "shortcodes": [
-      "first_quarter_moon"
+    "unicode": [
+      "U+1F313"
     ],
-    "unicode": "U+1F313",
     "htmlEntity": [
       "&#127763;",
       "&#x1F313;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌓",
     "name": "first quarter moon",
     "tags": [
+      "weather",
       "first",
       "moon",
       "quarter",
@@ -2235,22 +2016,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 646,
     "slug": "moon",
-    "shortcodes": [
-      "moon",
-      "waxing_gibbous_moon"
+    "unicode": [
+      "U+1F314"
     ],
-    "unicode": "U+1F314",
     "htmlEntity": [
       "&#127764;",
       "&#x1F314;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌔",
     "name": "waxing gibbous moon",
     "tags": [
+      "weather",
       "gibbous",
       "moon",
       "space",
@@ -2261,21 +2039,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 647,
     "slug": "full_moon",
-    "shortcodes": [
-      "full_moon"
+    "unicode": [
+      "U+1F315"
     ],
-    "unicode": "U+1F315",
     "htmlEntity": [
       "&#127765;",
       "&#x1F315;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌕",
     "name": "full moon",
     "tags": [
+      "weather",
       "full",
       "moon",
       "space",
@@ -2285,21 +2061,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 648,
     "slug": "waning_gibbous_moon",
-    "shortcodes": [
-      "waning_gibbous_moon"
+    "unicode": [
+      "U+1F316"
     ],
-    "unicode": "U+1F316",
     "htmlEntity": [
       "&#127766;",
       "&#x1F316;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌖",
     "name": "waning gibbous moon",
     "tags": [
+      "weather",
       "gibbous",
       "moon",
       "space",
@@ -2310,21 +2084,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 649,
     "slug": "last_quarter_moon",
-    "shortcodes": [
-      "last_quarter_moon"
+    "unicode": [
+      "U+1F317"
     ],
-    "unicode": "U+1F317",
     "htmlEntity": [
       "&#127767;",
       "&#x1F317;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌗",
     "name": "last quarter moon",
     "tags": [
+      "weather",
       "last",
       "moon",
       "quarter",
@@ -2335,21 +2107,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 650,
     "slug": "waning_crescent_moon",
-    "shortcodes": [
-      "waning_crescent_moon"
+    "unicode": [
+      "U+1F318"
     ],
-    "unicode": "U+1F318",
     "htmlEntity": [
       "&#127768;",
       "&#x1F318;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🌘",
     "name": "waning crescent moon",
     "tags": [
+      "weather",
       "crescent",
       "moon",
       "space",
@@ -2360,22 +2130,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 651,
     "slug": "see_no_evil",
-    "shortcodes": [
-      "see_no_evil",
-      "see_no_evil_monkey"
+    "unicode": [
+      "U+1F648"
     ],
-    "unicode": "U+1F648",
     "htmlEntity": [
       "&#128584;",
       "&#x1F648;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙈",
     "name": "see-no-evil monkey",
     "tags": [
+      "monkey faces",
       "embarrassed",
       "evil",
       "face",
@@ -2392,30 +2159,25 @@
       "smh",
       "watch",
       "see no evil",
-      "animal",
-      "shy",
       "see no evil monkey"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 652,
     "slug": "hear_no_evil",
-    "shortcodes": [
-      "hear_no_evil",
-      "hear_no_evil_monkey"
+    "unicode": [
+      "U+1F649"
     ],
-    "unicode": "U+1F649",
     "htmlEntity": [
       "&#128585;",
       "&#x1F649;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙉",
     "name": "hear-no-evil monkey",
     "tags": [
+      "monkey faces",
       "animal",
       "ears",
       "evil",
@@ -2432,29 +2194,25 @@
       "shh",
       "tmi",
       "hear no evil",
-      "shy",
       "hear no evil monkey"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 653,
     "slug": "speak_no_evil",
-    "shortcodes": [
-      "speak_no_evil",
-      "speak_no_evil_monkey"
+    "unicode": [
+      "U+1F64A"
     ],
-    "unicode": "U+1F64A",
     "htmlEntity": [
       "&#128586;",
       "&#x1F64A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🙊",
     "name": "speak-no-evil monkey",
     "tags": [
+      "monkey faces",
       "animal",
       "evil",
       "face",
@@ -2470,28 +2228,25 @@
       "speak",
       "stealth",
       "speak no evil",
-      "shy",
       "speak no evil monkey"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 654,
     "slug": "monkey_face",
-    "shortcodes": [
-      "monkey_face"
+    "unicode": [
+      "U+1F435"
     ],
-    "unicode": "U+1F435",
     "htmlEntity": [
       "&#128053;",
       "&#x1F435;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐵",
     "name": "monkey face",
     "tags": [
+      "mammals",
       "animal",
       "banana",
       "face",
@@ -2502,22 +2257,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 655,
     "slug": "lion",
-    "shortcodes": [
-      "lion",
-      "lion_face"
+    "unicode": [
+      "U+1F981"
     ],
-    "unicode": "U+1F981",
     "htmlEntity": [
       "&#129409;",
       "&#x1F981;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦁",
     "name": "lion",
     "tags": [
+      "mammals",
       "leo",
       "alpha",
       "animal",
@@ -2536,22 +2288,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 656,
     "slug": "tiger",
-    "shortcodes": [
-      "tiger",
-      "tiger_face"
+    "unicode": [
+      "U+1F42F"
     ],
-    "unicode": "U+1F42F",
     "htmlEntity": [
       "&#128047;",
       "&#x1F42F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐯",
     "name": "tiger face",
     "tags": [
+      "mammals",
       "animal",
       "big",
       "cat",
@@ -2564,22 +2313,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 657,
     "slug": "cat",
-    "shortcodes": [
-      "cat",
-      "cat_face"
+    "unicode": [
+      "U+1F431"
     ],
-    "unicode": "U+1F431",
     "htmlEntity": [
       "&#128049;",
       "&#x1F431;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐱",
     "name": "cat face",
     "tags": [
+      "mammals",
       "animal",
       "cat",
       "face",
@@ -2592,22 +2338,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 658,
     "slug": "dog",
-    "shortcodes": [
-      "dog",
-      "dog_face"
+    "unicode": [
+      "U+1F436"
     ],
-    "unicode": "U+1F436",
     "htmlEntity": [
       "&#128054;",
       "&#x1F436;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐶",
     "name": "dog face",
     "tags": [
+      "mammals",
       "adorbs",
       "animal",
       "dog",
@@ -2621,22 +2364,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 659,
     "slug": "wolf",
-    "shortcodes": [
-      "wolf",
-      "wolf_face"
+    "unicode": [
+      "U+1F43A"
     ],
-    "unicode": "U+1F43A",
     "htmlEntity": [
       "&#128058;",
       "&#x1F43A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐺",
     "name": "wolf",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "wolf",
@@ -2646,22 +2386,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 660,
     "slug": "bear",
-    "shortcodes": [
-      "bear",
-      "bear_face"
+    "unicode": [
+      "U+1F43B"
     ],
-    "unicode": "U+1F43B",
     "htmlEntity": [
       "&#128059;",
       "&#x1F43B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐻",
     "name": "bear",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "grizzly",
@@ -2674,22 +2411,22 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 661,
     "slug": "polar_bear",
-    "shortcodes": [
-      "polar_bear",
-      "polar_bear_face"
+    "unicode": [
+      "U+1F43B",
+      "U+200D",
+      "U+2744",
+      "U+FE0F"
     ],
-    "unicode": "U+1F43B U+200D U+2744 U+FE0F",
     "htmlEntity": [
       "&#128059;&#8205;&#10052;&#65039;",
       "&#x1F43B;&#x200D;&#x2744;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐻‍❄️",
     "name": "polar bear",
     "tags": [
+      "mammals",
       "animal",
       "arctic",
       "bear",
@@ -2702,22 +2439,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 662,
     "slug": "koala",
-    "shortcodes": [
-      "koala",
-      "koala_face"
+    "unicode": [
+      "U+1F428"
     ],
-    "unicode": "U+1F428",
     "htmlEntity": [
       "&#128040;",
       "&#x1F428;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐨",
     "name": "koala",
     "tags": [
+      "mammals",
       "animal",
       "australia",
       "bear",
@@ -2732,22 +2466,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 663,
     "slug": "panda_face",
-    "shortcodes": [
-      "panda_face",
-      "panda"
+    "unicode": [
+      "U+1F43C"
     ],
-    "unicode": "U+1F43C",
     "htmlEntity": [
       "&#128060;",
       "&#x1F43C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐼",
     "name": "panda",
     "tags": [
+      "mammals",
       "animal",
       "bamboo",
       "face",
@@ -2758,22 +2489,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 664,
     "slug": "hamster",
-    "shortcodes": [
-      "hamster",
-      "hamster_face"
+    "unicode": [
+      "U+1F439"
     ],
-    "unicode": "U+1F439",
     "htmlEntity": [
       "&#128057;",
       "&#x1F439;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐹",
     "name": "hamster",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "pet",
@@ -2784,22 +2512,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 665,
     "slug": "mouse",
-    "shortcodes": [
-      "mouse",
-      "mouse_face"
+    "unicode": [
+      "U+1F42D"
     ],
-    "unicode": "U+1F42D",
     "htmlEntity": [
       "&#128045;",
       "&#x1F42D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐭",
     "name": "mouse face",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "mouse",
@@ -2809,22 +2534,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 666,
     "slug": "rabbit",
-    "shortcodes": [
-      "rabbit",
-      "rabbit_face"
+    "unicode": [
+      "U+1F430"
     ],
-    "unicode": "U+1F430",
     "htmlEntity": [
       "&#128048;",
       "&#x1F430;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐰",
     "name": "rabbit face",
     "tags": [
+      "mammals",
       "animal",
       "bunny",
       "face",
@@ -2836,22 +2558,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 667,
     "slug": "fox_face",
-    "shortcodes": [
-      "fox_face",
-      "fox"
+    "unicode": [
+      "U+1F98A"
     ],
-    "unicode": "U+1F98A",
     "htmlEntity": [
       "&#129418;",
       "&#x1F98A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦊",
     "name": "fox",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "fox face",
@@ -2861,21 +2580,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 668,
     "slug": "raccoon",
-    "shortcodes": [
-      "raccoon"
+    "unicode": [
+      "U+1F99D"
     ],
-    "unicode": "U+1F99D",
     "htmlEntity": [
       "&#129437;",
       "&#x1F99D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦝",
     "name": "raccoon",
     "tags": [
+      "mammals",
       "animal",
       "curious",
       "sly",
@@ -2885,22 +2602,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 669,
     "slug": "cow",
-    "shortcodes": [
-      "cow",
-      "cow_face"
+    "unicode": [
+      "U+1F42E"
     ],
-    "unicode": "U+1F42E",
     "htmlEntity": [
       "&#128046;",
       "&#x1F42E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐮",
     "name": "cow face",
     "tags": [
+      "mammals",
       "animal",
       "cow",
       "face",
@@ -2913,22 +2627,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 670,
     "slug": "pig",
-    "shortcodes": [
-      "pig",
-      "pig_face"
+    "unicode": [
+      "U+1F437"
     ],
-    "unicode": "U+1F437",
     "htmlEntity": [
       "&#128055;",
       "&#x1F437;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐷",
     "name": "pig face",
     "tags": [
+      "mammals",
       "animal",
       "bacon",
       "face",
@@ -2941,21 +2652,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 671,
     "slug": "pig_nose",
-    "shortcodes": [
-      "pig_nose"
+    "unicode": [
+      "U+1F43D"
     ],
-    "unicode": "U+1F43D",
     "htmlEntity": [
       "&#128061;",
       "&#x1F43D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐽",
     "name": "pig nose",
     "tags": [
+      "mammals",
       "animal",
       "face",
       "farm",
@@ -2969,22 +2678,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 672,
     "slug": "unicorn",
-    "shortcodes": [
-      "unicorn",
-      "unicorn_face"
+    "unicode": [
+      "U+1F984"
     ],
-    "unicode": "U+1F984",
     "htmlEntity": [
       "&#129412;",
       "&#x1F984;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦄",
     "name": "unicorn",
     "tags": [
+      "mammals",
       "face",
       "unicorn",
       "unicorn face"
@@ -2993,22 +2699,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 673,
     "slug": "horse",
-    "shortcodes": [
-      "horse",
-      "horse_face"
+    "unicode": [
+      "U+1F434"
     ],
-    "unicode": "U+1F434",
     "htmlEntity": [
       "&#128052;",
       "&#x1F434;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐴",
     "name": "horse face",
     "tags": [
+      "mammals",
       "animal",
       "dressage",
       "equine",
@@ -3022,21 +2725,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 674,
     "slug": "moose",
-    "shortcodes": [
-      "moose"
+    "unicode": [
+      "U+1FACE"
     ],
-    "unicode": "U+1FACE",
     "htmlEntity": [
       "&#129742;",
       "&#x1FACE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫎",
     "name": "moose",
     "tags": [
+      "mammals",
       "alces",
       "animal",
       "antlers",
@@ -3048,21 +2749,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 675,
     "slug": "dragon_face",
-    "shortcodes": [
-      "dragon_face"
+    "unicode": [
+      "U+1F432"
     ],
-    "unicode": "U+1F432",
     "htmlEntity": [
       "&#128050;",
       "&#x1F432;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐲",
     "name": "dragon face",
     "tags": [
+      "reptiles",
       "animal",
       "dragon",
       "face",
@@ -3075,21 +2774,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 676,
     "slug": "lizard",
-    "shortcodes": [
-      "lizard"
+    "unicode": [
+      "U+1F98E"
     ],
-    "unicode": "U+1F98E",
     "htmlEntity": [
       "&#129422;",
       "&#x1F98E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦎",
     "name": "lizard",
     "tags": [
+      "reptiles",
       "animal",
       "reptile",
       "lizard"
@@ -3098,21 +2795,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 677,
     "slug": "dragon",
-    "shortcodes": [
-      "dragon"
+    "unicode": [
+      "U+1F409"
     ],
-    "unicode": "U+1F409",
     "htmlEntity": [
       "&#128009;",
       "&#x1F409;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐉",
     "name": "dragon",
     "tags": [
+      "reptiles",
       "animal",
       "fairy",
       "fairytale",
@@ -3124,23 +2819,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 678,
     "slug": "t-rex",
-    "shortcodes": [
-      "t-rex",
-      "trex",
-      "t_rex"
+    "unicode": [
+      "U+1F996"
     ],
-    "unicode": "U+1F996",
     "htmlEntity": [
       "&#129430;",
       "&#x1F996;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦖",
     "name": "T-Rex",
     "tags": [
+      "reptiles",
       "rex",
       "t",
       "tyrannosaurus",
@@ -3153,21 +2844,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 679,
     "slug": "sauropod",
-    "shortcodes": [
-      "sauropod"
+    "unicode": [
+      "U+1F995"
     ],
-    "unicode": "U+1F995",
     "htmlEntity": [
       "&#129429;",
       "&#x1F995;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦕",
     "name": "sauropod",
     "tags": [
+      "reptiles",
       "brachiosaurus",
       "brontosaurus",
       "dinosaur",
@@ -3178,21 +2867,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 680,
     "slug": "crocodile",
-    "shortcodes": [
-      "crocodile"
+    "unicode": [
+      "U+1F40A"
     ],
-    "unicode": "U+1F40A",
     "htmlEntity": [
       "&#128010;",
       "&#x1F40A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐊",
     "name": "crocodile",
     "tags": [
+      "reptiles",
       "animal",
       "zoo",
       "crocodile"
@@ -3201,21 +2888,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 681,
     "slug": "snake",
-    "shortcodes": [
-      "snake"
+    "unicode": [
+      "U+1F40D"
     ],
-    "unicode": "U+1F40D",
     "htmlEntity": [
       "&#128013;",
       "&#x1F40D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐍",
     "name": "snake",
     "tags": [
+      "reptiles",
       "ophiuchus",
       "animal",
       "bearer",
@@ -3227,22 +2912,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 682,
     "slug": "frog",
-    "shortcodes": [
-      "frog",
-      "frog_face"
+    "unicode": [
+      "U+1F438"
     ],
-    "unicode": "U+1F438",
     "htmlEntity": [
       "&#128056;",
       "&#x1F438;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐸",
     "name": "frog",
     "tags": [
+      "amphibians",
       "animal",
       "face",
       "frog",
@@ -3252,22 +2934,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 683,
     "slug": "rabbit2",
-    "shortcodes": [
-      "rabbit2",
-      "rabbit"
+    "unicode": [
+      "U+1F407"
     ],
-    "unicode": "U+1F407",
     "htmlEntity": [
       "&#128007;",
       "&#x1F407;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐇",
     "name": "rabbit",
     "tags": [
+      "mammals",
       "animal",
       "bunny",
       "pet",
@@ -3278,22 +2957,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 684,
     "slug": "mouse2",
-    "shortcodes": [
-      "mouse2",
-      "mouse"
+    "unicode": [
+      "U+1F401"
     ],
-    "unicode": "U+1F401",
     "htmlEntity": [
       "&#128001;",
       "&#x1F401;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐁",
     "name": "mouse",
     "tags": [
+      "mammals",
       "animal",
       "animals",
       "mouse2",
@@ -3303,21 +2979,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 685,
     "slug": "rat",
-    "shortcodes": [
-      "rat"
+    "unicode": [
+      "U+1F400"
     ],
-    "unicode": "U+1F400",
     "htmlEntity": [
       "&#128000;",
       "&#x1F400;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐀",
     "name": "rat",
     "tags": [
+      "mammals",
       "animal",
       "rat"
     ],
@@ -3325,22 +2999,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 686,
     "slug": "cat2",
-    "shortcodes": [
-      "cat2",
-      "cat"
+    "unicode": [
+      "U+1F408"
     ],
-    "unicode": "U+1F408",
     "htmlEntity": [
       "&#128008;",
       "&#x1F408;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐈",
     "name": "cat",
     "tags": [
+      "mammals",
       "animal",
       "animals",
       "cats",
@@ -3353,21 +3024,21 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 687,
     "slug": "black_cat",
-    "shortcodes": [
-      "black_cat"
+    "unicode": [
+      "U+1F408",
+      "U+200D",
+      "U+2B1B"
     ],
-    "unicode": "U+1F408 U+200D U+2B1B",
     "htmlEntity": [
       "&#128008;&#8205;&#11035;",
       "&#x1F408;&#x200D;&#x2B1B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐈‍⬛",
     "name": "black cat",
     "tags": [
+      "mammals",
       "animal",
       "black",
       "cat",
@@ -3381,21 +3052,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 688,
     "slug": "poodle",
-    "shortcodes": [
-      "poodle"
+    "unicode": [
+      "U+1F429"
     ],
-    "unicode": "U+1F429",
     "htmlEntity": [
       "&#128041;",
       "&#x1F429;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐩",
     "name": "poodle",
     "tags": [
+      "mammals",
       "animal",
       "dog",
       "fluffy",
@@ -3405,22 +3074,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 689,
     "slug": "dog2",
-    "shortcodes": [
-      "dog2",
-      "dog"
+    "unicode": [
+      "U+1F415"
     ],
-    "unicode": "U+1F415",
     "htmlEntity": [
       "&#128021;",
       "&#x1F415;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐕",
     "name": "dog",
     "tags": [
+      "mammals",
       "animal",
       "animals",
       "dogs",
@@ -3432,21 +3098,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 690,
     "slug": "guide_dog",
-    "shortcodes": [
-      "guide_dog"
+    "unicode": [
+      "U+1F9AE"
     ],
-    "unicode": "U+1F9AE",
     "htmlEntity": [
       "&#129454;",
       "&#x1F9AE;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦮",
     "name": "guide dog",
     "tags": [
+      "mammals",
       "accessibility",
       "animal",
       "blind",
@@ -3458,21 +3122,21 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 691,
     "slug": "service_dog",
-    "shortcodes": [
-      "service_dog"
+    "unicode": [
+      "U+1F415",
+      "U+200D",
+      "U+1F9BA"
     ],
-    "unicode": "U+1F415 U+200D U+1F9BA",
     "htmlEntity": [
       "&#128021;&#8205;&#129466;",
       "&#x1F415;&#x200D;&#x1F9BA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐕‍🦺",
     "name": "service dog",
     "tags": [
+      "mammals",
       "accessibility",
       "animal",
       "assistance",
@@ -3484,22 +3148,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 692,
     "slug": "pig2",
-    "shortcodes": [
-      "pig2",
-      "pig"
+    "unicode": [
+      "U+1F416"
     ],
-    "unicode": "U+1F416",
     "htmlEntity": [
       "&#128022;",
       "&#x1F416;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐖",
     "name": "pig",
     "tags": [
+      "mammals",
       "animal",
       "bacon",
       "farm",
@@ -3512,22 +3173,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 693,
     "slug": "racehorse",
-    "shortcodes": [
-      "racehorse",
-      "horse"
+    "unicode": [
+      "U+1F40E"
     ],
-    "unicode": "U+1F40E",
     "htmlEntity": [
       "&#128014;",
       "&#x1F40E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐎",
     "name": "horse",
     "tags": [
+      "mammals",
       "animal",
       "equestrian",
       "farm",
@@ -3539,21 +3197,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 694,
     "slug": "donkey",
-    "shortcodes": [
-      "donkey"
+    "unicode": [
+      "U+1FACF"
     ],
-    "unicode": "U+1FACF",
     "htmlEntity": [
       "&#129743;",
       "&#x1FACF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🫏",
     "name": "donkey",
     "tags": [
+      "mammals",
       "animal",
       "ass",
       "burro",
@@ -3567,22 +3223,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 695,
     "slug": "cow2",
-    "shortcodes": [
-      "cow2",
-      "cow"
+    "unicode": [
+      "U+1F404"
     ],
-    "unicode": "U+1F404",
     "htmlEntity": [
       "&#128004;",
       "&#x1F404;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐄",
     "name": "cow",
     "tags": [
+      "mammals",
       "animal",
       "animals",
       "farm",
@@ -3595,21 +3248,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 696,
     "slug": "ox",
-    "shortcodes": [
-      "ox"
+    "unicode": [
+      "U+1F402"
     ],
-    "unicode": "U+1F402",
     "htmlEntity": [
       "&#128002;",
       "&#x1F402;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐂",
     "name": "ox",
     "tags": [
+      "mammals",
       "taurus",
       "animal",
       "animals",
@@ -3622,21 +3273,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 697,
     "slug": "water_buffalo",
-    "shortcodes": [
-      "water_buffalo"
+    "unicode": [
+      "U+1F403"
     ],
-    "unicode": "U+1F403",
     "htmlEntity": [
       "&#128003;",
       "&#x1F403;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐃",
     "name": "water buffalo",
     "tags": [
+      "mammals",
       "animal",
       "buffalo",
       "water",
@@ -3647,21 +3296,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 698,
     "slug": "bison",
-    "shortcodes": [
-      "bison"
+    "unicode": [
+      "U+1F9AC"
     ],
-    "unicode": "U+1F9AC",
     "htmlEntity": [
       "&#129452;",
       "&#x1F9AC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦬",
     "name": "bison",
     "tags": [
+      "mammals",
       "animal",
       "buffalo",
       "herd",
@@ -3672,21 +3319,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 699,
     "slug": "ram",
-    "shortcodes": [
-      "ram"
+    "unicode": [
+      "U+1F40F"
     ],
-    "unicode": "U+1F40F",
     "htmlEntity": [
       "&#128015;",
       "&#x1F40F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐏",
     "name": "ram",
     "tags": [
+      "mammals",
       "aries",
       "animal",
       "horns",
@@ -3700,22 +3345,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 700,
     "slug": "sheep",
-    "shortcodes": [
-      "sheep",
-      "ewe"
+    "unicode": [
+      "U+1F411"
     ],
-    "unicode": "U+1F411",
     "htmlEntity": [
       "&#128017;",
       "&#x1F411;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐑",
     "name": "ewe",
     "tags": [
+      "mammals",
       "animal",
       "baa",
       "farm",
@@ -3730,21 +3372,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 701,
     "slug": "goat",
-    "shortcodes": [
-      "goat"
+    "unicode": [
+      "U+1F410"
     ],
-    "unicode": "U+1F410",
     "htmlEntity": [
       "&#128016;",
       "&#x1F410;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐐",
     "name": "goat",
     "tags": [
+      "mammals",
       "capricorn",
       "animal",
       "farm",
@@ -3756,21 +3396,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 702,
     "slug": "deer",
-    "shortcodes": [
-      "deer"
+    "unicode": [
+      "U+1F98C"
     ],
-    "unicode": "U+1F98C",
     "htmlEntity": [
       "&#129420;",
       "&#x1F98C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦌",
     "name": "deer",
     "tags": [
+      "mammals",
       "animal",
       "deer"
     ],
@@ -3778,21 +3416,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 703,
     "slug": "llama",
-    "shortcodes": [
-      "llama"
+    "unicode": [
+      "U+1F999"
     ],
-    "unicode": "U+1F999",
     "htmlEntity": [
       "&#129433;",
       "&#x1F999;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦙",
     "name": "llama",
     "tags": [
+      "mammals",
       "alpaca",
       "animal",
       "guanaco",
@@ -3804,21 +3440,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 704,
     "slug": "sloth",
-    "shortcodes": [
-      "sloth"
+    "unicode": [
+      "U+1F9A5"
     ],
-    "unicode": "U+1F9A5",
     "htmlEntity": [
       "&#129445;",
       "&#x1F9A5;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦥",
     "name": "sloth",
     "tags": [
+      "mammals",
       "lazy",
       "slow",
       "sloth"
@@ -3827,21 +3461,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 705,
     "slug": "kangaroo",
-    "shortcodes": [
-      "kangaroo"
+    "unicode": [
+      "U+1F998"
     ],
-    "unicode": "U+1F998",
     "htmlEntity": [
       "&#129432;",
       "&#x1F998;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦘",
     "name": "kangaroo",
     "tags": [
+      "mammals",
       "animal",
       "joey",
       "jump",
@@ -3852,21 +3484,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 706,
     "slug": "elephant",
-    "shortcodes": [
-      "elephant"
+    "unicode": [
+      "U+1F418"
     ],
-    "unicode": "U+1F418",
     "htmlEntity": [
       "&#128024;",
       "&#x1F418;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐘",
     "name": "elephant",
     "tags": [
+      "mammals",
       "animal",
       "elephant"
     ],
@@ -3874,21 +3504,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 707,
     "slug": "mammoth",
-    "shortcodes": [
-      "mammoth"
+    "unicode": [
+      "U+1F9A3"
     ],
-    "unicode": "U+1F9A3",
     "htmlEntity": [
       "&#129443;",
       "&#x1F9A3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦣",
     "name": "mammoth",
     "tags": [
+      "mammals",
       "animal",
       "extinction",
       "large",
@@ -3900,22 +3528,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 708,
     "slug": "rhinoceros",
-    "shortcodes": [
-      "rhinoceros",
-      "rhino"
+    "unicode": [
+      "U+1F98F"
     ],
-    "unicode": "U+1F98F",
     "htmlEntity": [
       "&#129423;",
       "&#x1F98F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦏",
     "name": "rhinoceros",
     "tags": [
+      "mammals",
       "animal",
       "rhinoceros",
       "rhino"
@@ -3924,22 +3549,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 709,
     "slug": "hippopotamus",
-    "shortcodes": [
-      "hippopotamus",
-      "hippo"
+    "unicode": [
+      "U+1F99B"
     ],
-    "unicode": "U+1F99B",
     "htmlEntity": [
       "&#129435;",
       "&#x1F99B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦛",
     "name": "hippopotamus",
     "tags": [
+      "mammals",
       "animal",
       "hippo",
       "hippopotamus"
@@ -3948,21 +3570,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 710,
     "slug": "giraffe",
-    "shortcodes": [
-      "giraffe"
+    "unicode": [
+      "U+1F992"
     ],
-    "unicode": "U+1F992",
     "htmlEntity": [
       "&#129426;",
       "&#x1F992;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦒",
     "name": "giraffe",
     "tags": [
+      "mammals",
       "animal",
       "spots",
       "giraffe"
@@ -3971,21 +3591,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 711,
     "slug": "leopard",
-    "shortcodes": [
-      "leopard"
+    "unicode": [
+      "U+1F406"
     ],
-    "unicode": "U+1F406",
     "htmlEntity": [
       "&#128006;",
       "&#x1F406;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐆",
     "name": "leopard",
     "tags": [
+      "mammals",
       "animal",
       "big",
       "cat",
@@ -3997,22 +3615,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 712,
     "slug": "tiger2",
-    "shortcodes": [
-      "tiger2",
-      "tiger"
+    "unicode": [
+      "U+1F405"
     ],
-    "unicode": "U+1F405",
     "htmlEntity": [
       "&#128005;",
       "&#x1F405;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐅",
     "name": "tiger",
     "tags": [
+      "mammals",
       "animal",
       "big",
       "cat",
@@ -4025,21 +3640,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 713,
     "slug": "monkey",
-    "shortcodes": [
-      "monkey"
+    "unicode": [
+      "U+1F412"
     ],
-    "unicode": "U+1F412",
     "htmlEntity": [
       "&#128018;",
       "&#x1F412;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐒",
     "name": "monkey",
     "tags": [
+      "mammals",
       "animal",
       "banana",
       "monkey"
@@ -4048,21 +3661,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 714,
     "slug": "gorilla",
-    "shortcodes": [
-      "gorilla"
+    "unicode": [
+      "U+1F98D"
     ],
-    "unicode": "U+1F98D",
     "htmlEntity": [
       "&#129421;",
       "&#x1F98D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦍",
     "name": "gorilla",
     "tags": [
+      "mammals",
       "animal",
       "gorilla"
     ],
@@ -4070,21 +3681,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 715,
     "slug": "orangutan",
-    "shortcodes": [
-      "orangutan"
+    "unicode": [
+      "U+1F9A7"
     ],
-    "unicode": "U+1F9A7",
     "htmlEntity": [
       "&#129447;",
       "&#x1F9A7;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦧",
     "name": "orangutan",
     "tags": [
+      "mammals",
       "animal",
       "ape",
       "monkey",
@@ -4094,22 +3703,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 716,
     "slug": "dromedary_camel",
-    "shortcodes": [
-      "dromedary_camel",
-      "camel"
+    "unicode": [
+      "U+1F42A"
     ],
-    "unicode": "U+1F42A",
     "htmlEntity": [
       "&#128042;",
       "&#x1F42A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐪",
     "name": "camel",
     "tags": [
+      "mammals",
       "animal",
       "desert",
       "dromedary",
@@ -4122,22 +3728,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 717,
     "slug": "camel",
-    "shortcodes": [
-      "camel",
-      "two_hump_camel"
+    "unicode": [
+      "U+1F42B"
     ],
-    "unicode": "U+1F42B",
     "htmlEntity": [
       "&#128043;",
       "&#x1F42B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐫",
     "name": "two-hump camel",
     "tags": [
+      "mammals",
       "animal",
       "bactrian",
       "camel",
@@ -4151,21 +3754,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 718,
     "slug": "chipmunk",
-    "shortcodes": [
-      "chipmunk"
+    "unicode": [
+      "U+1F43F",
+      "U+FE0F"
     ],
-    "unicode": "U+1F43F U+FE0F",
     "htmlEntity": [
       "&#128063;&#65039;",
       "&#x1F43F;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐿️",
     "name": "chipmunk",
     "tags": [
+      "mammals",
       "animal",
       "squirrel",
       "chipmunk"
@@ -4174,21 +3776,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 719,
     "slug": "beaver",
-    "shortcodes": [
-      "beaver"
+    "unicode": [
+      "U+1F9AB"
     ],
-    "unicode": "U+1F9AB",
     "htmlEntity": [
       "&#129451;",
       "&#x1F9AB;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦫",
     "name": "beaver",
     "tags": [
+      "mammals",
       "animal",
       "dam",
       "teeth",
@@ -4198,21 +3798,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 720,
     "slug": "skunk",
-    "shortcodes": [
-      "skunk"
+    "unicode": [
+      "U+1F9A8"
     ],
-    "unicode": "U+1F9A8",
     "htmlEntity": [
       "&#129448;",
       "&#x1F9A8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦨",
     "name": "skunk",
     "tags": [
+      "mammals",
       "animal",
       "stink",
       "skunk"
@@ -4221,21 +3819,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 721,
     "slug": "badger",
-    "shortcodes": [
-      "badger"
+    "unicode": [
+      "U+1F9A1"
     ],
-    "unicode": "U+1F9A1",
     "htmlEntity": [
       "&#129441;",
       "&#x1F9A1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦡",
     "name": "badger",
     "tags": [
+      "mammals",
       "animal",
       "honey",
       "pester",
@@ -4245,21 +3841,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 722,
     "slug": "hedgehog",
-    "shortcodes": [
-      "hedgehog"
+    "unicode": [
+      "U+1F994"
     ],
-    "unicode": "U+1F994",
     "htmlEntity": [
       "&#129428;",
       "&#x1F994;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦔",
     "name": "hedgehog",
     "tags": [
+      "mammals",
       "animal",
       "spiny",
       "hedgehog"
@@ -4268,21 +3862,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 723,
     "slug": "otter",
-    "shortcodes": [
-      "otter"
+    "unicode": [
+      "U+1F9A6"
     ],
-    "unicode": "U+1F9A6",
     "htmlEntity": [
       "&#129446;",
       "&#x1F9A6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦦",
     "name": "otter",
     "tags": [
+      "mammals",
       "animal",
       "fishing",
       "playful",
@@ -4292,21 +3884,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 724,
     "slug": "bat",
-    "shortcodes": [
-      "bat"
+    "unicode": [
+      "U+1F987"
     ],
-    "unicode": "U+1F987",
     "htmlEntity": [
       "&#129415;",
       "&#x1F987;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦇",
     "name": "bat",
     "tags": [
+      "mammals",
       "animal",
       "vampire",
       "bat"
@@ -4315,21 +3905,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 725,
     "slug": "wing",
-    "shortcodes": [
-      "wing"
+    "unicode": [
+      "U+1FABD"
     ],
-    "unicode": "U+1FABD",
     "htmlEntity": [
       "&#129725;",
       "&#x1FABD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪽",
     "name": "wing",
     "tags": [
+      "birds",
       "angelic",
       "ascend",
       "aviation",
@@ -4345,21 +3933,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 726,
     "slug": "feather",
-    "shortcodes": [
-      "feather"
+    "unicode": [
+      "U+1FAB6"
     ],
-    "unicode": "U+1FAB6",
     "htmlEntity": [
       "&#129718;",
       "&#x1FAB6;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪶",
     "name": "feather",
     "tags": [
+      "birds",
       "bird",
       "flight",
       "light",
@@ -4370,22 +3956,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 727,
     "slug": "bird",
-    "shortcodes": [
-      "bird",
-      "bird_face"
+    "unicode": [
+      "U+1F426"
     ],
-    "unicode": "U+1F426",
     "htmlEntity": [
       "&#128038;",
       "&#x1F426;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐦",
     "name": "bird",
     "tags": [
+      "birds",
       "animal",
       "ornithology",
       "bird",
@@ -4395,21 +3978,21 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 728,
     "slug": "black_bird",
-    "shortcodes": [
-      "black_bird"
+    "unicode": [
+      "U+1F426",
+      "U+200D",
+      "U+2B1B"
     ],
-    "unicode": "U+1F426 U+200D U+2B1B",
     "htmlEntity": [
       "&#128038;&#8205;&#11035;",
       "&#x1F426;&#x200D;&#x2B1B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐦‍⬛",
     "name": "black bird",
     "tags": [
+      "birds",
       "animal",
       "beak",
       "bird",
@@ -4426,21 +4009,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 729,
     "slug": "rooster",
-    "shortcodes": [
-      "rooster"
+    "unicode": [
+      "U+1F413"
     ],
-    "unicode": "U+1F413",
     "htmlEntity": [
       "&#128019;",
       "&#x1F413;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐓",
     "name": "rooster",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4450,22 +4031,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 730,
     "slug": "chicken",
-    "shortcodes": [
-      "chicken",
-      "chicken_face"
+    "unicode": [
+      "U+1F414"
     ],
-    "unicode": "U+1F414",
     "htmlEntity": [
       "&#128020;",
       "&#x1F414;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐔",
     "name": "chicken",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4476,21 +4054,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 731,
     "slug": "hatching_chick",
-    "shortcodes": [
-      "hatching_chick"
+    "unicode": [
+      "U+1F423"
     ],
-    "unicode": "U+1F423",
     "htmlEntity": [
       "&#128035;",
       "&#x1F423;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐣",
     "name": "hatching chick",
     "tags": [
+      "birds",
       "animal",
       "baby",
       "bird",
@@ -4503,21 +4079,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 732,
     "slug": "baby_chick",
-    "shortcodes": [
-      "baby_chick"
+    "unicode": [
+      "U+1F424"
     ],
-    "unicode": "U+1F424",
     "htmlEntity": [
       "&#128036;",
       "&#x1F424;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐤",
     "name": "baby chick",
     "tags": [
+      "birds",
       "animal",
       "baby",
       "bird",
@@ -4529,22 +4103,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 733,
     "slug": "hatched_chick",
-    "shortcodes": [
-      "hatched_chick",
-      "front_facing_baby_chick"
+    "unicode": [
+      "U+1F425"
     ],
-    "unicode": "U+1F425",
     "htmlEntity": [
       "&#128037;",
       "&#x1F425;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐥",
     "name": "front-facing baby chick",
     "tags": [
+      "birds",
       "animal",
       "baby",
       "bird",
@@ -4559,21 +4130,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 734,
     "slug": "eagle",
-    "shortcodes": [
-      "eagle"
+    "unicode": [
+      "U+1F985"
     ],
-    "unicode": "U+1F985",
     "htmlEntity": [
       "&#129413;",
       "&#x1F985;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦅",
     "name": "eagle",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4583,21 +4152,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 735,
     "slug": "owl",
-    "shortcodes": [
-      "owl"
+    "unicode": [
+      "U+1F989"
     ],
-    "unicode": "U+1F989",
     "htmlEntity": [
       "&#129417;",
       "&#x1F989;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦉",
     "name": "owl",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4608,21 +4175,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 736,
     "slug": "parrot",
-    "shortcodes": [
-      "parrot"
+    "unicode": [
+      "U+1F99C"
     ],
-    "unicode": "U+1F99C",
     "htmlEntity": [
       "&#129436;",
       "&#x1F99C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦜",
     "name": "parrot",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4634,21 +4199,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 737,
     "slug": "dove",
-    "shortcodes": [
-      "dove"
+    "unicode": [
+      "U+1F54A",
+      "U+FE0F"
     ],
-    "unicode": "U+1F54A U+FE0F",
     "htmlEntity": [
       "&#128330;&#65039;",
       "&#x1F54A;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕊️",
     "name": "dove",
     "tags": [
+      "birds",
       "bird",
       "fly",
       "ornithology",
@@ -4659,21 +4223,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 738,
     "slug": "dodo",
-    "shortcodes": [
-      "dodo"
+    "unicode": [
+      "U+1F9A4"
     ],
-    "unicode": "U+1F9A4",
     "htmlEntity": [
       "&#129444;",
       "&#x1F9A4;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦤",
     "name": "dodo",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "extinction",
@@ -4685,21 +4247,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 739,
     "slug": "swan",
-    "shortcodes": [
-      "swan"
+    "unicode": [
+      "U+1F9A2"
     ],
-    "unicode": "U+1F9A2",
     "htmlEntity": [
       "&#129442;",
       "&#x1F9A2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦢",
     "name": "swan",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "cygnet",
@@ -4712,21 +4272,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 740,
     "slug": "duck",
-    "shortcodes": [
-      "duck"
+    "unicode": [
+      "U+1F986"
     ],
-    "unicode": "U+1F986",
     "htmlEntity": [
       "&#129414;",
       "&#x1F986;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦆",
     "name": "duck",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "ornithology",
@@ -4736,21 +4294,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 741,
     "slug": "goose",
-    "shortcodes": [
-      "goose"
+    "unicode": [
+      "U+1FABF"
     ],
-    "unicode": "U+1FABF",
     "htmlEntity": [
       "&#129727;",
       "&#x1FABF;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪿",
     "name": "goose",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "duck",
@@ -4768,21 +4324,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 742,
     "slug": "flamingo",
-    "shortcodes": [
-      "flamingo"
+    "unicode": [
+      "U+1F9A9"
     ],
-    "unicode": "U+1F9A9",
     "htmlEntity": [
       "&#129449;",
       "&#x1F9A9;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦩",
     "name": "flamingo",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "flamboyant",
@@ -4794,21 +4348,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 743,
     "slug": "peacock",
-    "shortcodes": [
-      "peacock"
+    "unicode": [
+      "U+1F99A"
     ],
-    "unicode": "U+1F99A",
     "htmlEntity": [
       "&#129434;",
       "&#x1F99A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦚",
     "name": "peacock",
     "tags": [
+      "birds",
       "animal",
       "bird",
       "colorful",
@@ -4823,21 +4375,21 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 744,
     "slug": "phoenix",
-    "shortcodes": [
-      "phoenix"
+    "unicode": [
+      "U+1F426",
+      "U+200D",
+      "U+1F525"
     ],
-    "unicode": "U+1F426 U+200D U+1F525",
     "htmlEntity": [
       "&#128038;&#8205;&#128293;",
       "&#x1F426;&#x200D;&#x1F525;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐦‍🔥",
     "name": "phoenix",
     "tags": [
+      "birds",
       "ascend",
       "ascension",
       "emerge",
@@ -4859,21 +4411,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 745,
     "slug": "turkey",
-    "shortcodes": [
-      "turkey"
+    "unicode": [
+      "U+1F983"
     ],
-    "unicode": "U+1F983",
     "htmlEntity": [
       "&#129411;",
       "&#x1F983;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦃",
     "name": "turkey",
     "tags": [
+      "birds",
       "bird",
       "gobble",
       "thanksgiving",
@@ -4883,22 +4433,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 746,
     "slug": "penguin",
-    "shortcodes": [
-      "penguin",
-      "penguin_face"
+    "unicode": [
+      "U+1F427"
     ],
-    "unicode": "U+1F427",
     "htmlEntity": [
       "&#128039;",
       "&#x1F427;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐧",
     "name": "penguin",
     "tags": [
+      "birds",
       "animal",
       "antarctica",
       "bird",
@@ -4910,21 +4457,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 747,
     "slug": "seal",
-    "shortcodes": [
-      "seal"
+    "unicode": [
+      "U+1F9AD"
     ],
-    "unicode": "U+1F9AD",
     "htmlEntity": [
       "&#129453;",
       "&#x1F9AD;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦭",
     "name": "seal",
     "tags": [
+      "marine life",
       "animal",
       "lion",
       "ocean",
@@ -4935,21 +4480,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 748,
     "slug": "shark",
-    "shortcodes": [
-      "shark"
+    "unicode": [
+      "U+1F988"
     ],
-    "unicode": "U+1F988",
     "htmlEntity": [
       "&#129416;",
       "&#x1F988;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦈",
     "name": "shark",
     "tags": [
+      "marine life",
       "animal",
       "fish",
       "shark"
@@ -4958,22 +4501,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 749,
     "slug": "dolphin",
-    "shortcodes": [
-      "dolphin",
-      "flipper"
+    "unicode": [
+      "U+1F42C"
     ],
-    "unicode": "U+1F42C",
     "htmlEntity": [
       "&#128044;",
       "&#x1F42C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐬",
     "name": "dolphin",
     "tags": [
+      "marine life",
       "animal",
       "beach",
       "flipper",
@@ -4984,22 +4524,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 750,
     "slug": "whale2",
-    "shortcodes": [
-      "whale2",
-      "whale"
+    "unicode": [
+      "U+1F40B"
     ],
-    "unicode": "U+1F40B",
     "htmlEntity": [
       "&#128011;",
       "&#x1F40B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐋",
     "name": "whale",
     "tags": [
+      "marine life",
       "animal",
       "beach",
       "ocean",
@@ -5010,22 +4547,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 751,
     "slug": "whale",
-    "shortcodes": [
-      "whale",
-      "spouting_whale"
+    "unicode": [
+      "U+1F433"
     ],
-    "unicode": "U+1F433",
     "htmlEntity": [
       "&#128051;",
       "&#x1F433;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐳",
     "name": "spouting whale",
     "tags": [
+      "marine life",
       "animal",
       "beach",
       "face",
@@ -5038,21 +4572,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 752,
     "slug": "fish",
-    "shortcodes": [
-      "fish"
+    "unicode": [
+      "U+1F41F"
     ],
-    "unicode": "U+1F41F",
     "htmlEntity": [
       "&#128031;",
       "&#x1F41F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐟",
     "name": "fish",
     "tags": [
+      "marine life",
       "pisces",
       "animal",
       "dinner",
@@ -5065,21 +4597,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 753,
     "slug": "tropical_fish",
-    "shortcodes": [
-      "tropical_fish"
+    "unicode": [
+      "U+1F420"
     ],
-    "unicode": "U+1F420",
     "htmlEntity": [
       "&#128032;",
       "&#x1F420;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐠",
     "name": "tropical fish",
     "tags": [
+      "marine life",
       "animal",
       "fish",
       "fishes",
@@ -5090,21 +4620,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 754,
     "slug": "blowfish",
-    "shortcodes": [
-      "blowfish"
+    "unicode": [
+      "U+1F421"
     ],
-    "unicode": "U+1F421",
     "htmlEntity": [
       "&#128033;",
       "&#x1F421;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐡",
     "name": "blowfish",
     "tags": [
+      "marine life",
       "animal",
       "fish",
       "blowfish"
@@ -5113,21 +4641,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 755,
     "slug": "shrimp",
-    "shortcodes": [
-      "shrimp"
+    "unicode": [
+      "U+1F990"
     ],
-    "unicode": "U+1F990",
     "htmlEntity": [
       "&#129424;",
       "&#x1F990;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦐",
     "name": "shrimp",
     "tags": [
+      "marine life",
       "food",
       "shellfish",
       "small",
@@ -5137,21 +4663,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 756,
     "slug": "lobster",
-    "shortcodes": [
-      "lobster"
+    "unicode": [
+      "U+1F99E"
     ],
-    "unicode": "U+1F99E",
     "htmlEntity": [
       "&#129438;",
       "&#x1F99E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦞",
     "name": "lobster",
     "tags": [
+      "marine life",
       "animal",
       "bisque",
       "claws",
@@ -5162,21 +4686,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 757,
     "slug": "crab",
-    "shortcodes": [
-      "crab"
+    "unicode": [
+      "U+1F980"
     ],
-    "unicode": "U+1F980",
     "htmlEntity": [
       "&#129408;",
       "&#x1F980;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦀",
     "name": "crab",
     "tags": [
+      "marine life",
       "cancer",
       "zodiac",
       "crab"
@@ -5185,21 +4707,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 758,
     "slug": "squid",
-    "shortcodes": [
-      "squid"
+    "unicode": [
+      "U+1F991"
     ],
-    "unicode": "U+1F991",
     "htmlEntity": [
       "&#129425;",
       "&#x1F991;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦑",
     "name": "squid",
     "tags": [
+      "marine life",
       "animal",
       "food",
       "mollusk",
@@ -5209,21 +4729,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 759,
     "slug": "octopus",
-    "shortcodes": [
-      "octopus"
+    "unicode": [
+      "U+1F419"
     ],
-    "unicode": "U+1F419",
     "htmlEntity": [
       "&#128025;",
       "&#x1F419;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐙",
     "name": "octopus",
     "tags": [
+      "marine life",
       "animal",
       "creature",
       "ocean",
@@ -5233,21 +4751,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 760,
     "slug": "jellyfish",
-    "shortcodes": [
-      "jellyfish"
+    "unicode": [
+      "U+1FABC"
     ],
-    "unicode": "U+1FABC",
     "htmlEntity": [
       "&#129724;",
       "&#x1FABC;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪼",
     "name": "jellyfish",
     "tags": [
+      "marine life",
       "animal",
       "aquarium",
       "burn",
@@ -5268,21 +4784,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 761,
     "slug": "oyster",
-    "shortcodes": [
-      "oyster"
+    "unicode": [
+      "U+1F9AA"
     ],
-    "unicode": "U+1F9AA",
     "htmlEntity": [
       "&#129450;",
       "&#x1F9AA;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦪",
     "name": "oyster",
     "tags": [
+      "marine life",
       "diving",
       "pearl",
       "oyster"
@@ -5291,21 +4805,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 762,
     "slug": "coral",
-    "shortcodes": [
-      "coral"
+    "unicode": [
+      "U+1FAB8"
     ],
-    "unicode": "U+1FAB8",
     "htmlEntity": [
       "&#129720;",
       "&#x1FAB8;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪸",
     "name": "coral",
     "tags": [
+      "marine life",
       "change",
       "climate",
       "ocean",
@@ -5317,21 +4829,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 763,
     "slug": "scorpion",
-    "shortcodes": [
-      "scorpion"
+    "unicode": [
+      "U+1F982"
     ],
-    "unicode": "U+1F982",
     "htmlEntity": [
       "&#129410;",
       "&#x1F982;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦂",
     "name": "scorpion",
     "tags": [
+      "bugs",
       "scorpio",
       "scorpius",
       "zodiac",
@@ -5341,21 +4851,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 764,
     "slug": "spider",
-    "shortcodes": [
-      "spider"
+    "unicode": [
+      "U+1F577",
+      "U+FE0F"
     ],
-    "unicode": "U+1F577 U+FE0F",
     "htmlEntity": [
       "&#128375;&#65039;",
       "&#x1F577;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕷️",
     "name": "spider",
     "tags": [
+      "bugs",
       "animal",
       "insect",
       "spider"
@@ -5364,21 +4873,20 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 765,
     "slug": "spider_web",
-    "shortcodes": [
-      "spider_web"
+    "unicode": [
+      "U+1F578",
+      "U+FE0F"
     ],
-    "unicode": "U+1F578 U+FE0F",
     "htmlEntity": [
       "&#128376;&#65039;",
       "&#x1F578;&#xFE0F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🕸️",
     "name": "spider web",
     "tags": [
+      "bugs",
       "spider",
       "web",
       "spider web"
@@ -5387,22 +4895,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 766,
     "slug": "shell",
-    "shortcodes": [
-      "shell",
-      "spiral_shell"
+    "unicode": [
+      "U+1F41A"
     ],
-    "unicode": "U+1F41A",
     "htmlEntity": [
       "&#128026;",
       "&#x1F41A;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐚",
     "name": "spiral shell",
     "tags": [
+      "marine life",
       "animal",
       "beach",
       "conch",
@@ -5415,21 +4920,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 767,
     "slug": "snail",
-    "shortcodes": [
-      "snail"
+    "unicode": [
+      "U+1F40C"
     ],
-    "unicode": "U+1F40C",
     "htmlEntity": [
       "&#128012;",
       "&#x1F40C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐌",
     "name": "snail",
     "tags": [
+      "bugs",
       "animal",
       "escargot",
       "garden",
@@ -5441,21 +4944,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 768,
     "slug": "ant",
-    "shortcodes": [
-      "ant"
+    "unicode": [
+      "U+1F41C"
     ],
-    "unicode": "U+1F41C",
     "htmlEntity": [
       "&#128028;",
       "&#x1F41C;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐜",
     "name": "ant",
     "tags": [
+      "bugs",
       "animal",
       "garden",
       "insect",
@@ -5465,21 +4966,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 769,
     "slug": "cricket",
-    "shortcodes": [
-      "cricket"
+    "unicode": [
+      "U+1F997"
     ],
-    "unicode": "U+1F997",
     "htmlEntity": [
       "&#129431;",
       "&#x1F997;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦗",
     "name": "cricket",
     "tags": [
+      "bugs",
       "orthoptera",
       "animal",
       "bug",
@@ -5491,21 +4990,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 770,
     "slug": "beetle",
-    "shortcodes": [
-      "beetle"
+    "unicode": [
+      "U+1FAB2"
     ],
-    "unicode": "U+1FAB2",
     "htmlEntity": [
       "&#129714;",
       "&#x1FAB2;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪲",
     "name": "beetle",
     "tags": [
+      "bugs",
       "animal",
       "bug",
       "insect",
@@ -5515,21 +5012,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 771,
     "slug": "mosquito",
-    "shortcodes": [
-      "mosquito"
+    "unicode": [
+      "U+1F99F"
     ],
-    "unicode": "U+1F99F",
     "htmlEntity": [
       "&#129439;",
       "&#x1F99F;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦟",
     "name": "mosquito",
     "tags": [
+      "bugs",
       "bite",
       "disease",
       "fever",
@@ -5543,21 +5038,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 772,
     "slug": "cockroach",
-    "shortcodes": [
-      "cockroach"
+    "unicode": [
+      "U+1FAB3"
     ],
-    "unicode": "U+1FAB3",
     "htmlEntity": [
       "&#129715;",
       "&#x1FAB3;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪳",
     "name": "cockroach",
     "tags": [
+      "bugs",
       "animal",
       "insect",
       "pest",
@@ -5568,21 +5061,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 773,
     "slug": "fly",
-    "shortcodes": [
-      "fly"
+    "unicode": [
+      "U+1FAB0"
     ],
-    "unicode": "U+1FAB0",
     "htmlEntity": [
       "&#129712;",
       "&#x1FAB0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪰",
     "name": "fly",
     "tags": [
+      "bugs",
       "animal",
       "disease",
       "insect",
@@ -5595,22 +5086,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 774,
     "slug": "bee",
-    "shortcodes": [
-      "bee",
-      "honeybee"
+    "unicode": [
+      "U+1F41D"
     ],
-    "unicode": "U+1F41D",
     "htmlEntity": [
       "&#128029;",
       "&#x1F41D;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐝",
     "name": "honeybee",
     "tags": [
+      "bugs",
       "animal",
       "bee",
       "bumblebee",
@@ -5624,21 +5112,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 775,
     "slug": "lady_beetle",
-    "shortcodes": [
-      "lady_beetle"
+    "unicode": [
+      "U+1F41E"
     ],
-    "unicode": "U+1F41E",
     "htmlEntity": [
       "&#128030;",
       "&#x1F41E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐞",
     "name": "lady beetle",
     "tags": [
+      "bugs",
       "animal",
       "beetle",
       "garden",
@@ -5653,21 +5139,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 776,
     "slug": "butterfly",
-    "shortcodes": [
-      "butterfly"
+    "unicode": [
+      "U+1F98B"
     ],
-    "unicode": "U+1F98B",
     "htmlEntity": [
       "&#129419;",
       "&#x1F98B;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦋",
     "name": "butterfly",
     "tags": [
+      "bugs",
       "insect",
       "pretty",
       "butterfly"
@@ -5676,21 +5160,19 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 777,
     "slug": "worm",
-    "shortcodes": [
-      "worm"
+    "unicode": [
+      "U+1FAB1"
     ],
-    "unicode": "U+1FAB1",
     "htmlEntity": [
       "&#129713;",
       "&#x1FAB1;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🪱",
     "name": "worm",
     "tags": [
+      "bugs",
       "animal",
       "annelid",
       "earthworm",
@@ -5701,54 +5183,126 @@
     "group": "Animals and Nature"
   },
   {
-    "id": 778,
     "slug": "microbe",
-    "shortcodes": [
-      "microbe"
+    "unicode": [
+      "U+1F9A0"
     ],
-    "unicode": "U+1F9A0",
     "htmlEntity": [
       "&#129440;",
       "&#x1F9A0;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🦠",
     "name": "microbe",
     "tags": [
+      "bugs",
       "amoeba",
       "bacteria",
       "science",
       "virus",
-      "microbe",
-      "germ"
+      "microbe"
     ],
     "variant": [],
     "group": "Animals and Nature"
   },
   {
-    "id": 779,
     "slug": "feet",
-    "shortcodes": [
-      "feet",
-      "paw_prints"
+    "unicode": [
+      "U+1F43E"
     ],
-    "unicode": "U+1F43E",
     "htmlEntity": [
       "&#128062;",
       "&#x1F43E;"
     ],
-    "ascii": "",
     "emoticon": "",
     "emoji": "🐾",
     "name": "paw prints",
     "tags": [
+      "mammals",
       "feet",
       "paw",
       "paws",
       "print",
       "prints",
       "paw prints"
+    ],
+    "variant": [],
+    "group": "Animals and Nature"
+  },
+  {
+    "slug": "orca",
+    "unicode": [
+      "U+1FACD"
+    ],
+    "htmlEntity": [
+      "&#129741;",
+      "&#x1FACD;"
+    ],
+    "emoticon": "",
+    "emoji": "🫍",
+    "name": "orca",
+    "tags": [
+      "marine life",
+      "marine",
+      "ocean",
+      "whale",
+      "orca"
+    ],
+    "variant": [],
+    "group": "Animals and Nature"
+  },
+  {
+    "slug": "monarch_butterfly",
+    "unicode": [
+      "U+1FACC"
+    ],
+    "htmlEntity": [
+      "&#129740;",
+      "&#x1FACC;"
+    ],
+    "emoticon": "",
+    "emoji": "🫌",
+    "name": "monarch butterfly",
+    "tags": [
+      "bugs",
+      "caterpillar",
+      "change",
+      "fragile",
+      "hope",
+      "insect",
+      "metamorphosis",
+      "migration",
+      "transformation",
+      "monarch butterfly"
+    ],
+    "variant": [],
+    "group": "Animals and Nature"
+  },
+  {
+    "slug": "leafless_tree",
+    "unicode": [
+      "U+1FABE"
+    ],
+    "htmlEntity": [
+      "&#129726;",
+      "&#x1FABE;"
+    ],
+    "emoticon": "",
+    "emoji": "🪾",
+    "name": "leafless tree",
+    "tags": [
+      "other plants",
+      "bare",
+      "barren",
+      "branches",
+      "dead",
+      "drought",
+      "leafless",
+      "tree",
+      "trunk",
+      "winter",
+      "wood",
+      "leafless tree"
     ],
     "variant": [],
     "group": "Animals and Nature"
