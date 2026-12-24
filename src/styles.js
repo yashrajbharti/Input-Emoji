@@ -598,16 +598,37 @@ export const SHADOW_STYLES = `
   box-shadow: inset 0 0 0 1px var(--ie-accent);
 }
 
-.ie-emoji-btn.has-variants::after {
-  content: "";
+.ie-variant-corner {
   position: absolute;
-  right: 3px;
-  bottom: 3px;
+  right: 0;
+  bottom: 0;
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 2px;
+  border-radius: 4px 0 7px 0;
+  cursor: pointer;
+}
+
+.ie-variant-corner::after {
+  content: "";
   width: 0;
   height: 0;
   border-style: solid;
-  border-width: 0 0 5px 5px;
-  border-color: transparent transparent color-mix(in srgb, var(--ie-muted) 65%, transparent) transparent;
+  border-width: 0 0 6px 6px;
+  border-color: transparent transparent color-mix(in srgb, var(--ie-muted) 68%, transparent) transparent;
+  transition: border-color 0.12s ease, transform 0.12s ease;
+}
+
+.ie-variant-corner:hover::after {
+  border-color: transparent transparent var(--ie-accent) transparent;
+  transform: scale(1.22);
+}
+
+.ie-variant-corner:hover {
+  background: color-mix(in srgb, var(--ie-accent) 14%, transparent);
 }
 
 .ie-empty {
@@ -617,23 +638,49 @@ export const SHADOW_STYLES = `
   font-size: 13.5px;
 }
 
-/* ---------- Variant Popover ---------- */
+/* ---------- Variant Popover (Viewport-Fixed — Zero Clipping) ---------- */
 .ie-variant-popover {
-  position: absolute;
-  z-index: 20;
+  position: fixed;
+  z-index: calc(var(--ie-z-index) + 6);
   display: none;
-  flex-wrap: wrap;
-  gap: 4px;
-  max-width: 276px;
+  flex-direction: column;
+  gap: 6px;
+  max-width: min(292px, calc(100vw - 16px));
   padding: 8px;
   background: var(--ie-bg);
+  color: var(--ie-text);
   border: 1px solid var(--ie-border);
   border-radius: 12px;
   box-shadow: var(--ie-shadow);
+  animation: ie-pop-in 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .ie-variant-popover.open {
   display: flex;
+}
+
+.ie-variant-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 4px 4px;
+  border-bottom: 1px solid var(--ie-border);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ie-text);
+}
+
+.ie-variant-sub {
+  font-weight: 500;
+  color: var(--ie-muted);
+  white-space: nowrap;
+}
+
+.ie-variant-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
 }
 
 .ie-variant-btn {
@@ -649,6 +696,11 @@ export const SHADOW_STYLES = `
   justify-content: center;
   font-variant-emoji: emoji;
   transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.12s ease;
+}
+
+.ie-variant-btn.active {
+  background: color-mix(in srgb, var(--ie-accent) 12%, var(--ie-surface));
+  border-color: color-mix(in srgb, var(--ie-accent) 40%, transparent);
 }
 
 .ie-variant-btn:hover {

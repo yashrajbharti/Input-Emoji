@@ -750,7 +750,6 @@ export class InputEmojiElement extends BaseHTMLElement {
         <div class="ie-tabs" part="tabs" role="tablist" aria-label="Emoji categories"></div>
         <div class="ie-body" part="grid">
           <div class="ie-grid-mount"></div>
-          <div class="ie-variant-popover" role="menu" aria-label="Emoji variants"></div>
         </div>
         <div class="ie-footer" part="footer">
           <div class="ie-preview">
@@ -763,6 +762,7 @@ export class InputEmojiElement extends BaseHTMLElement {
           <div class="ie-skin-bar" part="skin-tones" role="group" aria-label="Skin tone"></div>
         </div>
       </div>
+      <div class="ie-variant-popover" role="menu" aria-label="Emoji variants"></div>
       <div class="ie-touch-ghost" aria-hidden="true"></div>
     `;
 
@@ -1145,6 +1145,10 @@ export class InputEmojiElement extends BaseHTMLElement {
 
   _handleDocumentKeydown(e) {
     if (e.key === "Escape" && this._isOpen) {
+      if (this._els.variantPopover.classList.contains("open")) {
+        this._closeVariantPopover();
+        return;
+      }
       this.close();
       return;
     }
@@ -1489,23 +1493,44 @@ export class InputEmojiElement extends BaseHTMLElement {
       btn.type = "button";
       btn.className = hasVariants ? "ie-emoji-btn has-variants" : "ie-emoji-btn";
       btn.textContent = glyph;
-      btn.title = entry.name || glyph;
+      btn.title = hasVariants
+        ? `${entry.name || glyph} — click to insert · click corner, hold, or right-click for variants`
+        : entry.name || glyph;
       btn.setAttribute("aria-label", entry.name || glyph);
       btn.setAttribute("part", "emoji");
       btn.draggable = true;
+
+      // Dedicated clickable bottom-right arrow hit zone for per-emoji variants
+      if (hasVariants) {
+        const corner = document.createElement("span");
+        corner.className = "ie-variant-corner";
+        corner.setAttribute("role", "button");
+        corner.setAttribute("aria-label", `Pick skin tone or variant for ${entry.name || glyph}`);
+        corner.title = "Pick skin tone / variant (this emoji only)";
+        corner.addEventListener("pointerdown", (e) => {
+          e.stopPropagation();
+        });
+        corner.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          this._openVariantPopover(btn, entry);
+        });
+        btn.appendChild(corner);
+      }
 
       btn.addEventListener("mouseenter", () => this._updatePreview(entry, glyph));
       btn.addEventListener("focus", () => this._updatePreview(entry, glyph));
 
       // Desktop HTML5 drag & drop
       btn.addEventListener("dragstart", (e) => {
+        this._clearPressTimer();
         const payload = this._buildEventPayload(entry, glyph);
         e.dataTransfer?.setData("text/plain", glyph);
         e.dataTransfer?.setData("application/x-input-emoji+json", JSON.stringify(payload));
         if (e.dataTransfer) e.dataTransfer.effectAllowed = "copy";
       });
 
-      // Right-click opens variant popover
+      // Right-click opens per-emoji variant popover
       if (hasVariants) {
         btn.addEventListener("contextmenu", (e) => {
           e.preventDefault();
@@ -1513,29 +1538,38 @@ export class InputEmojiElement extends BaseHTMLElement {
         });
       }
 
-      // Unified touch drag & drop + long-press variant popover
+      // Mouse & touch long-press (variant popover) + touch drag & drop
       btn.addEventListener("pointerdown", (e) => {
-        if (e.pointerType !== "touch") return;
+        if (e.button && e.button !== 0) return;
         this._clearPressTimer();
         const startX = e.clientX;
         const startY = e.clientY;
+        const isTouch = e.pointerType === "touch";
         let draggingTouch = false;
         let openedVariants = false;
+
+        if (!isTouch && !hasVariants) return;
 
         this._pressTimer = setTimeout(() => {
           if (draggingTouch) return;
           if (hasVariants) {
             openedVariants = true;
             this._openVariantPopover(btn, entry);
-          } else {
+          } else if (isTouch) {
             draggingTouch = true;
             this._startTouchDrag(glyph, entry, startX, startY);
           }
-        }, 380);
+        }, isTouch ? 340 : 280);
 
         const onMove = (moveEvent) => {
           const dx = moveEvent.clientX - startX;
           const dy = moveEvent.clientY - startY;
+          if (!isTouch) {
+            if (Math.hypot(dx, dy) > 6) {
+              this._clearPressTimer();
+            }
+            return;
+          }
           if (!draggingTouch && !openedVariants && Math.hypot(dx, dy) > 16) {
             // Horizontal drag initiates touch drag-and-drop; vertical swipe stays scroll
             if (Math.abs(dx) > Math.abs(dy) * 1.25) {
@@ -1575,6 +1609,11 @@ export class InputEmojiElement extends BaseHTMLElement {
           delete btn.dataset.suppressClick;
           return;
         }
+        if (hasVariants && e.shiftKey) {
+          e.preventDefault();
+          this._openVariantPopover(btn, entry);
+          return;
+        }
         this._selectEmoji(entry, glyph, e);
       });
 
@@ -1590,29 +1629,51 @@ export class InputEmojiElement extends BaseHTMLElement {
     const pop = this._els.variantPopover;
     pop.innerHTML = "";
 
+    const header = document.createElement("div");
+    header.className = "ie-variant-header";
+    header.innerHTML = `<span>${entry.name || "Variants"}</span><span class="ie-variant-sub">this emoji only</span>`;
+    pop.appendChild(header);
+
+    const list = document.createElement("div");
+    list.className = "ie-variant-list";
+    const activeGlyph = applySkinTone(entry, this._skinTone);
+
     for (const vGlyph of entry.variant) {
       const vBtn = document.createElement("button");
       vBtn.type = "button";
-      vBtn.className = "ie-variant-btn";
+      vBtn.className = vGlyph === activeGlyph ? "ie-variant-btn active" : "ie-variant-btn";
       vBtn.textContent = vGlyph;
       vBtn.setAttribute("role", "menuitem");
+      vBtn.setAttribute("aria-label", `${entry.name || "emoji"} variant ${vGlyph}`);
       vBtn.addEventListener("click", (e) => {
         e.stopPropagation();
         this._closeVariantPopover();
+        // Inserts ONLY this variant without altering global skinTone!
         this._selectEmoji(entry, vGlyph, e);
       });
-      pop.appendChild(vBtn);
+      list.appendChild(vBtn);
     }
+    pop.appendChild(list);
 
     pop.classList.add("open");
-    const scrollTop = this._els.body.scrollTop;
-    const aboveTop = anchorBtn.offsetTop - pop.offsetHeight - 6;
-    const belowTop = anchorBtn.offsetTop + anchorBtn.offsetHeight + 6;
-    const top = aboveTop >= scrollTop + 8 ? aboveTop : belowTop;
-    const maxLeft = Math.max(8, this._els.body.clientWidth - pop.offsetWidth - 10);
-    const left = Math.max(8, Math.min(anchorBtn.offsetLeft, maxLeft));
-    pop.style.top = `${top}px`;
-    pop.style.left = `${left}px`;
+
+    const rect = anchorBtn.getBoundingClientRect();
+    const popRect = pop.getBoundingClientRect();
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+
+    const aboveTop = rect.top - popRect.height - 8;
+    const belowTop = rect.bottom + 8;
+    const top =
+      aboveTop >= 8
+        ? aboveTop
+        : Math.min(belowTop, Math.max(8, vh - popRect.height - 8));
+
+    const centeredLeft = rect.left + rect.width / 2 - popRect.width / 2;
+    const left = Math.max(8, Math.min(centeredLeft, vw - popRect.width - 8));
+
+    pop.style.top = `${Math.round(top)}px`;
+    pop.style.left = `${Math.round(left)}px`;
   }
 
   _closeVariantPopover() {
@@ -1801,7 +1862,13 @@ export class InputEmojiElement extends BaseHTMLElement {
     const parts = [];
     if (entry.slug) parts.push(`:${entry.slug}:`);
     if (entry.emoticon) parts.push(entry.emoticon);
-    if (entry.unicode) {
+    const hasVariants =
+      !this.isSkinToneLocked &&
+      Array.isArray(entry.variant) &&
+      entry.variant.length > 1;
+    if (hasVariants) {
+      parts.push("hold or click corner for tones");
+    } else if (entry.unicode) {
       const codeStr = Array.isArray(entry.unicode) ? entry.unicode.join(" ") : entry.unicode;
       if (codeStr) parts.push(codeStr);
     }
