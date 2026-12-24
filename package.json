@@ -1,0 +1,57 @@
+{
+  "name": "input-emoji",
+  "version": "1.0.0",
+  "description": "Cross-platform customizable <input-emoji> Web Component with floating/fixed drawer, search, skin tones, LRU cache, shortcodes, shortcuts, and touch drag & drop.",
+  "type": "module",
+  "main": "./dist/input-emoji.esm.js",
+  "module": "./dist/input-emoji.esm.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/input-emoji.esm.js",
+      "default": "./dist/input-emoji.esm.js"
+    },
+    "./browser": "./dist/input-emoji.min.js",
+    "./json/*": "./json/*"
+  },
+  "files": [
+    "dist",
+    "json",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:data": "node scripts/build-emoji-data.js",
+    "build": "node scripts/build.js",
+    "dev": "node scripts/serve.js",
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/input-emoji.test.js"
+  },
+  "keywords": [
+    "emoji",
+    "emoji-picker",
+    "input-emoji",
+    "web-component",
+    "custom-element",
+    "shadow-dom",
+    "lru-cache",
+    "skin-tone",
+    "shortcode",
+    "drag-and-drop"
+  ],
+  "author": "Yash Raj Bharti",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yashrajbharti/Input-Emoji.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "emojibase-data": "^18.0.0",
+    "esbuild": "^0.28.2"
+  }
+}

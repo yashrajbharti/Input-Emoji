@@ -1,17 +1,384 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input-Emoji — Cross-Platform &lt;input-emoji&gt; Web Component</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-badge">Zero-Dependency Web Component · 1,890 Emojis</div>
+      <h1>&lt;input-emoji&gt;</h1>
+      <p class="hero-sub">
+        Cross-platform customizable emoji input &amp; drawer with floating/fixed modes,
+        live <code>:shortcode:</code> &amp; <code>:D</code> conversion, skin tones, LRU cache,
+        pluggable storage, custom shortcuts, and touch drag &amp; drop.
+      </p>
+    </header>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Custom Input</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <main class="layout">
+      <!-- Interactive Playground Card -->
+      <section class="card playground-card">
+        <div class="card-header">
+          <h2>Interactive Playground</h2>
+          <div class="pill-group">
+            <button type="button" class="btn-secondary" id="btn-open">open()</button>
+            <button type="button" class="btn-secondary" id="btn-focus">focus()</button>
+            <button type="button" class="btn-secondary" id="btn-clear-recent">Clear LRU</button>
+          </div>
+        </div>
 
-<body>
-    <h1>The Emoji JSON below has a problem, the variants show up in the wrong parent, fix it by tweaking the code in
-        app.js</h1>
-    <script src="./app.js"></script>
-</body>
+        <div class="stage">
+          <input-emoji
+            id="demo-picker"
+            emojiDrawerWithInput
+            floating
+            accent-color="#3b82f6"
+            theme-color="light"
+            size="md"
+            isShortCut
+            shortcut="ctrl+e"
+            placeholder="Try typing :balloon:, :rose:, :D  or open the drawer (Ctrl+E)..."
+          ></input-emoji>
 
+          <p class="hint">
+            Tip: Type <code>:balloon:</code>, <code>:rose:</code>, <code>:smiley:</code>, or
+            <code>:D </code> in <strong>emojiDrawerWithInput</strong> mode. Right-click or long-press
+            hand/people emojis like 👍 for variants, or drag emojis to the drop zone below.
+          </p>
+        </div>
+
+        <div class="controls-grid">
+          <label class="control">
+            <span>Input Mode</span>
+            <select id="ctrl-mode">
+              <option value="emojiDrawerWithInput" selected>emojiDrawerWithInput (Emoji + Keyboard)</option>
+              <option value="emojiDrawerWithIcon">emojiDrawerWithIcon (Just Emoji)</option>
+              <option value="emojiDrawerFunction">emojiDrawerFunction (Only Functions)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Drawer Position</span>
+            <select id="ctrl-position">
+              <option value="floating" selected>floating (Draggable)</option>
+              <option value="fixed">fixed (Bottom Sheet)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Theme Color</span>
+            <select id="ctrl-theme">
+              <option value="light" selected>light</option>
+              <option value="dark">dark</option>
+              <option value="auto">auto (System)</option>
+              <option value="#1e1b4b">Custom Midnight (#1e1b4b)</option>
+              <option value="#fffbeb">Custom Warm (#fffbeb)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Emoji Size</span>
+            <select id="ctrl-size">
+              <option value="sm">sm (Compact)</option>
+              <option value="md" selected>md (Default)</option>
+              <option value="lg">lg (Large)</option>
+              <option value="xl">xl (Extra Large)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Accent Color</span>
+            <div class="color-row">
+              <input type="color" id="ctrl-accent" value="#3b82f6" />
+              <span id="ctrl-accent-val">#3b82f6</span>
+            </div>
+          </label>
+
+          <label class="control">
+            <span>Font Color</span>
+            <div class="color-row">
+              <input type="color" id="ctrl-font-color" value="#0f172a" />
+              <button type="button" class="btn-tiny" id="btn-reset-font-color">Auto</button>
+            </div>
+          </label>
+
+          <label class="control">
+            <span>Typography</span>
+            <select id="ctrl-typography">
+              <option value="" selected>System Sans</option>
+              <option value="'Georgia', serif">Georgia Serif</option>
+              <option value="'SF Mono', ui-monospace, monospace">Monospace</option>
+              <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Default Skin Tone</span>
+            <select id="ctrl-skin">
+              <option value="0" selected>0 — Default</option>
+              <option value="1">1 — Light 🏻 (👍🏻)</option>
+              <option value="2">2 — Medium-Light 🏼 (👍🏼)</option>
+              <option value="3">3 — Medium 🏽 (👍🏽)</option>
+              <option value="4">4 — Medium-Dark 🏾 (👍🏾)</option>
+              <option value="5">5 — Dark 🏿 (👍🏿)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Shortcut Key</span>
+            <input type="text" id="ctrl-shortcut" value="ctrl+e" placeholder="e.g. ctrl+e, alt+e" />
+          </label>
+
+          <div class="control toggles-col">
+            <label class="checkbox-row">
+              <input type="checkbox" id="ctrl-shortcut-enabled" checked />
+              <span>Enable Shortcut (<code>isShortCut</code>)</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" id="ctrl-lock-skin" />
+              <span>Lock Skin Tone (<code>lock-skin-tone</code>)</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" id="ctrl-persist" />
+              <span>Opt-in <code>localStorage</code> Adapter</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Inspector & Drag/Drop Sandbox -->
+      <section class="side-stack">
+        <div class="card">
+          <div class="card-header">
+            <h2>Drag &amp; Drop Target</h2>
+            <span class="tag">Desktop &amp; Touch</span>
+          </div>
+          <textarea
+            id="drop-target"
+            class="drop-textarea"
+            rows="3"
+            placeholder="Drag any emoji from the drawer and drop it here..."
+          ></textarea>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Frequently Used (LRU Cache)</h2>
+            <span class="tag" id="storage-mode-tag">In-Memory</span>
+          </div>
+          <div id="lru-preview" class="lru-chips">No emojis selected yet.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Selected Emoji JSON</h2>
+            <span class="tag">emoji-select</span>
+          </div>
+          <pre id="json-inspector" class="code-box">// Pick an emoji to inspect its structured JSON payload</pre>
+        </div>
+      </section>
+
+      <!-- Mode Examples -->
+      <section class="card full-span">
+        <div class="card-header">
+          <h2>All 3 Modes in Action</h2>
+        </div>
+        <div class="modes-grid">
+          <div class="mode-box">
+            <h3>1. Icon Only (<code>emojiDrawerWithIcon</code>)</h3>
+            <p>Bound to an external input via <code>target="#external-msg"</code>:</p>
+            <div class="inline-demo">
+              <input id="external-msg" class="plain-input" type="text" placeholder="External input..." />
+              <input-emoji
+                emojiDrawerWithIcon
+                floating
+                target="#external-msg"
+                accent-color="#10b981"
+                label="Pick"
+              ></input-emoji>
+            </div>
+          </div>
+
+          <div class="mode-box">
+            <h3>2. Functional API (<code>createEmojiDrawer()</code>)</h3>
+            <p>Zero markup required — summon a programmatic drawer from JavaScript:</p>
+            <div class="inline-demo">
+              <button type="button" class="btn-primary" id="btn-fn-drawer">
+                Launch Functional Drawer
+              </button>
+              <span id="fn-result" class="fn-result">Picked: —</span>
+            </div>
+          </div>
+
+          <div class="mode-box">
+            <h3>3. Pure Helper Functions</h3>
+            <p>Use <code>convertShortcodes()</code> and <code>convertEmoticons()</code> standalone:</p>
+            <div class="inline-demo">
+              <input
+                id="fn-convert-input"
+                class="plain-input"
+                type="text"
+                value="Party time :balloon: :rose: :D <3"
+              />
+            </div>
+            <div id="fn-convert-output" class="converted-out"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module">
+      import {
+        createEmojiDrawer,
+        createLocalStorageAdapter,
+        createMemoryStorageAdapter,
+        convertInlineText,
+      } from "./dist/input-emoji.esm.js";
+
+      const picker = document.getElementById("demo-picker");
+      const jsonInspector = document.getElementById("json-inspector");
+      const lruPreview = document.getElementById("lru-preview");
+      const storageModeTag = document.getElementById("storage-mode-tag");
+
+      function renderLru(list) {
+        if (!list || list.length === 0) {
+          lruPreview.textContent = "No emojis selected yet.";
+          return;
+        }
+        lruPreview.innerHTML = "";
+        for (const glyph of list) {
+          const span = document.createElement("span");
+          span.className = "lru-chip";
+          span.textContent = glyph;
+          lruPreview.appendChild(span);
+        }
+      }
+
+      picker.addEventListener("emoji-select", (e) => {
+        jsonInspector.textContent = JSON.stringify(e.detail, null, 2);
+        renderLru(picker.getRecentEmojis());
+      });
+
+      picker.addEventListener("recent-change", (e) => {
+        renderLru(e.detail.recent);
+      });
+
+      picker.addEventListener("emoji-drop", (e) => {
+        jsonInspector.textContent = JSON.stringify(
+          { event: "emoji-drop", ...e.detail.entry },
+          null,
+          2
+        );
+      });
+
+      // Top action buttons
+      document.getElementById("btn-open").addEventListener("click", (e) => {
+        e.stopPropagation();
+        picker.open();
+      });
+      document.getElementById("btn-focus").addEventListener("click", () => picker.focus());
+      document.getElementById("btn-clear-recent").addEventListener("click", () => {
+        picker.clearRecentEmojis();
+      });
+
+      // Live controls
+      document.getElementById("ctrl-mode").addEventListener("change", (e) => {
+        picker.removeAttribute("emojiDrawerWithInput");
+        picker.removeAttribute("emojiDrawerWithIcon");
+        picker.removeAttribute("emojiDrawerFunction");
+        picker.setAttribute("mode", e.target.value);
+      });
+
+      document.getElementById("ctrl-position").addEventListener("change", (e) => {
+        picker.removeAttribute("floating");
+        picker.removeAttribute("fixed");
+        picker.setAttribute("position", e.target.value);
+      });
+
+      document.getElementById("ctrl-theme").addEventListener("change", (e) => {
+        picker.setAttribute("theme-color", e.target.value);
+      });
+
+      document.getElementById("ctrl-size").addEventListener("change", (e) => {
+        picker.setAttribute("size", e.target.value);
+      });
+
+      const accentInput = document.getElementById("ctrl-accent");
+      const accentVal = document.getElementById("ctrl-accent-val");
+      accentInput.addEventListener("input", (e) => {
+        picker.setAttribute("accent-color", e.target.value);
+        accentVal.textContent = e.target.value;
+      });
+
+      const fontColorInput = document.getElementById("ctrl-font-color");
+      fontColorInput.addEventListener("input", (e) => {
+        picker.setAttribute("font-color", e.target.value);
+      });
+      document.getElementById("btn-reset-font-color").addEventListener("click", () => {
+        picker.removeAttribute("font-color");
+      });
+
+      document.getElementById("ctrl-typography").addEventListener("change", (e) => {
+        if (e.target.value) picker.setAttribute("typography", e.target.value);
+        else picker.removeAttribute("typography");
+      });
+
+      document.getElementById("ctrl-skin").addEventListener("change", (e) => {
+        picker.setAttribute("default-skin-tone", e.target.value);
+      });
+
+      document.getElementById("ctrl-lock-skin").addEventListener("change", (e) => {
+        if (e.target.checked) picker.setAttribute("lock-skin-tone", "");
+        else picker.removeAttribute("lock-skin-tone");
+      });
+
+      document.getElementById("ctrl-shortcut-enabled").addEventListener("change", (e) => {
+        if (e.target.checked) picker.setAttribute("isShortCut", "");
+        else picker.removeAttribute("isShortCut");
+      });
+
+      document.getElementById("ctrl-shortcut").addEventListener("input", (e) => {
+        picker.setAttribute("shortcut", e.target.value || "ctrl+e");
+      });
+
+      document.getElementById("ctrl-persist").addEventListener("change", (e) => {
+        if (e.target.checked) {
+          picker.storage = createLocalStorageAdapter("input-emoji-demo:");
+          storageModeTag.textContent = "localStorage";
+        } else {
+          picker.storage = createMemoryStorageAdapter();
+          storageModeTag.textContent = "In-Memory";
+        }
+        renderLru(picker.getRecentEmojis());
+      });
+
+      // Mode 2: Functional Drawer
+      const fnResult = document.getElementById("fn-result");
+      const fnDrawer = createEmojiDrawer({
+        position: "fixed",
+        themeColor: "dark",
+        accentColor: "#8b5cf6",
+        closeOnSelect: true,
+        onSelect: (detail) => {
+          fnResult.textContent = `Picked: ${detail.selectedEmoji} (${detail.name})`;
+          jsonInspector.textContent = JSON.stringify(detail, null, 2);
+        },
+      });
+      document.getElementById("btn-fn-drawer").addEventListener("click", (e) => {
+        e.stopPropagation();
+        fnDrawer.toggle();
+      });
+
+      // Mode 3: Pure shortcode & emoticon converter
+      const convertInput = document.getElementById("fn-convert-input");
+      const convertOutput = document.getElementById("fn-convert-output");
+      function updateConverted() {
+        convertOutput.textContent = convertInlineText(convertInput.value).text;
+      }
+      convertInput.addEventListener("input", updateConverted);
+      updateConverted();
+    </script>
+  </body>
 </html>

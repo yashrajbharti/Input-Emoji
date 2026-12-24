@@ -1,51 +1,78 @@
-const urls = [
-  "./data/Animals and Nature.txt",
-  "./data/Flags.txt",
-  "./data/Food and Drink.txt",
-  "./data/Objects.txt",
-  "./data/People.txt",
-  "./data/Smileys and emotions.txt",
-  "./data/Symbols.txt",
-  "./data/Travel and Places.txt",
-];
-const fetchData = async () => {
-  const res = await fetch(urls[5]);
-  const text = await res.text();
-  generateEmoji([...text]);
-};
+/**
+ * Emoji text parser utility.
+ * Parses curated data/*.txt files (where skin-tone / gender variants appear in
+ * parentheses immediately after their base emoji) into structured JSON entries
+ * without misassigning variants to the following emoji or breaking ZWJ sequences.
+ */
+const segmenter =
+  typeof Intl !== "undefined" && typeof Intl.Segmenter === "function"
+    ? new Intl.Segmenter("en", { granularity: "grapheme" })
+    : null;
 
-const generateEmoji = (emojis) => {
-  const container = document.createElement("div");
-  let joinEmoji = false;
-  let variantEmoji = "";
+function splitGraphemes(text) {
+  if (segmenter) {
+    return [...segmenter.segment(text)].map((s) => s.segment);
+  }
+  return [...text];
+}
 
-  for (let i = 0; i < emojis.length; i++) {
-    const emoji = emojis[i];
-    if (emoji === "(") joinEmoji = true;
-    if (emoji === ")") joinEmoji = false;
-    if (emoji === "(" || emoji === ")") continue;
-    let lastEmoji;
-    if (joinEmoji) {
-      lastEmoji = container.lastChild.textContent;
-      variantEmoji += emoji;
+function toUnicodeString(emoji) {
+  return [...emoji]
+    .map((ch) => "U+" + ch.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"))
+    .join(" ");
+}
+
+function toHtmlEntities(emoji) {
+  const cps = [...emoji].map((ch) => ch.codePointAt(0));
+  return [
+    cps.map((cp) => `&#${cp};`).join(""),
+    cps.map((cp) => `&#x${cp.toString(16).toUpperCase()};`).join(""),
+  ];
+}
+
+export function parseEmojiText(text, group = "") {
+  const items = [];
+  let inParens = false;
+  let pendingVariants = [];
+
+  for (const segment of splitGraphemes(text)) {
+    const ch = segment.trim();
+    if (!ch) continue;
+
+    if (ch === "(") {
+      inParens = true;
+      pendingVariants = [];
+      continue;
+    }
+
+    if (ch === ")") {
+      inParens = false;
+      if (items.length > 0 && pendingVariants.length > 0) {
+        const parent = items[items.length - 1];
+        parent.variant = [...new Set([parent.emoji, ...pendingVariants])];
+      }
+      pendingVariants = [];
+      continue;
+    }
+
+    if (inParens) {
+      pendingVariants.push(ch);
     } else {
-      let span = document.createElement("span");
-      span.textContent = `{
-     "slug": "",
-     "unicode": "",
-     "htmlEntity": [],
-     "emoticon": "",
-     "emoji": "${emoji}",
-     "name": "thumbs up",
-     "tags": [],
-     "variant": ${variantEmoji},
-     "group": ""
-    },`;
-      variantEmoji = "";
-      container.appendChild(span);
+      items.push({
+        id: items.length,
+        slug: "",
+        unicode: toUnicodeString(ch),
+        htmlEntity: toHtmlEntities(ch),
+        ascii: "",
+        emoticon: "",
+        emoji: ch,
+        name: "",
+        tags: [],
+        variant: [],
+        group,
+      });
     }
   }
-  document.body.appendChild(container);
-};
 
-fetchData();
+  return items;
+}

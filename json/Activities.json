@@ -1,0 +1,1933 @@
+[
+  {
+    "id": 1033,
+    "slug": "christmas_tree",
+    "shortcodes": [
+      "christmas_tree"
+    ],
+    "unicode": "U+1F384",
+    "htmlEntity": [
+      "&#127876;",
+      "&#x1F384;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎄",
+    "name": "Christmas tree",
+    "tags": [
+      "christmas",
+      "celebration",
+      "tree",
+      "christmas tree"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1034,
+    "slug": "fireworks",
+    "shortcodes": [
+      "fireworks"
+    ],
+    "unicode": "U+1F386",
+    "htmlEntity": [
+      "&#127878;",
+      "&#x1F386;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎆",
+    "name": "fireworks",
+    "tags": [
+      "boom",
+      "celebration",
+      "entertainment",
+      "yolo",
+      "fireworks"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1035,
+    "slug": "sparkler",
+    "shortcodes": [
+      "sparkler"
+    ],
+    "unicode": "U+1F387",
+    "htmlEntity": [
+      "&#127879;",
+      "&#x1F387;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎇",
+    "name": "sparkler",
+    "tags": [
+      "boom",
+      "celebration",
+      "fireworks",
+      "sparkle",
+      "sparkler"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1036,
+    "slug": "firecracker",
+    "shortcodes": [
+      "firecracker"
+    ],
+    "unicode": "U+1F9E8",
+    "htmlEntity": [
+      "&#129512;",
+      "&#x1F9E8;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🧨",
+    "name": "firecracker",
+    "tags": [
+      "dynamite",
+      "explosive",
+      "fire",
+      "fireworks",
+      "light",
+      "pop",
+      "popping",
+      "spark",
+      "firecracker"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1037,
+    "slug": "balloon",
+    "shortcodes": [
+      "balloon"
+    ],
+    "unicode": "U+1F388",
+    "htmlEntity": [
+      "&#127880;",
+      "&#x1F388;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎈",
+    "name": "balloon",
+    "tags": [
+      "birthday",
+      "celebrate",
+      "celebration",
+      "balloon"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1038,
+    "slug": "confetti_ball",
+    "shortcodes": [
+      "confetti_ball"
+    ],
+    "unicode": "U+1F38A",
+    "htmlEntity": [
+      "&#127882;",
+      "&#x1F38A;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎊",
+    "name": "confetti ball",
+    "tags": [
+      "ball",
+      "celebrate",
+      "celebration",
+      "confetti",
+      "party",
+      "woohoo",
+      "confetti ball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1039,
+    "slug": "tanabata_tree",
+    "shortcodes": [
+      "tanabata_tree"
+    ],
+    "unicode": "U+1F38B",
+    "htmlEntity": [
+      "&#127883;",
+      "&#x1F38B;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎋",
+    "name": "tanabata tree",
+    "tags": [
+      "japanese",
+      "banner",
+      "celebration",
+      "tanabata",
+      "tree",
+      "tanabata tree"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1040,
+    "slug": "bamboo",
+    "shortcodes": [
+      "bamboo",
+      "pine_decoration"
+    ],
+    "unicode": "U+1F38D",
+    "htmlEntity": [
+      "&#127885;",
+      "&#x1F38D;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎍",
+    "name": "pine decoration",
+    "tags": [
+      "japanese",
+      "bamboo",
+      "celebration",
+      "decoration",
+      "pine",
+      "plant",
+      "pine decoration"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1041,
+    "slug": "dolls",
+    "shortcodes": [
+      "dolls",
+      "japanese_dolls"
+    ],
+    "unicode": "U+1F38E",
+    "htmlEntity": [
+      "&#127886;",
+      "&#x1F38E;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎎",
+    "name": "Japanese dolls",
+    "tags": [
+      "japanese",
+      "celebration",
+      "doll",
+      "dolls",
+      "festival",
+      "japanese dolls"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1042,
+    "slug": "flags",
+    "shortcodes": [
+      "flags",
+      "carp_streamer"
+    ],
+    "unicode": "U+1F38F",
+    "htmlEntity": [
+      "&#127887;",
+      "&#x1F38F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎏",
+    "name": "carp streamer",
+    "tags": [
+      "carp",
+      "celebration",
+      "streamer",
+      "flags",
+      "carp streamer"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1043,
+    "slug": "wind_chime",
+    "shortcodes": [
+      "wind_chime"
+    ],
+    "unicode": "U+1F390",
+    "htmlEntity": [
+      "&#127888;",
+      "&#x1F390;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎐",
+    "name": "wind chime",
+    "tags": [
+      "bell",
+      "celebration",
+      "chime",
+      "wind",
+      "wind chime"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1044,
+    "slug": "rice_scene",
+    "shortcodes": [
+      "rice_scene",
+      "moon_ceremony",
+      "moon_viewing_ceremony"
+    ],
+    "unicode": "U+1F391",
+    "htmlEntity": [
+      "&#127889;",
+      "&#x1F391;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎑",
+    "name": "moon viewing ceremony",
+    "tags": [
+      "celebration",
+      "ceremony",
+      "moon",
+      "viewing",
+      "rice scene",
+      "moon ceremony",
+      "moon viewing ceremony"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1045,
+    "slug": "red_envelope",
+    "shortcodes": [
+      "red_envelope"
+    ],
+    "unicode": "U+1F9E7",
+    "htmlEntity": [
+      "&#129511;",
+      "&#x1F9E7;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🧧",
+    "name": "red envelope",
+    "tags": [
+      "envelope",
+      "gift",
+      "good",
+      "hóngbāo",
+      "lai",
+      "luck",
+      "money",
+      "red",
+      "see",
+      "red envelope"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1046,
+    "slug": "ribbon",
+    "shortcodes": [
+      "ribbon"
+    ],
+    "unicode": "U+1F380",
+    "htmlEntity": [
+      "&#127872;",
+      "&#x1F380;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎀",
+    "name": "ribbon",
+    "tags": [
+      "celebration",
+      "ribbon"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1047,
+    "slug": "gift",
+    "shortcodes": [
+      "gift",
+      "wrapped_gift"
+    ],
+    "unicode": "U+1F381",
+    "htmlEntity": [
+      "&#127873;",
+      "&#x1F381;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎁",
+    "name": "wrapped gift",
+    "tags": [
+      "birthday",
+      "bow",
+      "box",
+      "celebration",
+      "christmas",
+      "gift",
+      "present",
+      "surprise",
+      "wrapped",
+      "wrapped gift"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1048,
+    "slug": "reminder_ribbon",
+    "shortcodes": [
+      "reminder_ribbon"
+    ],
+    "unicode": "U+1F397 U+FE0F",
+    "htmlEntity": [
+      "&#127895;&#65039;",
+      "&#x1F397;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎗️",
+    "name": "reminder ribbon",
+    "tags": [
+      "celebration",
+      "reminder",
+      "ribbon",
+      "reminder ribbon"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1049,
+    "slug": "tickets",
+    "shortcodes": [
+      "tickets",
+      "admission_tickets"
+    ],
+    "unicode": "U+1F39F U+FE0F",
+    "htmlEntity": [
+      "&#127903;&#65039;",
+      "&#x1F39F;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎟️",
+    "name": "admission tickets",
+    "tags": [
+      "admission",
+      "ticket",
+      "tickets",
+      "admission tickets"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1050,
+    "slug": "ticket",
+    "shortcodes": [
+      "ticket"
+    ],
+    "unicode": "U+1F3AB",
+    "htmlEntity": [
+      "&#127915;",
+      "&#x1F3AB;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎫",
+    "name": "ticket",
+    "tags": [
+      "admission",
+      "stub",
+      "ticket"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1051,
+    "slug": "medal_military",
+    "shortcodes": [
+      "medal_military",
+      "military_medal"
+    ],
+    "unicode": "U+1F396 U+FE0F",
+    "htmlEntity": [
+      "&#127894;&#65039;",
+      "&#x1F396;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎖️",
+    "name": "military medal",
+    "tags": [
+      "award",
+      "celebration",
+      "medal",
+      "military",
+      "medal military",
+      "military medal"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1052,
+    "slug": "trophy",
+    "shortcodes": [
+      "trophy"
+    ],
+    "unicode": "U+1F3C6",
+    "htmlEntity": [
+      "&#127942;",
+      "&#x1F3C6;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏆",
+    "name": "trophy",
+    "tags": [
+      "champion",
+      "champs",
+      "prize",
+      "slay",
+      "sport",
+      "victory",
+      "win",
+      "winning",
+      "trophy"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1053,
+    "slug": "medal_sports",
+    "shortcodes": [
+      "medal_sports",
+      "sports_medal"
+    ],
+    "unicode": "U+1F3C5",
+    "htmlEntity": [
+      "&#127941;",
+      "&#x1F3C5;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏅",
+    "name": "sports medal",
+    "tags": [
+      "award",
+      "gold",
+      "medal",
+      "sports",
+      "winner",
+      "medal sports",
+      "sports medal"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1054,
+    "slug": "1st_place_medal",
+    "shortcodes": [
+      "1st_place_medal",
+      "1st",
+      "first_place_medal"
+    ],
+    "unicode": "U+1F947",
+    "htmlEntity": [
+      "&#129351;",
+      "&#x1F947;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥇",
+    "name": "1st place medal",
+    "tags": [
+      "1st",
+      "first",
+      "gold",
+      "medal",
+      "place",
+      "1st place medal",
+      "first place medal"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1055,
+    "slug": "2nd_place_medal",
+    "shortcodes": [
+      "2nd_place_medal",
+      "2nd",
+      "second_place_medal"
+    ],
+    "unicode": "U+1F948",
+    "htmlEntity": [
+      "&#129352;",
+      "&#x1F948;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥈",
+    "name": "2nd place medal",
+    "tags": [
+      "2nd",
+      "medal",
+      "place",
+      "second",
+      "silver",
+      "2nd place medal",
+      "second place medal"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1056,
+    "slug": "3rd_place_medal",
+    "shortcodes": [
+      "3rd_place_medal",
+      "3rd",
+      "third_place_medal"
+    ],
+    "unicode": "U+1F949",
+    "htmlEntity": [
+      "&#129353;",
+      "&#x1F949;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥉",
+    "name": "3rd place medal",
+    "tags": [
+      "3rd",
+      "bronze",
+      "medal",
+      "place",
+      "third",
+      "3rd place medal",
+      "third place medal"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1057,
+    "slug": "soccer",
+    "shortcodes": [
+      "soccer",
+      "soccer_ball"
+    ],
+    "unicode": "U+26BD",
+    "htmlEntity": [
+      "&#9917;",
+      "&#x26BD;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "⚽",
+    "name": "soccer ball",
+    "tags": [
+      "ball",
+      "football",
+      "futbol",
+      "soccer",
+      "sport",
+      "soccer ball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1058,
+    "slug": "baseball",
+    "shortcodes": [
+      "baseball"
+    ],
+    "unicode": "U+26BE",
+    "htmlEntity": [
+      "&#9918;",
+      "&#x26BE;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "⚾",
+    "name": "baseball",
+    "tags": [
+      "ball",
+      "sport",
+      "baseball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1059,
+    "slug": "softball",
+    "shortcodes": [
+      "softball"
+    ],
+    "unicode": "U+1F94E",
+    "htmlEntity": [
+      "&#129358;",
+      "&#x1F94E;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥎",
+    "name": "softball",
+    "tags": [
+      "ball",
+      "glove",
+      "sports",
+      "underarm",
+      "softball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1060,
+    "slug": "basketball",
+    "shortcodes": [
+      "basketball"
+    ],
+    "unicode": "U+1F3C0",
+    "htmlEntity": [
+      "&#127936;",
+      "&#x1F3C0;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏀",
+    "name": "basketball",
+    "tags": [
+      "ball",
+      "hoop",
+      "sport",
+      "basketball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1061,
+    "slug": "volleyball",
+    "shortcodes": [
+      "volleyball"
+    ],
+    "unicode": "U+1F3D0",
+    "htmlEntity": [
+      "&#127952;",
+      "&#x1F3D0;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏐",
+    "name": "volleyball",
+    "tags": [
+      "ball",
+      "game",
+      "volleyball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1062,
+    "slug": "football",
+    "shortcodes": [
+      "football",
+      "american_football"
+    ],
+    "unicode": "U+1F3C8",
+    "htmlEntity": [
+      "&#127944;",
+      "&#x1F3C8;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏈",
+    "name": "american football",
+    "tags": [
+      "american",
+      "ball",
+      "bowl",
+      "football",
+      "sport",
+      "super",
+      "american football"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1063,
+    "slug": "rugby_football",
+    "shortcodes": [
+      "rugby_football"
+    ],
+    "unicode": "U+1F3C9",
+    "htmlEntity": [
+      "&#127945;",
+      "&#x1F3C9;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏉",
+    "name": "rugby football",
+    "tags": [
+      "ball",
+      "football",
+      "rugby",
+      "sport",
+      "rugby football"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1064,
+    "slug": "tennis",
+    "shortcodes": [
+      "tennis"
+    ],
+    "unicode": "U+1F3BE",
+    "htmlEntity": [
+      "&#127934;",
+      "&#x1F3BE;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎾",
+    "name": "tennis",
+    "tags": [
+      "ball",
+      "racquet",
+      "sport",
+      "tennis"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1065,
+    "slug": "flying_disc",
+    "shortcodes": [
+      "flying_disc"
+    ],
+    "unicode": "U+1F94F",
+    "htmlEntity": [
+      "&#129359;",
+      "&#x1F94F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥏",
+    "name": "flying disc",
+    "tags": [
+      "disc",
+      "flying",
+      "ultimate",
+      "flying disc"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1066,
+    "slug": "bowling",
+    "shortcodes": [
+      "bowling"
+    ],
+    "unicode": "U+1F3B3",
+    "htmlEntity": [
+      "&#127923;",
+      "&#x1F3B3;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎳",
+    "name": "bowling",
+    "tags": [
+      "ball",
+      "game",
+      "sport",
+      "strike",
+      "bowling"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1067,
+    "slug": "cricket_game",
+    "shortcodes": [
+      "cricket_game"
+    ],
+    "unicode": "U+1F3CF",
+    "htmlEntity": [
+      "&#127951;",
+      "&#x1F3CF;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏏",
+    "name": "cricket game",
+    "tags": [
+      "ball",
+      "bat",
+      "cricket",
+      "game",
+      "cricket game"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1068,
+    "slug": "field_hockey",
+    "shortcodes": [
+      "field_hockey"
+    ],
+    "unicode": "U+1F3D1",
+    "htmlEntity": [
+      "&#127953;",
+      "&#x1F3D1;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏑",
+    "name": "field hockey",
+    "tags": [
+      "ball",
+      "field",
+      "game",
+      "hockey",
+      "stick",
+      "field hockey"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1069,
+    "slug": "ice_hockey",
+    "shortcodes": [
+      "ice_hockey",
+      "hockey"
+    ],
+    "unicode": "U+1F3D2",
+    "htmlEntity": [
+      "&#127954;",
+      "&#x1F3D2;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏒",
+    "name": "ice hockey",
+    "tags": [
+      "game",
+      "hockey",
+      "ice",
+      "puck",
+      "stick",
+      "ice hockey"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1070,
+    "slug": "lacrosse",
+    "shortcodes": [
+      "lacrosse"
+    ],
+    "unicode": "U+1F94D",
+    "htmlEntity": [
+      "&#129357;",
+      "&#x1F94D;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥍",
+    "name": "lacrosse",
+    "tags": [
+      "ball",
+      "goal",
+      "sports",
+      "stick",
+      "lacrosse"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1071,
+    "slug": "ping_pong",
+    "shortcodes": [
+      "ping_pong"
+    ],
+    "unicode": "U+1F3D3",
+    "htmlEntity": [
+      "&#127955;",
+      "&#x1F3D3;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏓",
+    "name": "ping pong",
+    "tags": [
+      "ball",
+      "bat",
+      "game",
+      "paddle",
+      "ping",
+      "pingpong",
+      "pong",
+      "table",
+      "tennis",
+      "ping pong"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1072,
+    "slug": "badminton",
+    "shortcodes": [
+      "badminton"
+    ],
+    "unicode": "U+1F3F8",
+    "htmlEntity": [
+      "&#127992;",
+      "&#x1F3F8;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🏸",
+    "name": "badminton",
+    "tags": [
+      "birdie",
+      "game",
+      "racquet",
+      "shuttlecock",
+      "badminton"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1073,
+    "slug": "boxing_glove",
+    "shortcodes": [
+      "boxing_glove"
+    ],
+    "unicode": "U+1F94A",
+    "htmlEntity": [
+      "&#129354;",
+      "&#x1F94A;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥊",
+    "name": "boxing glove",
+    "tags": [
+      "boxing",
+      "glove",
+      "boxing glove"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1074,
+    "slug": "martial_arts_uniform",
+    "shortcodes": [
+      "martial_arts_uniform"
+    ],
+    "unicode": "U+1F94B",
+    "htmlEntity": [
+      "&#129355;",
+      "&#x1F94B;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥋",
+    "name": "martial arts uniform",
+    "tags": [
+      "arts",
+      "judo",
+      "karate",
+      "martial",
+      "taekwondo",
+      "uniform",
+      "martial arts uniform"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1075,
+    "slug": "goal_net",
+    "shortcodes": [
+      "goal_net"
+    ],
+    "unicode": "U+1F945",
+    "htmlEntity": [
+      "&#129349;",
+      "&#x1F945;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥅",
+    "name": "goal net",
+    "tags": [
+      "goal",
+      "net",
+      "goal net"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1076,
+    "slug": "golf",
+    "shortcodes": [
+      "golf",
+      "flag_in_hole"
+    ],
+    "unicode": "U+26F3",
+    "htmlEntity": [
+      "&#9971;",
+      "&#x26F3;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "⛳",
+    "name": "flag in hole",
+    "tags": [
+      "flag",
+      "golf",
+      "hole",
+      "sport",
+      "flag in hole"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1077,
+    "slug": "ice_skate",
+    "shortcodes": [
+      "ice_skate"
+    ],
+    "unicode": "U+26F8 U+FE0F",
+    "htmlEntity": [
+      "&#9976;&#65039;",
+      "&#x26F8;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "⛸️",
+    "name": "ice skate",
+    "tags": [
+      "ice",
+      "skate",
+      "skating",
+      "ice skate"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1078,
+    "slug": "fishing_pole_and_fish",
+    "shortcodes": [
+      "fishing_pole_and_fish",
+      "fishing_pole"
+    ],
+    "unicode": "U+1F3A3",
+    "htmlEntity": [
+      "&#127907;",
+      "&#x1F3A3;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎣",
+    "name": "fishing pole",
+    "tags": [
+      "entertainment",
+      "fish",
+      "fishing",
+      "pole",
+      "sport",
+      "fishing pole and fish",
+      "fishing pole"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1079,
+    "slug": "diving_mask",
+    "shortcodes": [
+      "diving_mask"
+    ],
+    "unicode": "U+1F93F",
+    "htmlEntity": [
+      "&#129343;",
+      "&#x1F93F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🤿",
+    "name": "diving mask",
+    "tags": [
+      "diving",
+      "mask",
+      "scuba",
+      "snorkeling",
+      "diving mask"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1080,
+    "slug": "ski",
+    "shortcodes": [
+      "ski",
+      "skis"
+    ],
+    "unicode": "U+1F3BF",
+    "htmlEntity": [
+      "&#127935;",
+      "&#x1F3BF;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎿",
+    "name": "skis",
+    "tags": [
+      "ski",
+      "snow",
+      "sport",
+      "skis"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1081,
+    "slug": "sled",
+    "shortcodes": [
+      "sled"
+    ],
+    "unicode": "U+1F6F7",
+    "htmlEntity": [
+      "&#128759;",
+      "&#x1F6F7;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🛷",
+    "name": "sled",
+    "tags": [
+      "luge",
+      "sledge",
+      "sleigh",
+      "snow",
+      "toboggan",
+      "sled"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1082,
+    "slug": "curling_stone",
+    "shortcodes": [
+      "curling_stone"
+    ],
+    "unicode": "U+1F94C",
+    "htmlEntity": [
+      "&#129356;",
+      "&#x1F94C;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🥌",
+    "name": "curling stone",
+    "tags": [
+      "curling",
+      "game",
+      "rock",
+      "stone",
+      "curling stone"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1083,
+    "slug": "dart",
+    "shortcodes": [
+      "dart",
+      "bullseye",
+      "direct_hit"
+    ],
+    "unicode": "U+1F3AF",
+    "htmlEntity": [
+      "&#127919;",
+      "&#x1F3AF;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎯",
+    "name": "bullseye",
+    "tags": [
+      "bull",
+      "dart",
+      "direct",
+      "entertainment",
+      "game",
+      "hit",
+      "target",
+      "bullseye",
+      "direct hit"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1084,
+    "slug": "yo_yo",
+    "shortcodes": [
+      "yo_yo"
+    ],
+    "unicode": "U+1FA80",
+    "htmlEntity": [
+      "&#129664;",
+      "&#x1FA80;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪀",
+    "name": "yo-yo",
+    "tags": [
+      "fluctuate",
+      "toy",
+      "yo yo"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1085,
+    "slug": "kite",
+    "shortcodes": [
+      "kite"
+    ],
+    "unicode": "U+1FA81",
+    "htmlEntity": [
+      "&#129665;",
+      "&#x1FA81;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪁",
+    "name": "kite",
+    "tags": [
+      "fly",
+      "soar",
+      "kite"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1086,
+    "slug": "gun",
+    "shortcodes": [
+      "gun",
+      "pistol",
+      "water_pistol"
+    ],
+    "unicode": "U+1F52B",
+    "htmlEntity": [
+      "&#128299;",
+      "&#x1F52B;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🔫",
+    "name": "water pistol",
+    "tags": [
+      "gun",
+      "handgun",
+      "pistol",
+      "revolver",
+      "tool",
+      "water",
+      "weapon",
+      "water pistol"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1087,
+    "slug": "8ball",
+    "shortcodes": [
+      "8ball",
+      "billiards",
+      "pool_8_ball"
+    ],
+    "unicode": "U+1F3B1",
+    "htmlEntity": [
+      "&#127921;",
+      "&#x1F3B1;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎱",
+    "name": "pool 8 ball",
+    "tags": [
+      "8",
+      "8ball",
+      "ball",
+      "billiard",
+      "eight",
+      "game",
+      "pool",
+      "billiards",
+      "pool 8 ball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1088,
+    "slug": "magic_wand",
+    "shortcodes": [
+      "magic_wand"
+    ],
+    "unicode": "U+1FA84",
+    "htmlEntity": [
+      "&#129668;",
+      "&#x1FA84;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪄",
+    "name": "magic wand",
+    "tags": [
+      "magic",
+      "magician",
+      "wand",
+      "witch",
+      "wizard",
+      "magic wand"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1089,
+    "slug": "video_game",
+    "shortcodes": [
+      "video_game",
+      "controller"
+    ],
+    "unicode": "U+1F3AE",
+    "htmlEntity": [
+      "&#127918;",
+      "&#x1F3AE;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎮",
+    "name": "video game",
+    "tags": [
+      "controller",
+      "entertainment",
+      "game",
+      "video",
+      "video game"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1090,
+    "slug": "joystick",
+    "shortcodes": [
+      "joystick"
+    ],
+    "unicode": "U+1F579 U+FE0F",
+    "htmlEntity": [
+      "&#128377;&#65039;",
+      "&#x1F579;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🕹️",
+    "name": "joystick",
+    "tags": [
+      "game",
+      "video",
+      "videogame",
+      "joystick"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1091,
+    "slug": "slot_machine",
+    "shortcodes": [
+      "slot_machine"
+    ],
+    "unicode": "U+1F3B0",
+    "htmlEntity": [
+      "&#127920;",
+      "&#x1F3B0;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎰",
+    "name": "slot machine",
+    "tags": [
+      "casino",
+      "gamble",
+      "gambling",
+      "game",
+      "machine",
+      "slot",
+      "slots",
+      "slot machine"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1092,
+    "slug": "game_die",
+    "shortcodes": [
+      "game_die"
+    ],
+    "unicode": "U+1F3B2",
+    "htmlEntity": [
+      "&#127922;",
+      "&#x1F3B2;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎲",
+    "name": "game die",
+    "tags": [
+      "dice",
+      "die",
+      "entertainment",
+      "game",
+      "game die"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1093,
+    "slug": "jigsaw",
+    "shortcodes": [
+      "jigsaw",
+      "puzzle_piece"
+    ],
+    "unicode": "U+1F9E9",
+    "htmlEntity": [
+      "&#129513;",
+      "&#x1F9E9;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🧩",
+    "name": "puzzle piece",
+    "tags": [
+      "clue",
+      "interlocking",
+      "jigsaw",
+      "piece",
+      "puzzle",
+      "puzzle piece"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1094,
+    "slug": "pinata",
+    "shortcodes": [
+      "pinata",
+      "pi_ata"
+    ],
+    "unicode": "U+1FA85",
+    "htmlEntity": [
+      "&#129669;",
+      "&#x1FA85;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪅",
+    "name": "piñata",
+    "tags": [
+      "candy",
+      "celebrate",
+      "celebration",
+      "cinco",
+      "de",
+      "festive",
+      "mayo",
+      "party",
+      "pinada",
+      "pinata",
+      "pi ata"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1095,
+    "slug": "mirror_ball",
+    "shortcodes": [
+      "mirror_ball",
+      "disco",
+      "disco_ball"
+    ],
+    "unicode": "U+1FAA9",
+    "htmlEntity": [
+      "&#129705;",
+      "&#x1FAA9;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪩",
+    "name": "mirror ball",
+    "tags": [
+      "ball",
+      "dance",
+      "disco",
+      "glitter",
+      "mirror",
+      "party",
+      "mirror ball",
+      "disco ball"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1096,
+    "slug": "chess_pawn",
+    "shortcodes": [
+      "chess_pawn"
+    ],
+    "unicode": "U+265F U+FE0F",
+    "htmlEntity": [
+      "&#9823;&#65039;",
+      "&#x265F;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "♟️",
+    "name": "chess pawn",
+    "tags": [
+      "chess",
+      "dupe",
+      "expendable",
+      "pawn",
+      "chess pawn"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1097,
+    "slug": "black_joker",
+    "shortcodes": [
+      "black_joker",
+      "joker"
+    ],
+    "unicode": "U+1F0CF",
+    "htmlEntity": [
+      "&#127183;",
+      "&#x1F0CF;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🃏",
+    "name": "joker",
+    "tags": [
+      "card",
+      "game",
+      "wildcard",
+      "black joker",
+      "joker"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1098,
+    "slug": "mahjong",
+    "shortcodes": [
+      "mahjong",
+      "mahjong_red_dragon"
+    ],
+    "unicode": "U+1F004",
+    "htmlEntity": [
+      "&#126980;",
+      "&#x1F004;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🀄",
+    "name": "mahjong red dragon",
+    "tags": [
+      "dragon",
+      "game",
+      "mahjong",
+      "red",
+      "mahjong red dragon"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1099,
+    "slug": "flower_playing_cards",
+    "shortcodes": [
+      "flower_playing_cards"
+    ],
+    "unicode": "U+1F3B4",
+    "htmlEntity": [
+      "&#127924;",
+      "&#x1F3B4;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎴",
+    "name": "flower playing cards",
+    "tags": [
+      "japanese",
+      "card",
+      "cards",
+      "flower",
+      "game",
+      "playing",
+      "flower playing cards"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1100,
+    "slug": "performing_arts",
+    "shortcodes": [
+      "performing_arts"
+    ],
+    "unicode": "U+1F3AD",
+    "htmlEntity": [
+      "&#127917;",
+      "&#x1F3AD;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎭",
+    "name": "performing arts",
+    "tags": [
+      "actor",
+      "actress",
+      "art",
+      "arts",
+      "entertainment",
+      "mask",
+      "performing",
+      "theater",
+      "theatre",
+      "thespian",
+      "performing arts"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1101,
+    "slug": "framed_picture",
+    "shortcodes": [
+      "framed_picture",
+      "frame_with_picture"
+    ],
+    "unicode": "U+1F5BC U+FE0F",
+    "htmlEntity": [
+      "&#128444;&#65039;",
+      "&#x1F5BC;&#xFE0F;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🖼️",
+    "name": "framed picture",
+    "tags": [
+      "art",
+      "frame",
+      "framed",
+      "museum",
+      "painting",
+      "picture",
+      "framed picture",
+      "frame with picture"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1102,
+    "slug": "art",
+    "shortcodes": [
+      "art",
+      "palette",
+      "artist_palette"
+    ],
+    "unicode": "U+1F3A8",
+    "htmlEntity": [
+      "&#127912;",
+      "&#x1F3A8;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🎨",
+    "name": "artist palette",
+    "tags": [
+      "art",
+      "artist",
+      "artsy",
+      "arty",
+      "colorful",
+      "creative",
+      "entertainment",
+      "museum",
+      "painter",
+      "painting",
+      "palette",
+      "artist palette"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1103,
+    "slug": "thread",
+    "shortcodes": [
+      "thread"
+    ],
+    "unicode": "U+1F9F5",
+    "htmlEntity": [
+      "&#129525;",
+      "&#x1F9F5;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🧵",
+    "name": "thread",
+    "tags": [
+      "needle",
+      "sewing",
+      "spool",
+      "string",
+      "thread"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1104,
+    "slug": "sewing_needle",
+    "shortcodes": [
+      "sewing_needle"
+    ],
+    "unicode": "U+1FAA1",
+    "htmlEntity": [
+      "&#129697;",
+      "&#x1FAA1;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🪡",
+    "name": "sewing needle",
+    "tags": [
+      "embroidery",
+      "needle",
+      "sew",
+      "sewing",
+      "stitches",
+      "sutures",
+      "tailoring",
+      "thread",
+      "sewing needle"
+    ],
+    "variant": [],
+    "group": "Activities"
+  },
+  {
+    "id": 1105,
+    "slug": "yarn",
+    "shortcodes": [
+      "yarn"
+    ],
+    "unicode": "U+1F9F6",
+    "htmlEntity": [
+      "&#129526;",
+      "&#x1F9F6;"
+    ],
+    "ascii": "",
+    "emoticon": "",
+    "emoji": "🧶",
+    "name": "yarn",
+    "tags": [
+      "ball",
+      "crochet",
+      "knit",
+      "yarn"
+    ],
+    "variant": [],
+    "group": "Activities"
+  }
+]
