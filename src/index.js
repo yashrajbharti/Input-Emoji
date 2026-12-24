@@ -57,6 +57,7 @@ export function createEmojiDrawer(options = {}) {
   if (options.maxRecent) el.setAttribute("max-recent", String(options.maxRecent));
   if (options.target) el.setAttribute("target", options.target);
   if (options.persist) el.setAttribute("persist", "");
+  if (options.showUnicode) el.setAttribute("show-unicode", "");
   if (options.storage) el.storage = options.storage;
   if (options.emojiData) el.emojiData = options.emojiData;
   if (typeof options.onSelect === "function" || options.closeOnSelect) {

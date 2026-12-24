@@ -74,6 +74,7 @@ export interface CreateEmojiDrawerOptions {
   maxRecent?: number;
   target?: string;
   persist?: boolean;
+  showUnicode?: boolean;
   storage?: EmojiStorageAdapter;
   emojiData?: EmojiEntry[] | EmojiGroup[];
   container?: HTMLElement;
@@ -123,6 +124,7 @@ export declare class InputEmojiElement extends HTMLElement {
   readonly selectedEmoji: string;
   skinTone: SkinToneValue;
   readonly isSkinToneLocked: boolean;
+  showUnicode: boolean;
   readonly isShortcutEnabled: boolean;
   shortcut: string;
   readonly autoConvert: boolean;

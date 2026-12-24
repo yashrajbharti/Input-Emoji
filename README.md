@@ -111,6 +111,7 @@ searchEmojis("thumbs up");                   // [ { slug: "+1", emoji: "👍", .
 | `target` | CSS selector | — | External input/textarea target for icon or function mode |
 | `placeholder` | string | — | Input placeholder text |
 | `inputmode` | string | `text` | Native input mode for the text input |
+| `show-unicode` | boolean | `false` | Display `U+...` Unicode code points in the drawer footer preview |
 
 ---
 

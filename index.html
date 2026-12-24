@@ -347,6 +347,14 @@
 
               <div class="switch-row">
                 <div>
+                  <div class="switch-title">Show Unicode Code Points</div>
+                  <div class="switch-desc">Display <code>U+...</code> code points in footer preview (<code>show-unicode</code>)</div>
+                </div>
+                <button type="button" role="switch" aria-checked="false" class="ui-switch" id="switch-show-unicode" aria-label="Show unicode code points"></button>
+              </div>
+
+              <div class="switch-row">
+                <div>
                   <div class="switch-title">Opt-in localStorage Adapter</div>
                   <div class="switch-desc">Persist LRU cache via <code>createLocalStorageAdapter()</code></div>
                 </div>
@@ -600,6 +608,7 @@
         lockSkinTone: false,
         isShortCut: true,
         shortcut: "ctrl+e",
+        showUnicode: false,
         persist: false,
       };
 
@@ -616,6 +625,7 @@
           attrs.push("isShortCut");
           if (state.shortcut !== "ctrl+e") attrs.push(`shortcut="${state.shortcut}"`);
         }
+        if (state.showUnicode) attrs.push("show-unicode");
         if (state.persist) attrs.push("persist");
 
         liveSnippet.textContent =
@@ -786,6 +796,13 @@
         state.lockSkinTone = on;
         if (on) picker.setAttribute("lock-skin-tone", "");
         else picker.removeAttribute("lock-skin-tone");
+        updateSnippet();
+      });
+
+      initSwitch("switch-show-unicode", (on) => {
+        state.showUnicode = on;
+        if (on) picker.setAttribute("show-unicode", "");
+        else picker.removeAttribute("show-unicode");
         updateSnippet();
       });
 

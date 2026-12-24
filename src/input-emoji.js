@@ -157,6 +157,7 @@ export class InputEmojiElement extends BaseHTMLElement {
       "target",
       "icon",
       "label",
+      "show-unicode",
     ];
   }
 
@@ -184,6 +185,7 @@ export class InputEmojiElement extends BaseHTMLElement {
     this._keyboardSuppressed = false;
     this._onEmojiClick = null;
     this._mediaQuery = null;
+    this._lastPreview = null;
 
     // Touch drag & drop / long-press state
     this._pressTimer = null;
@@ -294,7 +296,8 @@ export class InputEmojiElement extends BaseHTMLElement {
       case "isshortcut":
       case "is-shortcut":
       case "shortcut":
-        this._updatePreview(null);
+      case "show-unicode":
+        this._updatePreview(this._lastPreview?.entry || null, this._lastPreview?.glyph || null);
         break;
     }
   }
@@ -361,6 +364,15 @@ export class InputEmojiElement extends BaseHTMLElement {
       isBooleanAttrEnabled(this, "lock-skin-tone") ||
       isBooleanAttrEnabled(this, "fixed-skin-tone")
     );
+  }
+
+  get showUnicode() {
+    return isBooleanAttrEnabled(this, "show-unicode");
+  }
+
+  set showUnicode(val) {
+    if (val) this.setAttribute("show-unicode", "");
+    else this.removeAttribute("show-unicode");
   }
 
   get isShortcutEnabled() {
@@ -460,6 +472,7 @@ export class InputEmojiElement extends BaseHTMLElement {
     this._isOpen = false;
     this._els.drawer.classList.remove("open");
     this._closeVariantPopover();
+    this._closeSkinMenu();
     this._updateTriggerAria();
 
     if (this._els.input && this._keyboardSuppressed) {
@@ -763,6 +776,7 @@ export class InputEmojiElement extends BaseHTMLElement {
         </div>
       </div>
       <div class="ie-variant-popover" role="menu" aria-label="Emoji variants"></div>
+      <div class="ie-skin-menu" role="menu" aria-label="Global skin tone"></div>
       <div class="ie-touch-ghost" aria-hidden="true"></div>
     `;
 
@@ -785,6 +799,7 @@ export class InputEmojiElement extends BaseHTMLElement {
       previewName: this._shadow.querySelector(".ie-preview-name"),
       previewMeta: this._shadow.querySelector(".ie-preview-meta"),
       skinBar: this._shadow.querySelector(".ie-skin-bar"),
+      skinMenu: this._shadow.querySelector(".ie-skin-menu"),
       touchGhost: this._shadow.querySelector(".ie-touch-ghost"),
       input: null,
       triggerBtn: null,
@@ -1046,6 +1061,8 @@ export class InputEmojiElement extends BaseHTMLElement {
       if (this.position !== "floating") return;
       if (e.target.closest("button")) return;
       e.preventDefault();
+      this._closeVariantPopover();
+      this._closeSkinMenu();
 
       const drawerRect = this._els.drawer.getBoundingClientRect();
       const startX = e.clientX;
@@ -1138,6 +1155,13 @@ export class InputEmojiElement extends BaseHTMLElement {
       ) {
         this._closeVariantPopover();
       }
+      if (
+        this._els.skinMenu.classList.contains("open") &&
+        !path.includes(this._els.skinMenu) &&
+        !path.includes(this._els.skinBar)
+      ) {
+        this._closeSkinMenu();
+      }
       return;
     }
     this.close();
@@ -1145,6 +1169,10 @@ export class InputEmojiElement extends BaseHTMLElement {
 
   _handleDocumentKeydown(e) {
     if (e.key === "Escape" && this._isOpen) {
+      if (this._els.skinMenu.classList.contains("open")) {
+        this._closeSkinMenu();
+        return;
+      }
       if (this._els.variantPopover.classList.contains("open")) {
         this._closeVariantPopover();
         return;
@@ -1159,6 +1187,8 @@ export class InputEmojiElement extends BaseHTMLElement {
   }
 
   _handleWindowResize() {
+    this._closeVariantPopover();
+    this._closeSkinMenu();
     if (this._isOpen && this.position === "floating") {
       this._positionFloatingDrawer(false);
     }
@@ -1363,29 +1393,92 @@ export class InputEmojiElement extends BaseHTMLElement {
     const bar = this._els.skinBar;
     bar.innerHTML = "";
     const locked = this.isSkinToneLocked;
+    const current = SKIN_TONES[this._skinTone] || SKIN_TONES[0];
+
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "ie-skin-trigger";
+    trigger.disabled = locked;
+    trigger.setAttribute("aria-haspopup", "menu");
+    trigger.setAttribute("aria-expanded", String(this._els.skinMenu?.classList.contains("open") || false));
+    trigger.setAttribute(
+      "aria-label",
+      locked ? `Skin tone: ${current.label} (locked)` : `Skin tone: ${current.label}`
+    );
+    trigger.title = locked
+      ? `Global skin tone: ${current.label} (locked)`
+      : `Global skin tone: ${current.label}`;
+
+    const iconSvg = locked
+      ? '<svg class="ie-skin-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>'
+      : '<svg class="ie-skin-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>';
+
+    trigger.innerHTML = `<span class="ie-skin-swatch" style="background:${current.swatch}"></span>${iconSvg}`;
+
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (locked) return;
+      if (this._els.skinMenu.classList.contains("open")) {
+        this._closeSkinMenu();
+      } else {
+        this._openSkinMenu(trigger);
+      }
+    });
+
+    bar.appendChild(trigger);
+    this._els.skinTrigger = trigger;
+  }
+
+  _openSkinMenu(anchorBtn) {
+    this._closeVariantPopover();
+    const menu = this._els.skinMenu;
+    menu.innerHTML = "";
 
     for (const tone of SKIN_TONES) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "ie-skin-dot";
-      btn.style.backgroundColor = tone.swatch;
-      btn.setAttribute("aria-label", `${tone.label} skin tone`);
-      btn.setAttribute("title", locked ? `${tone.label} (locked)` : tone.label);
-      btn.setAttribute("aria-pressed", String(this._skinTone === tone.index));
-      btn.disabled = locked;
-      btn.addEventListener("click", () => {
+      const selected = tone.index === this._skinTone;
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "ie-skin-option";
+      item.setAttribute("role", "menuitemradio");
+      item.setAttribute("aria-checked", String(selected));
+      item.innerHTML = `
+        <span class="ie-skin-swatch" style="background:${tone.swatch}"></span>
+        <span class="ie-skin-option-label">${tone.label}</span>
+        <svg class="ie-skin-check" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      `;
+      item.addEventListener("click", (e) => {
+        e.stopPropagation();
         this.setSkinTone(tone.index);
+        this._closeSkinMenu();
+        this._els.skinTrigger?.focus();
       });
-      bar.appendChild(btn);
+      menu.appendChild(item);
     }
 
-    if (locked) {
-      const badge = document.createElement("span");
-      badge.className = "ie-skin-locked-badge";
-      badge.title = "Default skin tone is locked";
-      badge.textContent = "🔒";
-      bar.appendChild(badge);
-    }
+    menu.classList.add("open");
+    anchorBtn.setAttribute("aria-expanded", "true");
+
+    const rect = anchorBtn.getBoundingClientRect();
+    const menuRect = menu.getBoundingClientRect();
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+
+    const aboveTop = rect.top - menuRect.height - 8;
+    const belowTop = rect.bottom + 8;
+    const top =
+      aboveTop >= 8
+        ? aboveTop
+        : Math.min(belowTop, Math.max(8, vh - menuRect.height - 8));
+    const rightAlignedLeft = rect.right - menuRect.width;
+    const left = Math.max(8, Math.min(rightAlignedLeft, vw - menuRect.width - 8));
+
+    menu.style.top = `${Math.round(top)}px`;
+    menu.style.left = `${Math.round(left)}px`;
+  }
+
+  _closeSkinMenu() {
+    this._els.skinMenu?.classList.remove("open");
+    this._els.skinTrigger?.setAttribute("aria-expanded", "false");
   }
 
   _renderEmojiGrid() {
@@ -1626,13 +1719,9 @@ export class InputEmojiElement extends BaseHTMLElement {
   /* ---------- Variant Popover ---------- */
 
   _openVariantPopover(anchorBtn, entry) {
+    this._closeSkinMenu();
     const pop = this._els.variantPopover;
     pop.innerHTML = "";
-
-    const header = document.createElement("div");
-    header.className = "ie-variant-header";
-    header.innerHTML = `<span>${entry.name || "Variants"}</span><span class="ie-variant-sub">this emoji only</span>`;
-    pop.appendChild(header);
 
     const list = document.createElement("div");
     list.className = "ie-variant-list";
@@ -1648,7 +1737,6 @@ export class InputEmojiElement extends BaseHTMLElement {
       vBtn.addEventListener("click", (e) => {
         e.stopPropagation();
         this._closeVariantPopover();
-        // Inserts ONLY this variant without altering global skinTone!
         this._selectEmoji(entry, vGlyph, e);
       });
       list.appendChild(vBtn);
@@ -1845,6 +1933,7 @@ export class InputEmojiElement extends BaseHTMLElement {
   }
 
   _updatePreview(entry, explicitGlyph = null) {
+    this._lastPreview = entry ? { entry, glyph: explicitGlyph } : null;
     if (!entry) {
       const nativeHint = getNativeEmojiShortcutHint();
       const shortcutHint = this.isShortcutEnabled
@@ -1862,13 +1951,7 @@ export class InputEmojiElement extends BaseHTMLElement {
     const parts = [];
     if (entry.slug) parts.push(`:${entry.slug}:`);
     if (entry.emoticon) parts.push(entry.emoticon);
-    const hasVariants =
-      !this.isSkinToneLocked &&
-      Array.isArray(entry.variant) &&
-      entry.variant.length > 1;
-    if (hasVariants) {
-      parts.push("hold or click corner for tones");
-    } else if (entry.unicode) {
+    if (this.showUnicode && entry.unicode) {
       const codeStr = Array.isArray(entry.unicode) ? entry.unicode.join(" ") : entry.unicode;
       if (codeStr) parts.push(codeStr);
     }

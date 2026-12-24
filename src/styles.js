@@ -638,15 +638,13 @@ export const SHADOW_STYLES = `
   font-size: 13.5px;
 }
 
-/* ---------- Variant Popover (Viewport-Fixed — Zero Clipping) ---------- */
+/* ---------- Variant Popover (Viewport-Fixed — Minimal & Zero Clipping) ---------- */
 .ie-variant-popover {
   position: fixed;
   z-index: calc(var(--ie-z-index) + 6);
   display: none;
-  flex-direction: column;
-  gap: 6px;
-  max-width: min(292px, calc(100vw - 16px));
-  padding: 8px;
+  max-width: min(276px, calc(100vw - 16px));
+  padding: 6px;
   background: var(--ie-bg);
   color: var(--ie-text);
   border: 1px solid var(--ie-border);
@@ -656,25 +654,7 @@ export const SHADOW_STYLES = `
 }
 
 .ie-variant-popover.open {
-  display: flex;
-}
-
-.ie-variant-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 0 4px 4px;
-  border-bottom: 1px solid var(--ie-border);
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--ie-text);
-}
-
-.ie-variant-sub {
-  font-weight: 500;
-  color: var(--ie-muted);
-  white-space: nowrap;
+  display: block;
 }
 
 .ie-variant-list {
@@ -764,45 +744,116 @@ export const SHADOW_STYLES = `
 .ie-skin-bar {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 6px;
   flex-shrink: 0;
 }
 
-.ie-skin-dot {
-  width: 17px;
-  height: 17px;
-  border-radius: 999px;
-  border: 2px solid transparent;
-  cursor: pointer;
-  padding: 0;
-  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
-}
-
-.ie-skin-dot:hover:not(:disabled) {
-  transform: scale(1.14);
-}
-
-.ie-skin-dot:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 2px var(--ie-accent);
-}
-
-.ie-skin-dot[aria-pressed="true"] {
-  border-color: var(--ie-accent);
-  box-shadow: 0 0 0 1.5px var(--ie-bg) inset;
-  transform: scale(1.1);
-}
-
-.ie-skin-dot:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
-}
-
-.ie-skin-locked-badge {
-  font-size: 11px;
+.ie-skin-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 8px;
+  border: 1px solid var(--ie-border);
+  background: var(--ie-bg);
   color: var(--ie-muted);
-  margin-left: 2px;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ie-skin-trigger:hover:not(:disabled) {
+  background: var(--ie-surface-hover);
+  color: var(--ie-text);
+}
+
+.ie-skin-trigger:focus-visible,
+.ie-skin-trigger[aria-expanded="true"] {
+  outline: none;
+  border-color: var(--ie-accent);
+  color: var(--ie-text);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ie-accent) 22%, transparent);
+}
+
+.ie-skin-trigger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ie-skin-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.32);
+  flex-shrink: 0;
+}
+
+.ie-skin-chevron {
+  transition: transform 0.15s ease;
+}
+
+.ie-skin-trigger[aria-expanded="true"] .ie-skin-chevron {
+  transform: rotate(180deg);
+}
+
+/* ---------- Skin Tone Popover Menu (Viewport-Fixed — Zero Clipping) ---------- */
+.ie-skin-menu {
+  position: fixed;
+  z-index: calc(var(--ie-z-index) + 6);
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 156px;
+  padding: 5px;
+  background: var(--ie-bg);
+  color: var(--ie-text);
+  border: 1px solid var(--ie-border);
+  border-radius: 10px;
+  box-shadow: var(--ie-shadow);
+  font-family: var(--ie-font-family);
+  animation: ie-pop-in 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.ie-skin-menu.open {
+  display: flex;
+}
+
+.ie-skin-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ie-text);
+  font-family: var(--ie-font-family);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+
+.ie-skin-option:hover,
+.ie-skin-option:focus-visible {
+  outline: none;
+  background: var(--ie-surface-hover);
+}
+
+.ie-skin-option-label {
+  flex: 1;
+  white-space: nowrap;
+}
+
+.ie-skin-check {
+  opacity: 0;
+  color: var(--ie-accent);
+  flex-shrink: 0;
+}
+
+.ie-skin-option[aria-checked="true"] .ie-skin-check {
+  opacity: 1;
 }
 
 /* ---------- Touch Drag Floating Ghost ---------- */
