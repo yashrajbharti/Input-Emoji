@@ -1,19 +1,19 @@
 export const SHADOW_STYLES = `
 :host {
-  --ie-accent: #3b82f6;
+  --ie-accent: #18181b;
   --ie-bg: #ffffff;
-  --ie-surface: #f8fafc;
-  --ie-surface-hover: #eef2f7;
-  --ie-border: #e2e8f0;
-  --ie-text: #0f172a;
-  --ie-muted: #64748b;
-  --ie-shadow: 0 20px 50px -12px rgba(15, 23, 42, 0.22), 0 4px 16px -4px rgba(15, 23, 42, 0.1);
-  --ie-radius: 14px;
-  --ie-font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --ie-emoji-size: 26px;
-  --ie-cell-size: 40px;
-  --ie-drawer-width: 356px;
-  --ie-drawer-height: 410px;
+  --ie-surface: #fafafa;
+  --ie-surface-hover: #f4f4f5;
+  --ie-border: #e4e4e7;
+  --ie-text: #09090b;
+  --ie-muted: #71717a;
+  --ie-shadow: 0 10px 38px -10px rgba(9, 9, 11, 0.16), 0 4px 14px -4px rgba(9, 9, 11, 0.08);
+  --ie-radius: 12px;
+  --ie-font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ie-emoji-size: 24px;
+  --ie-cell-size: 38px;
+  --ie-drawer-width: 368px;
+  --ie-drawer-height: 424px;
   --ie-z-index: 9999;
 
   display: inline-block;
@@ -22,32 +22,34 @@ export const SHADOW_STYLES = `
   color: var(--ie-text);
   box-sizing: border-box;
   vertical-align: middle;
+  overflow: visible;
 }
 
 :host([data-theme="dark"]) {
-  --ie-bg: #18181b;
-  --ie-surface: #27272a;
-  --ie-surface-hover: #3f3f46;
-  --ie-border: #3f3f46;
+  --ie-accent: #fafafa;
+  --ie-bg: #09090b;
+  --ie-surface: #121215;
+  --ie-surface-hover: #27272a;
+  --ie-border: #27272a;
   --ie-text: #fafafa;
   --ie-muted: #a1a1aa;
-  --ie-shadow: 0 24px 54px -12px rgba(0, 0, 0, 0.65), 0 6px 20px -6px rgba(0, 0, 0, 0.45);
+  --ie-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.72), 0 6px 20px -6px rgba(0, 0, 0, 0.5);
 }
 
 :host([data-size="sm"]) {
-  --ie-emoji-size: 20px;
+  --ie-emoji-size: 19px;
   --ie-cell-size: 32px;
 }
 :host([data-size="md"]) {
-  --ie-emoji-size: 26px;
-  --ie-cell-size: 40px;
+  --ie-emoji-size: 24px;
+  --ie-cell-size: 38px;
 }
 :host([data-size="lg"]) {
-  --ie-emoji-size: 32px;
-  --ie-cell-size: 48px;
+  --ie-emoji-size: 30px;
+  --ie-cell-size: 46px;
 }
 :host([data-size="xl"]) {
-  --ie-emoji-size: 40px;
+  --ie-emoji-size: 38px;
   --ie-cell-size: 56px;
 }
 
@@ -62,6 +64,7 @@ export const SHADOW_STYLES = `
   align-items: center;
   width: 100%;
   font-family: var(--ie-font-family);
+  overflow: visible;
 }
 
 .ie-input-shell {
@@ -69,18 +72,23 @@ export const SHADOW_STYLES = `
   align-items: center;
   gap: 6px;
   width: 100%;
-  min-width: 240px;
+  min-width: 220px;
   background: var(--ie-bg);
   color: var(--ie-text);
-  border: 1.5px solid var(--ie-border);
-  border-radius: 12px;
-  padding: 5px 8px 5px 12px;
-  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  border: 1px solid var(--ie-border);
+  border-radius: 10px;
+  padding: 4px 6px 4px 12px;
+  box-shadow: 0 1px 2px rgba(9, 9, 11, 0.04);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.ie-input-shell:hover:not(:focus-within) {
+  border-color: color-mix(in srgb, var(--ie-muted) 45%, var(--ie-border));
 }
 
 .ie-input-shell:focus-within {
   border-color: var(--ie-accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ie-accent) 18%, transparent);
+  box-shadow: 0 0 0 2px var(--ie-bg), 0 0 0 4px color-mix(in srgb, var(--ie-accent) 40%, transparent);
 }
 
 .ie-input {
@@ -91,9 +99,9 @@ export const SHADOW_STYLES = `
   background: transparent;
   color: var(--ie-text);
   font-family: var(--ie-font-family);
-  font-size: 15px;
-  line-height: 1.45;
-  padding: 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 5px 0;
 }
 
 .ie-input::placeholder {
@@ -101,7 +109,7 @@ export const SHADOW_STYLES = `
 }
 
 .ie-input:disabled {
-  opacity: 0.55;
+  opacity: 0.5;
   cursor: not-allowed;
 }
 
@@ -109,30 +117,32 @@ export const SHADOW_STYLES = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   border: 1px solid transparent;
-  border-radius: 9px;
+  border-radius: 7px;
   background: transparent;
   color: var(--ie-text);
-  font-size: 20px;
+  font-size: 18px;
   cursor: pointer;
   padding: 0;
   flex-shrink: 0;
-  transition: background-color 0.15s ease, transform 0.12s ease, border-color 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
   font-variant-emoji: emoji;
 }
 
 .ie-icon-btn:hover:not(:disabled) {
   background: var(--ie-surface-hover);
+  border-color: var(--ie-border);
 }
 
-.ie-icon-btn:active:not(:disabled) {
-  transform: scale(0.94);
+.ie-icon-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ie-accent);
 }
 
 .ie-icon-btn[aria-expanded="true"] {
-  background: color-mix(in srgb, var(--ie-accent) 16%, transparent);
+  background: color-mix(in srgb, var(--ie-accent) 14%, var(--ie-bg));
   border-color: color-mix(in srgb, var(--ie-accent) 45%, transparent);
 }
 
@@ -145,31 +155,34 @@ export const SHADOW_STYLES = `
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  height: 42px;
-  padding: 0 14px;
-  border-radius: 12px;
-  border: 1.5px solid var(--ie-border);
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 9px;
+  border: 1px solid var(--ie-border);
   background: var(--ie-bg);
   color: var(--ie-text);
   font-family: var(--ie-font-family);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 500;
   cursor: pointer;
+  box-shadow: 0 1px 2px rgba(9, 9, 11, 0.04);
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .ie-trigger-standalone:hover:not(:disabled) {
-  border-color: var(--ie-accent);
-  background: var(--ie-surface);
+  background: var(--ie-surface-hover);
+  border-color: color-mix(in srgb, var(--ie-muted) 45%, var(--ie-border));
 }
 
+.ie-trigger-standalone:focus-visible,
 .ie-trigger-standalone[aria-expanded="true"] {
+  outline: none;
   border-color: var(--ie-accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ie-accent) 18%, transparent);
+  box-shadow: 0 0 0 2px var(--ie-bg), 0 0 0 4px color-mix(in srgb, var(--ie-accent) 35%, transparent);
 }
 
 .ie-trigger-glyph {
-  font-size: 22px;
+  font-size: 19px;
   line-height: 1;
   font-variant-emoji: emoji;
 }
@@ -178,14 +191,14 @@ export const SHADOW_STYLES = `
 .ie-suggest {
   position: absolute;
   left: 0;
-  bottom: calc(100% + 6px);
-  min-width: 220px;
+  bottom: calc(100% + 8px);
+  min-width: 240px;
   max-width: 100%;
   background: var(--ie-bg);
   border: 1px solid var(--ie-border);
-  border-radius: 12px;
+  border-radius: 10px;
   box-shadow: var(--ie-shadow);
-  padding: 4px;
+  padding: 5px;
   z-index: calc(var(--ie-z-index) + 2);
   display: none;
 }
@@ -205,23 +218,26 @@ export const SHADOW_STYLES = `
   font-family: var(--ie-font-family);
   font-size: 13px;
   padding: 7px 10px;
-  border-radius: 8px;
+  border-radius: 7px;
   cursor: pointer;
   text-align: left;
+  transition: background-color 0.12s ease;
 }
 
 .ie-suggest-item:hover,
 .ie-suggest-item[aria-selected="true"] {
-  background: color-mix(in srgb, var(--ie-accent) 16%, transparent);
+  background: var(--ie-surface-hover);
 }
 
 .ie-suggest-emoji {
-  font-size: 20px;
+  font-size: 19px;
   line-height: 1;
 }
 
 .ie-suggest-code {
   font-weight: 600;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
   color: var(--ie-accent);
 }
 
@@ -258,7 +274,7 @@ export const SHADOW_STYLES = `
   width: min(var(--ie-drawer-width), calc(100vw - 16px));
   height: min(var(--ie-drawer-height), calc(100vh - 24px));
   border-radius: var(--ie-radius);
-  animation: ie-pop-in 0.16s cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: ie-pop-in 0.15s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 /* Fixed Bottom Drawer */
@@ -268,21 +284,21 @@ export const SHADOW_STYLES = `
   right: 0;
   bottom: 0;
   width: 100%;
-  height: min(380px, 54dvh);
-  border-radius: 18px 18px 0 0;
+  height: min(392px, 55dvh);
+  border-radius: 16px 16px 0 0;
   border-left: 0;
   border-right: 0;
   border-bottom: 0;
-  animation: ie-slide-up 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation: ie-slide-up 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @keyframes ie-pop-in {
-  from { opacity: 0; transform: translateY(6px) scale(0.98); }
+  from { opacity: 0; transform: translateY(5px) scale(0.985); }
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @keyframes ie-slide-up {
-  from { opacity: 0; transform: translateY(24px); }
+  from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -291,7 +307,7 @@ export const SHADOW_STYLES = `
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 7px 10px 4px;
+  padding: 8px 12px;
   background: var(--ie-surface);
   border-bottom: 1px solid var(--ie-border);
   cursor: grab;
@@ -313,14 +329,15 @@ export const SHADOW_STYLES = `
   gap: 6px;
   font-size: 12px;
   font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--ie-muted);
 }
 
 .ie-grip-pill {
-  width: 34px;
+  width: 36px;
   height: 4px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--ie-muted) 42%, transparent);
+  background: color-mix(in srgb, var(--ie-muted) 38%, transparent);
 }
 
 .ie-handle-actions {
@@ -333,29 +350,33 @@ export const SHADOW_STYLES = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 26px;
-  min-width: 26px;
-  padding: 0 6px;
-  border: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid transparent;
   border-radius: 7px;
   background: transparent;
   color: var(--ie-muted);
-  font-size: 13px;
   cursor: pointer;
-  transition: background-color 0.14s ease, color 0.14s ease;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 
 .ie-mini-btn:hover {
   background: var(--ie-surface-hover);
+  border-color: var(--ie-border);
   color: var(--ie-text);
+}
+
+.ie-mini-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ie-accent);
 }
 
 /* ---------- Search Row ---------- */
 .ie-search-row {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 10px 6px;
+  padding: 10px 12px 6px;
   background: var(--ie-bg);
   flex-shrink: 0;
 }
@@ -364,21 +385,28 @@ export const SHADOW_STYLES = `
   flex: 1;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   background: var(--ie-surface);
-  border: 1.5px solid var(--ie-border);
-  border-radius: 10px;
-  padding: 0 8px;
+  border: 1px solid var(--ie-border);
+  border-radius: 9px;
+  padding: 0 10px;
   height: 36px;
-  transition: border-color 0.15s ease;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.ie-search-box:hover:not(:focus-within) {
+  border-color: color-mix(in srgb, var(--ie-muted) 45%, var(--ie-border));
 }
 
 .ie-search-box:focus-within {
+  background: var(--ie-bg);
   border-color: var(--ie-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ie-accent) 20%, transparent);
 }
 
 .ie-search-icon {
-  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
   color: var(--ie-muted);
   flex-shrink: 0;
 }
@@ -398,15 +426,25 @@ export const SHADOW_STYLES = `
   color: var(--ie-muted);
 }
 
+/* Hide native browser search clear button so our custom button is consistent */
+.ie-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .ie-search-clear {
   border: 0;
   background: transparent;
   color: var(--ie-muted);
   cursor: pointer;
-  font-size: 14px;
-  padding: 2px 4px;
+  width: 22px;
+  height: 22px;
   border-radius: 6px;
   display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.12s ease, color 0.12s ease;
 }
 
 .ie-search-clear.visible {
@@ -418,12 +456,13 @@ export const SHADOW_STYLES = `
   color: var(--ie-text);
 }
 
-/* ---------- Category Tabs ---------- */
+/* ---------- Category Tabs (Zero-Clip Pill Bar) ---------- */
 .ie-tabs {
   display: flex;
   align-items: center;
-  gap: 2px;
-  padding: 2px 8px 6px;
+  gap: 4px;
+  padding: 6px 12px 8px;
+  background: var(--ie-bg);
   border-bottom: 1px solid var(--ie-border);
   overflow-x: auto;
   scrollbar-width: none;
@@ -441,13 +480,13 @@ export const SHADOW_STYLES = `
   justify-content: center;
   flex: 1 0 30px;
   height: 32px;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
-  font-size: 17px;
+  font-size: 16.5px;
   cursor: pointer;
   opacity: 0.78;
-  transition: opacity 0.14s ease, background-color 0.14s ease;
+  transition: opacity 0.14s ease, background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
   font-variant-emoji: emoji;
 }
 
@@ -456,51 +495,58 @@ export const SHADOW_STYLES = `
   background: var(--ie-surface-hover);
 }
 
+.ie-tab:focus-visible {
+  outline: none;
+  opacity: 1;
+  box-shadow: inset 0 0 0 2px var(--ie-accent);
+}
+
 .ie-tab[aria-selected="true"] {
   opacity: 1;
-  background: color-mix(in srgb, var(--ie-accent) 14%, transparent);
+  background: color-mix(in srgb, var(--ie-accent) 13%, var(--ie-surface));
+  border-color: color-mix(in srgb, var(--ie-accent) 36%, transparent);
 }
 
 .ie-tab[aria-selected="true"]::after {
   content: "";
   position: absolute;
-  left: 6px;
-  right: 6px;
-  bottom: -6px;
-  height: 2.5px;
+  left: 7px;
+  right: 7px;
+  bottom: 2px;
+  height: 2px;
   border-radius: 999px;
   background: var(--ie-accent);
 }
 
-/* ---------- Emoji Grid Body ---------- */
+/* ---------- Emoji Grid Body (Generous Gutters — Zero Hover Clipping) ---------- */
 .ie-body {
   flex: 1;
   overflow-y: auto;
-  padding: 6px 10px 10px;
+  padding: 8px 14px 14px;
+  background: var(--ie-bg);
   scroll-behavior: smooth;
   position: relative;
 }
 
 .ie-section-title {
   position: sticky;
-  top: -6px;
-  z-index: 2;
-  padding: 6px 2px 4px;
-  margin: 0;
-  font-size: 11.5px;
-  font-weight: 700;
+  top: -8px;
+  z-index: 3;
+  padding: 7px 4px 5px;
+  margin: 0 -4px 2px;
+  font-size: 11px;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: var(--ie-muted);
-  background: color-mix(in srgb, var(--ie-bg) 92%, transparent);
-  backdrop-filter: blur(6px);
+  background: var(--ie-bg);
 }
 
 .ie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(var(--ie-cell-size), 1fr));
-  gap: 2px;
-  margin-bottom: 10px;
+  gap: 4px;
+  padding: 4px 2px 10px;
 }
 
 .ie-emoji-btn {
@@ -510,27 +556,31 @@ export const SHADOW_STYLES = `
   justify-content: center;
   width: 100%;
   height: var(--ie-cell-size);
-  border: 0;
-  border-radius: 9px;
+  border: 1px solid transparent;
+  border-radius: 8px;
   background: transparent;
   font-size: var(--ie-emoji-size);
   line-height: 1;
   cursor: pointer;
   padding: 0;
-  transition: background-color 0.1s ease, transform 0.1s ease;
+  transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
   font-variant-emoji: emoji;
   touch-action: pan-y;
 }
 
-.ie-emoji-btn:hover,
-.ie-emoji-btn:focus-visible {
+.ie-emoji-btn:hover {
+  z-index: 1;
   background: var(--ie-surface-hover);
-  transform: scale(1.14);
-  outline: none;
+  border-color: var(--ie-border);
+  transform: scale(1.06);
 }
 
 .ie-emoji-btn:focus-visible {
-  box-shadow: inset 0 0 0 2px var(--ie-accent);
+  z-index: 2;
+  outline: none;
+  background: var(--ie-surface-hover);
+  border-color: var(--ie-accent);
+  box-shadow: inset 0 0 0 1px var(--ie-accent);
 }
 
 .ie-emoji-btn.has-variants::after {
@@ -547,7 +597,7 @@ export const SHADOW_STYLES = `
 
 .ie-empty {
   text-align: center;
-  padding: 36px 16px;
+  padding: 40px 16px;
   color: var(--ie-muted);
   font-size: 13.5px;
 }
@@ -558,9 +608,9 @@ export const SHADOW_STYLES = `
   z-index: 20;
   display: none;
   flex-wrap: wrap;
-  gap: 2px;
-  max-width: 264px;
-  padding: 6px;
+  gap: 4px;
+  max-width: 276px;
+  padding: 8px;
   background: var(--ie-bg);
   border: 1px solid var(--ie-border);
   border-radius: 12px;
@@ -574,20 +624,22 @@ export const SHADOW_STYLES = `
 .ie-variant-btn {
   width: 38px;
   height: 38px;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
-  font-size: 24px;
+  font-size: 23px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-variant-emoji: emoji;
+  transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.12s ease;
 }
 
 .ie-variant-btn:hover {
   background: var(--ie-surface-hover);
-  transform: scale(1.12);
+  border-color: var(--ie-border);
+  transform: scale(1.06);
 }
 
 /* ---------- Footer: Preview + Skin Tone Selector ---------- */
@@ -596,17 +648,17 @@ export const SHADOW_STYLES = `
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 7px 10px;
+  padding: 8px 12px;
   background: var(--ie-surface);
   border-top: 1px solid var(--ie-border);
   flex-shrink: 0;
-  min-height: 44px;
+  min-height: 48px;
 }
 
 .ie-preview {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
   min-width: 0;
   flex: 1;
 }
@@ -635,6 +687,7 @@ export const SHADOW_STYLES = `
 
 .ie-preview-meta {
   font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   color: var(--ie-muted);
   overflow: hidden;
   text-overflow: ellipsis;
@@ -644,7 +697,8 @@ export const SHADOW_STYLES = `
 .ie-skin-bar {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
+  padding: 4px 6px;
   flex-shrink: 0;
 }
 
@@ -655,17 +709,22 @@ export const SHADOW_STYLES = `
   border: 2px solid transparent;
   cursor: pointer;
   padding: 0;
-  transition: transform 0.12s ease, border-color 0.12s ease;
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
 }
 
 .ie-skin-dot:hover:not(:disabled) {
-  transform: scale(1.18);
+  transform: scale(1.14);
+}
+
+.ie-skin-dot:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ie-accent);
 }
 
 .ie-skin-dot[aria-pressed="true"] {
   border-color: var(--ie-accent);
   box-shadow: 0 0 0 1.5px var(--ie-bg) inset;
-  transform: scale(1.15);
+  transform: scale(1.1);
 }
 
 .ie-skin-dot:disabled {

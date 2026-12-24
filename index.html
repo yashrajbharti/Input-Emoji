@@ -1,233 +1,469 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Input-Emoji — Cross-Platform &lt;input-emoji&gt; Web Component</title>
+    <title>input-emoji — Cross-Platform Web Component</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header class="hero">
-      <div class="hero-badge">Zero-Dependency Web Component · 1,890 Emojis</div>
-      <h1>&lt;input-emoji&gt;</h1>
-      <p class="hero-sub">
-        Cross-platform customizable emoji input &amp; drawer with floating/fixed modes,
-        live <code>:shortcode:</code> &amp; <code>:D</code> conversion, skin tones, LRU cache,
-        pluggable storage, custom shortcuts, and touch drag &amp; drop.
-      </p>
-    </header>
-
-    <main class="layout">
-      <!-- Interactive Playground Card -->
-      <section class="card playground-card">
-        <div class="card-header">
-          <h2>Interactive Playground</h2>
-          <div class="pill-group">
-            <button type="button" class="btn-secondary" id="btn-open">open()</button>
-            <button type="button" class="btn-secondary" id="btn-focus">focus()</button>
-            <button type="button" class="btn-secondary" id="btn-clear-recent">Clear LRU</button>
-          </div>
+    <!-- Sticky Top Bar -->
+    <nav class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">☺</span>
+          <span class="brand-name">input-emoji</span>
+          <span class="badge badge-outline">v1.0.0</span>
         </div>
 
-        <div class="stage">
-          <input-emoji
-            id="demo-picker"
-            emojiDrawerWithInput
-            floating
-            accent-color="#3b82f6"
-            theme-color="light"
-            size="md"
-            isShortCut
-            shortcut="ctrl+e"
-            placeholder="Try typing :balloon:, :rose:, :D  or open the drawer (Ctrl+E)..."
-          ></input-emoji>
-
-          <p class="hint">
-            Tip: Type <code>:balloon:</code>, <code>:rose:</code>, <code>:smiley:</code>, or
-            <code>:D </code> in <strong>emojiDrawerWithInput</strong> mode. Right-click or long-press
-            hand/people emojis like 👍 for variants, or drag emojis to the drop zone below.
-          </p>
+        <div class="topbar-meta">
+          <span class="badge badge-subtle">1,890 emojis</span>
+          <span class="badge badge-subtle">0 runtime deps</span>
+          <button
+            type="button"
+            class="btn btn-outline btn-icon"
+            id="btn-page-theme"
+            title="Toggle page light/dark theme"
+            aria-label="Toggle page theme"
+          >
+            <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
         </div>
+      </div>
+    </nav>
 
-        <div class="controls-grid">
-          <label class="control">
-            <span>Input Mode</span>
-            <select id="ctrl-mode">
-              <option value="emojiDrawerWithInput" selected>emojiDrawerWithInput (Emoji + Keyboard)</option>
-              <option value="emojiDrawerWithIcon">emojiDrawerWithIcon (Just Emoji)</option>
-              <option value="emojiDrawerFunction">emojiDrawerFunction (Only Functions)</option>
-            </select>
-          </label>
+    <div class="container">
+      <!-- Hero -->
+      <header class="hero">
+        <div class="hero-kicker">
+          <span class="kicker-dot" aria-hidden="true"></span>
+          Shadow DOM Web Component · Framework-Agnostic
+        </div>
+        <h1>Customizable <code>&lt;input-emoji&gt;</code></h1>
+        <p class="hero-desc">
+          Floating draggable or fixed bottom emoji drawer with live <code>:shortcode:</code> and
+          <code>:D</code> conversion, skin-tone variants, LRU frequently-used cache, pluggable
+          storage, custom shortcuts, and desktop + touch drag &amp; drop.
+        </p>
+      </header>
 
-          <label class="control">
-            <span>Drawer Position</span>
-            <select id="ctrl-position">
-              <option value="floating" selected>floating (Draggable)</option>
-              <option value="fixed">fixed (Bottom Sheet)</option>
-            </select>
-          </label>
-
-          <label class="control">
-            <span>Theme Color</span>
-            <select id="ctrl-theme">
-              <option value="light" selected>light</option>
-              <option value="dark">dark</option>
-              <option value="auto">auto (System)</option>
-              <option value="#1e1b4b">Custom Midnight (#1e1b4b)</option>
-              <option value="#fffbeb">Custom Warm (#fffbeb)</option>
-            </select>
-          </label>
-
-          <label class="control">
-            <span>Emoji Size</span>
-            <select id="ctrl-size">
-              <option value="sm">sm (Compact)</option>
-              <option value="md" selected>md (Default)</option>
-              <option value="lg">lg (Large)</option>
-              <option value="xl">xl (Extra Large)</option>
-            </select>
-          </label>
-
-          <label class="control">
-            <span>Accent Color</span>
-            <div class="color-row">
-              <input type="color" id="ctrl-accent" value="#3b82f6" />
-              <span id="ctrl-accent-val">#3b82f6</span>
+      <!-- Main Workspace -->
+      <main class="workspace">
+        <!-- Left Column: Interactive Playground -->
+        <section class="card playground-card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Interactive Playground</h2>
+              <p class="card-sub">Configure attributes live and test every component interaction.</p>
             </div>
-          </label>
-
-          <label class="control">
-            <span>Font Color</span>
-            <div class="color-row">
-              <input type="color" id="ctrl-font-color" value="#0f172a" />
-              <button type="button" class="btn-tiny" id="btn-reset-font-color">Auto</button>
+            <div class="btn-row">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-open">open()</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-focus">focus()</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-recent">Clear LRU</button>
             </div>
-          </label>
-
-          <label class="control">
-            <span>Typography</span>
-            <select id="ctrl-typography">
-              <option value="" selected>System Sans</option>
-              <option value="'Georgia', serif">Georgia Serif</option>
-              <option value="'SF Mono', ui-monospace, monospace">Monospace</option>
-              <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
-            </select>
-          </label>
-
-          <label class="control">
-            <span>Default Skin Tone</span>
-            <select id="ctrl-skin">
-              <option value="0" selected>0 — Default</option>
-              <option value="1">1 — Light 🏻 (👍🏻)</option>
-              <option value="2">2 — Medium-Light 🏼 (👍🏼)</option>
-              <option value="3">3 — Medium 🏽 (👍🏽)</option>
-              <option value="4">4 — Medium-Dark 🏾 (👍🏾)</option>
-              <option value="5">5 — Dark 🏿 (👍🏿)</option>
-            </select>
-          </label>
-
-          <label class="control">
-            <span>Shortcut Key</span>
-            <input type="text" id="ctrl-shortcut" value="ctrl+e" placeholder="e.g. ctrl+e, alt+e" />
-          </label>
-
-          <div class="control toggles-col">
-            <label class="checkbox-row">
-              <input type="checkbox" id="ctrl-shortcut-enabled" checked />
-              <span>Enable Shortcut (<code>isShortCut</code>)</span>
-            </label>
-            <label class="checkbox-row">
-              <input type="checkbox" id="ctrl-lock-skin" />
-              <span>Lock Skin Tone (<code>lock-skin-tone</code>)</span>
-            </label>
-            <label class="checkbox-row">
-              <input type="checkbox" id="ctrl-persist" />
-              <span>Opt-in <code>localStorage</code> Adapter</span>
-            </label>
           </div>
-        </div>
-      </section>
 
-      <!-- Live Inspector & Drag/Drop Sandbox -->
-      <section class="side-stack">
-        <div class="card">
-          <div class="card-header">
-            <h2>Drag &amp; Drop Target</h2>
-            <span class="tag">Desktop &amp; Touch</span>
-          </div>
-          <textarea
-            id="drop-target"
-            class="drop-textarea"
-            rows="3"
-            placeholder="Drag any emoji from the drawer and drop it here..."
-          ></textarea>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <h2>Frequently Used (LRU Cache)</h2>
-            <span class="tag" id="storage-mode-tag">In-Memory</span>
-          </div>
-          <div id="lru-preview" class="lru-chips">No emojis selected yet.</div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <h2>Selected Emoji JSON</h2>
-            <span class="tag">emoji-select</span>
-          </div>
-          <pre id="json-inspector" class="code-box">// Pick an emoji to inspect its structured JSON payload</pre>
-        </div>
-      </section>
-
-      <!-- Mode Examples -->
-      <section class="card full-span">
-        <div class="card-header">
-          <h2>All 3 Modes in Action</h2>
-        </div>
-        <div class="modes-grid">
-          <div class="mode-box">
-            <h3>1. Icon Only (<code>emojiDrawerWithIcon</code>)</h3>
-            <p>Bound to an external input via <code>target="#external-msg"</code>:</p>
-            <div class="inline-demo">
-              <input id="external-msg" class="plain-input" type="text" placeholder="External input..." />
+          <!-- Live Component Stage -->
+          <div class="stage">
+            <div class="stage-picker">
               <input-emoji
-                emojiDrawerWithIcon
+                id="demo-picker"
+                emojiDrawerWithInput
                 floating
-                target="#external-msg"
-                accent-color="#10b981"
-                label="Pick"
+                accent-color="#3b82f6"
+                theme-color="light"
+                size="md"
+                isShortCut
+                shortcut="ctrl+e"
+                placeholder="Type :balloon:, :rose:, :D  or press Ctrl+E..."
               ></input-emoji>
             </div>
-          </div>
-
-          <div class="mode-box">
-            <h3>2. Functional API (<code>createEmojiDrawer()</code>)</h3>
-            <p>Zero markup required — summon a programmatic drawer from JavaScript:</p>
-            <div class="inline-demo">
-              <button type="button" class="btn-primary" id="btn-fn-drawer">
-                Launch Functional Drawer
-              </button>
-              <span id="fn-result" class="fn-result">Picked: —</span>
+            <div class="stage-hints">
+              <span class="hint-pill">Try <code>:balloon:</code></span>
+              <span class="hint-pill">Try <code>:rose:</code></span>
+              <span class="hint-pill">Try <code>:D </code></span>
+              <span class="hint-pill">Right-click 👍 for variants</span>
+              <span class="hint-pill">Drag emojis to drop zone</span>
             </div>
           </div>
 
-          <div class="mode-box">
-            <h3>3. Pure Helper Functions</h3>
-            <p>Use <code>convertShortcodes()</code> and <code>convertEmoticons()</code> standalone:</p>
-            <div class="inline-demo">
+          <div class="separator"></div>
+
+          <!-- Configuration Controls (Custom shadcn Selects + Inputs + Switches) -->
+          <div class="controls-grid">
+            <div class="field">
+              <span class="field-label" id="lbl-mode">Input Mode</span>
+              <div class="ui-select" id="select-mode" data-value="emojiDrawerWithInput">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-mode">
+                  <span class="ui-select-value">Input + Drawer</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-mode">
+                  <button type="button" class="ui-select-option" role="option" data-value="emojiDrawerWithInput" aria-selected="true">
+                    <span class="opt-main">Input + Drawer</span>
+                    <span class="opt-sub">emojiDrawerWithInput</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="emojiDrawerWithIcon" aria-selected="false">
+                    <span class="opt-main">Icon Trigger</span>
+                    <span class="opt-sub">emojiDrawerWithIcon</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="emojiDrawerFunction" aria-selected="false">
+                    <span class="opt-main">Function Only</span>
+                    <span class="opt-sub">emojiDrawerFunction</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-position">Drawer Position</span>
+              <div class="ui-select" id="select-position" data-value="floating">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-position">
+                  <span class="ui-select-value">Floating (Draggable)</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-position">
+                  <button type="button" class="ui-select-option" role="option" data-value="floating" aria-selected="true">
+                    <span class="opt-main">Floating (Draggable)</span>
+                    <span class="opt-sub">floating</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="fixed" aria-selected="false">
+                    <span class="opt-main">Fixed Bottom Sheet</span>
+                    <span class="opt-sub">fixed</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-theme">Theme Color</span>
+              <div class="ui-select" id="select-theme" data-value="light">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-theme">
+                  <span class="ui-select-value">Light</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-theme">
+                  <button type="button" class="ui-select-option" role="option" data-value="light" aria-selected="true">
+                    <span class="opt-swatch" style="background:#ffffff;border-color:#d4d4d8"></span>
+                    <span class="opt-main">Light</span>
+                    <span class="opt-sub">light</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="dark" aria-selected="false">
+                    <span class="opt-swatch" style="background:#09090b;border-color:#3f3f46"></span>
+                    <span class="opt-main">Dark</span>
+                    <span class="opt-sub">dark</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="auto" aria-selected="false">
+                    <span class="opt-swatch" style="background:linear-gradient(135deg,#ffffff 50%,#18181b 50%);border-color:#a1a1aa"></span>
+                    <span class="opt-main">Auto (System)</span>
+                    <span class="opt-sub">auto</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="#1e1b4b" aria-selected="false">
+                    <span class="opt-swatch" style="background:#1e1b4b;border-color:#4338ca"></span>
+                    <span class="opt-main">Midnight Indigo</span>
+                    <span class="opt-sub">#1e1b4b</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="#fffbeb" aria-selected="false">
+                    <span class="opt-swatch" style="background:#fffbeb;border-color:#fcd34d"></span>
+                    <span class="opt-main">Warm Paper</span>
+                    <span class="opt-sub">#fffbeb</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-size">Emoji Size</span>
+              <div class="ui-select" id="select-size" data-value="md">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-size">
+                  <span class="ui-select-value">Medium (Default)</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-size">
+                  <button type="button" class="ui-select-option" role="option" data-value="sm" aria-selected="false">
+                    <span class="opt-main">Small (Compact)</span>
+                    <span class="opt-sub">sm</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="md" aria-selected="true">
+                    <span class="opt-main">Medium (Default)</span>
+                    <span class="opt-sub">md</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="lg" aria-selected="false">
+                    <span class="opt-main">Large</span>
+                    <span class="opt-sub">lg</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="xl" aria-selected="false">
+                    <span class="opt-main">Extra Large</span>
+                    <span class="opt-sub">xl</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-typography">Typography</span>
+              <div class="ui-select" id="select-typography" data-value="">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-typography">
+                  <span class="ui-select-value">System Sans</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-typography">
+                  <button type="button" class="ui-select-option" role="option" data-value="" aria-selected="true">
+                    <span class="opt-main">System Sans</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="Georgia, serif" aria-selected="false">
+                    <span class="opt-main" style="font-family:Georgia,serif">Georgia Serif</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="ui-monospace, SFMono-Regular, Menlo, monospace" aria-selected="false">
+                    <span class="opt-main" style="font-family:ui-monospace,monospace">Monospace</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="'Trebuchet MS', sans-serif" aria-selected="false">
+                    <span class="opt-main" style="font-family:'Trebuchet MS',sans-serif">Trebuchet MS</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-skin">Default Skin Tone</span>
+              <div class="ui-select" id="select-skin" data-value="0">
+                <button type="button" class="ui-select-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-skin">
+                  <span class="ui-select-value">👍 Default</span>
+                  <svg class="ui-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="ui-select-menu" role="listbox" aria-labelledby="lbl-skin">
+                  <button type="button" class="ui-select-option" role="option" data-value="0" aria-selected="true">
+                    <span class="opt-main">👍 Default</span>
+                    <span class="opt-sub">0</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="1" aria-selected="false">
+                    <span class="opt-main">👍🏻 Light</span>
+                    <span class="opt-sub">1</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="2" aria-selected="false">
+                    <span class="opt-main">👍🏼 Medium-Light</span>
+                    <span class="opt-sub">2</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="3" aria-selected="false">
+                    <span class="opt-main">👍🏽 Medium</span>
+                    <span class="opt-sub">3</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="4" aria-selected="false">
+                    <span class="opt-main">👍🏾 Medium-Dark</span>
+                    <span class="opt-sub">4</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                  <button type="button" class="ui-select-option" role="option" data-value="5" aria-selected="false">
+                    <span class="opt-main">👍🏿 Dark</span>
+                    <span class="opt-sub">5</span>
+                    <svg class="opt-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Accent Color</span>
+              <div class="swatch-bar" id="accent-swatches">
+                <button type="button" class="swatch-btn active" data-color="#3b82f6" style="--sw:#3b82f6" title="Blue" aria-label="Blue accent"></button>
+                <button type="button" class="swatch-btn" data-color="#8b5cf6" style="--sw:#8b5cf6" title="Violet" aria-label="Violet accent"></button>
+                <button type="button" class="swatch-btn" data-color="#10b981" style="--sw:#10b981" title="Emerald" aria-label="Emerald accent"></button>
+                <button type="button" class="swatch-btn" data-color="#f43f5e" style="--sw:#f43f5e" title="Rose" aria-label="Rose accent"></button>
+                <button type="button" class="swatch-btn" data-color="#f59e0b" style="--sw:#f59e0b" title="Amber" aria-label="Amber accent"></button>
+                <label class="color-custom-btn" title="Custom accent color">
+                  <input type="color" id="ctrl-accent" value="#3b82f6" aria-label="Custom accent color" />
+                  <span id="ctrl-accent-val">#3b82f6</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Font Color</span>
+              <div class="inline-field">
+                <label class="color-custom-btn color-wide">
+                  <input type="color" id="ctrl-font-color" value="#09090b" aria-label="Custom font color" />
+                  <span id="ctrl-font-val">Auto</span>
+                </label>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-reset-font-color">Reset</button>
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label class="field-label" for="ctrl-shortcut">Shortcut Key</label>
               <input
-                id="fn-convert-input"
-                class="plain-input"
                 type="text"
-                value="Party time :balloon: :rose: :D <3"
+                id="ctrl-shortcut"
+                class="ui-input"
+                value="ctrl+e"
+                placeholder="e.g. ctrl+e, alt+e, meta+."
               />
             </div>
-            <div id="fn-convert-output" class="converted-out"></div>
+
+            <!-- shadcn Switch Rows -->
+            <div class="switches-panel field-full">
+              <div class="switch-row">
+                <div>
+                  <div class="switch-title">Keyboard Shortcut</div>
+                  <div class="switch-desc">Toggle drawer with configured shortcut (<code>isShortCut</code>)</div>
+                </div>
+                <button type="button" role="switch" aria-checked="true" class="ui-switch" id="switch-shortcut" aria-label="Enable keyboard shortcut"></button>
+              </div>
+
+              <div class="switch-row">
+                <div>
+                  <div class="switch-title">Lock Default Skin Tone</div>
+                  <div class="switch-desc">Prevent users from overriding the default tone (<code>lock-skin-tone</code>)</div>
+                </div>
+                <button type="button" role="switch" aria-checked="false" class="ui-switch" id="switch-lock-skin" aria-label="Lock default skin tone"></button>
+              </div>
+
+              <div class="switch-row">
+                <div>
+                  <div class="switch-title">Opt-in localStorage Adapter</div>
+                  <div class="switch-desc">Persist LRU cache via <code>createLocalStorageAdapter()</code></div>
+                </div>
+                <button type="button" role="switch" aria-checked="false" class="ui-switch" id="switch-persist" aria-label="Enable localStorage adapter"></button>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+
+        <!-- Right Column: Inspectors & Drag/Drop -->
+        <aside class="inspector-stack">
+          <div class="card">
+            <div class="card-head compact">
+              <h2 class="card-title">Drag &amp; Drop Target</h2>
+              <span class="badge badge-subtle">Desktop &amp; Touch</span>
+            </div>
+            <textarea
+              id="drop-target"
+              class="ui-textarea"
+              rows="3"
+              placeholder="Drag any emoji from the drawer and drop it here..."
+            ></textarea>
+          </div>
+
+          <div class="card">
+            <div class="card-head compact">
+              <h2 class="card-title">Frequently Used (LRU)</h2>
+              <span class="badge badge-outline" id="storage-mode-tag">In-Memory</span>
+            </div>
+            <div id="lru-preview" class="lru-grid">
+              <span class="empty-note">Pick emojis to populate the LRU cache.</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head compact">
+              <h2 class="card-title">Selected Emoji JSON</h2>
+              <button type="button" class="btn btn-ghost btn-xs" id="btn-copy-json">Copy</button>
+            </div>
+            <pre id="json-inspector" class="code-panel">// Pick an emoji to inspect its structured JSON payload</pre>
+          </div>
+
+          <div class="card">
+            <div class="card-head compact">
+              <h2 class="card-title">Live Markup</h2>
+              <button type="button" class="btn btn-ghost btn-xs" id="btn-copy-snippet">Copy</button>
+            </div>
+            <pre id="live-snippet" class="code-panel"></pre>
+          </div>
+        </aside>
+
+        <!-- Bottom Full-Width Showcase: All 3 Modes -->
+        <section class="card full-span">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Integration Modes</h2>
+              <p class="card-sub">Use as a standalone trigger, programmatic controller, or pure utility functions.</p>
+            </div>
+          </div>
+
+          <div class="modes-grid">
+            <div class="mode-card">
+              <div class="mode-header">
+                <span class="badge badge-subtle">01</span>
+                <h3>Icon Trigger</h3>
+              </div>
+              <p class="mode-desc">
+                <code>emojiDrawerWithIcon</code> bound to an external input via <code>target</code>.
+              </p>
+              <div class="inline-field">
+                <input id="external-msg" class="ui-input" type="text" placeholder="External input..." />
+                <input-emoji
+                  emojiDrawerWithIcon
+                  floating
+                  target="#external-msg"
+                  accent-color="#10b981"
+                  label="Pick"
+                ></input-emoji>
+              </div>
+            </div>
+
+            <div class="mode-card">
+              <div class="mode-header">
+                <span class="badge badge-subtle">02</span>
+                <h3>Functional API</h3>
+              </div>
+              <p class="mode-desc">
+                Zero markup — open a drawer directly via <code>createEmojiDrawer()</code>.
+              </p>
+              <div class="inline-field">
+                <button type="button" class="btn btn-primary" id="btn-fn-drawer">
+                  Launch Drawer
+                </button>
+                <span id="fn-result" class="fn-result">Picked: —</span>
+              </div>
+            </div>
+
+            <div class="mode-card">
+              <div class="mode-header">
+                <span class="badge badge-subtle">03</span>
+                <h3>Pure Functions</h3>
+              </div>
+              <p class="mode-desc">
+                Standalone <code>convertShortcodes()</code> and <code>convertEmoticons()</code>.
+              </p>
+              <input
+                id="fn-convert-input"
+                class="ui-input"
+                type="text"
+                value="Party :balloon: :rose: :D <3"
+              />
+              <div id="fn-convert-output" class="converted-out"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
     <script type="module">
       import {
@@ -239,12 +475,157 @@
 
       const picker = document.getElementById("demo-picker");
       const jsonInspector = document.getElementById("json-inspector");
+      const liveSnippet = document.getElementById("live-snippet");
       const lruPreview = document.getElementById("lru-preview");
       const storageModeTag = document.getElementById("storage-mode-tag");
 
+      /* ---------- Custom Accessible shadcn Select Controller ---------- */
+      const openSelects = new Set();
+
+      function closeAllSelects(except = null) {
+        for (const sel of openSelects) {
+          if (sel === except) continue;
+          sel.classList.remove("open");
+          sel.querySelector(".ui-select-trigger")?.setAttribute("aria-expanded", "false");
+          openSelects.delete(sel);
+        }
+      }
+
+      function initCustomSelect(id, onChange) {
+        const root = document.getElementById(id);
+        const trigger = root.querySelector(".ui-select-trigger");
+        const valueLabel = root.querySelector(".ui-select-value");
+        const options = Array.from(root.querySelectorAll(".ui-select-option"));
+
+        function setValue(val, silent = false) {
+          root.dataset.value = val;
+          let matched = options[0];
+          for (const opt of options) {
+            const selected = opt.dataset.value === val;
+            opt.setAttribute("aria-selected", String(selected));
+            if (selected) matched = opt;
+          }
+          if (matched) {
+            valueLabel.textContent = matched.querySelector(".opt-main").textContent;
+          }
+          if (!silent) onChange(val);
+        }
+
+        function open() {
+          closeAllSelects(root);
+          root.classList.add("open");
+          trigger.setAttribute("aria-expanded", "true");
+          openSelects.add(root);
+        }
+
+        function close() {
+          root.classList.remove("open");
+          trigger.setAttribute("aria-expanded", "false");
+          openSelects.delete(root);
+        }
+
+        trigger.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (root.classList.contains("open")) close();
+          else open();
+        });
+
+        trigger.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            open();
+            const current = options.find((o) => o.getAttribute("aria-selected") === "true") || options[0];
+            current?.focus();
+          } else if (e.key === "Escape") {
+            close();
+          }
+        });
+
+        options.forEach((opt, index) => {
+          opt.addEventListener("click", (e) => {
+            e.stopPropagation();
+            setValue(opt.dataset.value);
+            close();
+            trigger.focus();
+          });
+
+          opt.addEventListener("keydown", (e) => {
+            if (e.key === "ArrowDown") {
+              e.preventDefault();
+              options[(index + 1) % options.length].focus();
+            } else if (e.key === "ArrowUp") {
+              e.preventDefault();
+              options[(index - 1 + options.length) % options.length].focus();
+            } else if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setValue(opt.dataset.value);
+              close();
+              trigger.focus();
+            } else if (e.key === "Escape") {
+              e.preventDefault();
+              close();
+              trigger.focus();
+            }
+          });
+        });
+
+        return { setValue, getValue: () => root.dataset.value };
+      }
+
+      document.addEventListener("click", () => closeAllSelects());
+
+      /* ---------- Custom Switch Controller ---------- */
+      function initSwitch(id, onChange) {
+        const el = document.getElementById(id);
+        el.addEventListener("click", () => {
+          const next = el.getAttribute("aria-checked") !== "true";
+          el.setAttribute("aria-checked", String(next));
+          onChange(next);
+        });
+        return {
+          isChecked: () => el.getAttribute("aria-checked") === "true",
+        };
+      }
+
+      /* ---------- Live Markup Generator ---------- */
+      const state = {
+        mode: "emojiDrawerWithInput",
+        position: "floating",
+        themeColor: "light",
+        size: "md",
+        accentColor: "#3b82f6",
+        fontColor: "",
+        typography: "",
+        defaultSkinTone: "0",
+        lockSkinTone: false,
+        isShortCut: true,
+        shortcut: "ctrl+e",
+        persist: false,
+      };
+
+      function updateSnippet() {
+        const attrs = [state.mode, state.position];
+        if (state.themeColor !== "light") attrs.push(`theme-color="${state.themeColor}"`);
+        if (state.accentColor) attrs.push(`accent-color="${state.accentColor}"`);
+        if (state.fontColor) attrs.push(`font-color="${state.fontColor}"`);
+        if (state.typography) attrs.push(`typography="${state.typography}"`);
+        if (state.size !== "md") attrs.push(`size="${state.size}"`);
+        if (state.defaultSkinTone !== "0") attrs.push(`default-skin-tone="${state.defaultSkinTone}"`);
+        if (state.lockSkinTone) attrs.push("lock-skin-tone");
+        if (state.isShortCut) {
+          attrs.push("isShortCut");
+          if (state.shortcut !== "ctrl+e") attrs.push(`shortcut="${state.shortcut}"`);
+        }
+        if (state.persist) attrs.push("persist");
+
+        liveSnippet.textContent =
+          `<input-emoji\n  ${attrs.join("\n  ")}\n></input-emoji>`;
+      }
+
+      /* ---------- LRU & Event Inspector ---------- */
       function renderLru(list) {
         if (!list || list.length === 0) {
-          lruPreview.textContent = "No emojis selected yet.";
+          lruPreview.innerHTML = `<span class="empty-note">Pick emojis to populate the LRU cache.</span>`;
           return;
         }
         lruPreview.innerHTML = "";
@@ -273,7 +654,31 @@
         );
       });
 
-      // Top action buttons
+      // Copy buttons
+      function bindCopyButton(btnId, sourceEl) {
+        const btn = document.getElementById(btnId);
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(sourceEl.textContent || "");
+            const prev = btn.textContent;
+            btn.textContent = "Copied";
+            setTimeout(() => (btn.textContent = prev), 1400);
+          } catch {
+            // ignore clipboard permission issues
+          }
+        });
+      }
+      bindCopyButton("btn-copy-json", jsonInspector);
+      bindCopyButton("btn-copy-snippet", liveSnippet);
+
+      // Page dark/light toggle
+      document.getElementById("btn-page-theme").addEventListener("click", () => {
+        const html = document.documentElement;
+        const next = html.getAttribute("data-page-theme") === "dark" ? "light" : "dark";
+        html.setAttribute("data-page-theme", next);
+      });
+
+      // Top playground actions
       document.getElementById("btn-open").addEventListener("click", (e) => {
         e.stopPropagation();
         picker.open();
@@ -283,68 +688,110 @@
         picker.clearRecentEmojis();
       });
 
-      // Live controls
-      document.getElementById("ctrl-mode").addEventListener("change", (e) => {
+      // Wire Custom Selects
+      initCustomSelect("select-mode", (val) => {
+        state.mode = val;
         picker.removeAttribute("emojiDrawerWithInput");
         picker.removeAttribute("emojiDrawerWithIcon");
         picker.removeAttribute("emojiDrawerFunction");
-        picker.setAttribute("mode", e.target.value);
+        picker.setAttribute("mode", val);
+        updateSnippet();
       });
 
-      document.getElementById("ctrl-position").addEventListener("change", (e) => {
+      initCustomSelect("select-position", (val) => {
+        state.position = val;
         picker.removeAttribute("floating");
         picker.removeAttribute("fixed");
-        picker.setAttribute("position", e.target.value);
+        picker.setAttribute("position", val);
+        updateSnippet();
       });
 
-      document.getElementById("ctrl-theme").addEventListener("change", (e) => {
-        picker.setAttribute("theme-color", e.target.value);
+      initCustomSelect("select-theme", (val) => {
+        state.themeColor = val;
+        picker.setAttribute("theme-color", val);
+        updateSnippet();
       });
 
-      document.getElementById("ctrl-size").addEventListener("change", (e) => {
-        picker.setAttribute("size", e.target.value);
+      initCustomSelect("select-size", (val) => {
+        state.size = val;
+        picker.setAttribute("size", val);
+        updateSnippet();
       });
 
+      initCustomSelect("select-typography", (val) => {
+        state.typography = val;
+        if (val) picker.setAttribute("typography", val);
+        else picker.removeAttribute("typography");
+        updateSnippet();
+      });
+
+      initCustomSelect("select-skin", (val) => {
+        state.defaultSkinTone = val;
+        picker.setAttribute("default-skin-tone", val);
+        updateSnippet();
+      });
+
+      // Accent swatches + custom picker
       const accentInput = document.getElementById("ctrl-accent");
       const accentVal = document.getElementById("ctrl-accent-val");
-      accentInput.addEventListener("input", (e) => {
-        picker.setAttribute("accent-color", e.target.value);
-        accentVal.textContent = e.target.value;
-      });
+      const swatchBtns = Array.from(document.querySelectorAll("#accent-swatches .swatch-btn"));
 
+      function applyAccent(color) {
+        state.accentColor = color;
+        picker.setAttribute("accent-color", color);
+        accentInput.value = color;
+        accentVal.textContent = color;
+        swatchBtns.forEach((b) => b.classList.toggle("active", b.dataset.color === color));
+        updateSnippet();
+      }
+
+      swatchBtns.forEach((btn) => {
+        btn.addEventListener("click", () => applyAccent(btn.dataset.color));
+      });
+      accentInput.addEventListener("input", (e) => applyAccent(e.target.value));
+
+      // Font color
       const fontColorInput = document.getElementById("ctrl-font-color");
+      const fontVal = document.getElementById("ctrl-font-val");
       fontColorInput.addEventListener("input", (e) => {
+        state.fontColor = e.target.value;
+        fontVal.textContent = e.target.value;
         picker.setAttribute("font-color", e.target.value);
+        updateSnippet();
       });
       document.getElementById("btn-reset-font-color").addEventListener("click", () => {
+        state.fontColor = "";
+        fontVal.textContent = "Auto";
         picker.removeAttribute("font-color");
+        updateSnippet();
       });
 
-      document.getElementById("ctrl-typography").addEventListener("change", (e) => {
-        if (e.target.value) picker.setAttribute("typography", e.target.value);
-        else picker.removeAttribute("typography");
-      });
-
-      document.getElementById("ctrl-skin").addEventListener("change", (e) => {
-        picker.setAttribute("default-skin-tone", e.target.value);
-      });
-
-      document.getElementById("ctrl-lock-skin").addEventListener("change", (e) => {
-        if (e.target.checked) picker.setAttribute("lock-skin-tone", "");
-        else picker.removeAttribute("lock-skin-tone");
-      });
-
-      document.getElementById("ctrl-shortcut-enabled").addEventListener("change", (e) => {
-        if (e.target.checked) picker.setAttribute("isShortCut", "");
-        else picker.removeAttribute("isShortCut");
-      });
-
+      // Shortcut input
       document.getElementById("ctrl-shortcut").addEventListener("input", (e) => {
-        picker.setAttribute("shortcut", e.target.value || "ctrl+e");
+        const val = e.target.value.trim() || "ctrl+e";
+        state.shortcut = val;
+        picker.setAttribute("shortcut", val);
+        updateSnippet();
       });
 
-      document.getElementById("ctrl-persist").addEventListener("change", (e) => {
-        if (e.target.checked) {
+      // Switches
+      initSwitch("switch-shortcut", (on) => {
+        state.isShortCut = on;
+        if (on) picker.setAttribute("isShortCut", "");
+        else picker.removeAttribute("isShortCut");
+        updateSnippet();
+      });
+
+      initSwitch("switch-lock-skin", (on) => {
+        state.lockSkinTone = on;
+        if (on) picker.setAttribute("lock-skin-tone", "");
+        else picker.removeAttribute("lock-skin-tone");
+        updateSnippet();
+      });
+
+      initSwitch("switch-persist", (on) => {
+        state.persist = on;
+        if (on) {
           picker.storage = createLocalStorageAdapter("input-emoji-demo:");
           storageModeTag.textContent = "localStorage";
         } else {
@@ -352,7 +799,14 @@
           storageModeTag.textContent = "In-Memory";
         }
         renderLru(picker.getRecentEmojis());
+        updateSnippet();
       });
+
+      // Drag highlight on drop textarea
+      const dropTarget = document.getElementById("drop-target");
+      dropTarget.addEventListener("dragover", () => dropTarget.classList.add("drag-over"));
+      dropTarget.addEventListener("dragleave", () => dropTarget.classList.remove("drag-over"));
+      dropTarget.addEventListener("drop", () => dropTarget.classList.remove("drag-over"));
 
       // Mode 2: Functional Drawer
       const fnResult = document.getElementById("fn-result");
@@ -379,6 +833,7 @@
       }
       convertInput.addEventListener("input", updateConverted);
       updateConverted();
+      updateSnippet();
     </script>
   </body>
 </html>

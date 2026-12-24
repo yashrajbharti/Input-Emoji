@@ -725,12 +725,12 @@ export class InputEmojiElement extends BaseHTMLElement {
           <div class="ie-grip-pill" aria-hidden="true"></div>
           <div class="ie-handle-actions">
             <button type="button" class="ie-mini-btn ie-kbd-toggle" title="Show keyboard" aria-label="Show keyboard"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M8 13h.01M12 13h.01M16 13h.01M7 16h10"/></svg></button>
-            <button type="button" class="ie-mini-btn ie-close-btn" title="Close emoji drawer" aria-label="Close">✕</button>
+            <button type="button" class="ie-mini-btn ie-close-btn" title="Close emoji drawer" aria-label="Close"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
           </div>
         </div>
         <div class="ie-search-row">
           <div class="ie-search-box" part="search">
-            <span class="ie-search-icon" aria-hidden="true">🔍</span>
+            <span class="ie-search-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
             <input
               type="search"
               class="ie-search-input"
@@ -740,7 +740,7 @@ export class InputEmojiElement extends BaseHTMLElement {
               autocomplete="off"
               spellcheck="false"
             />
-            <button type="button" class="ie-search-clear" aria-label="Clear search">✕</button>
+            <button type="button" class="ie-search-clear" aria-label="Clear search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
           </div>
         </div>
         <div class="ie-tabs" part="tabs" role="tablist" aria-label="Emoji categories"></div>
@@ -1591,9 +1591,12 @@ export class InputEmojiElement extends BaseHTMLElement {
     }
 
     pop.classList.add("open");
-    const top = Math.max(4, anchorBtn.offsetTop - pop.offsetHeight - 6);
-    const maxLeft = Math.max(4, this._els.body.clientWidth - pop.offsetWidth - 8);
-    const left = Math.max(4, Math.min(anchorBtn.offsetLeft, maxLeft));
+    const scrollTop = this._els.body.scrollTop;
+    const aboveTop = anchorBtn.offsetTop - pop.offsetHeight - 6;
+    const belowTop = anchorBtn.offsetTop + anchorBtn.offsetHeight + 6;
+    const top = aboveTop >= scrollTop + 8 ? aboveTop : belowTop;
+    const maxLeft = Math.max(8, this._els.body.clientWidth - pop.offsetWidth - 10);
+    const left = Math.max(8, Math.min(anchorBtn.offsetLeft, maxLeft));
     pop.style.top = `${top}px`;
     pop.style.left = `${left}px`;
   }
